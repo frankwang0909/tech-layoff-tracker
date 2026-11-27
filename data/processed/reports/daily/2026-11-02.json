@@ -1,0 +1,217 @@
+{
+  "report_type": "daily",
+  "period": "2026-11-02",
+  "status": "final",
+  "date_range": {
+    "start": "2026-11-02",
+    "end": "2026-11-02"
+  },
+  "updated_at": "2026-11-20",
+  "canonical_url": "/reports/daily/2026-11-02.html",
+  "kpis": {
+    "total_laid_off": 520,
+    "event_count": 5,
+    "headcount_event_count": 3,
+    "company_count": 5,
+    "country_count": 4,
+    "industry_count": 4,
+    "average_layoffs_per_headcount_event": 173.33,
+    "median_layoffs_per_headcount_event": 190.0,
+    "high_intensity_event_count": 0
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-11-01",
+      "total_laid_off": null,
+      "event_count": null,
+      "total_laid_off_delta": null,
+      "total_laid_off_pct_change": null,
+      "event_count_delta": null,
+      "event_count_pct_change": null,
+      "note": "No comparison data is available for this period."
+    },
+    "same_period_last_year": {
+      "period": "2025-11-02",
+      "total_laid_off": null,
+      "event_count": null,
+      "total_laid_off_delta": null,
+      "total_laid_off_pct_change": null,
+      "event_count_delta": null,
+      "event_count_pct_change": null,
+      "note": "No comparison data is available for this period."
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Squarespace",
+        "total_laid_off": 300
+      },
+      {
+        "company": "SUSE",
+        "total_laid_off": 190
+      },
+      {
+        "company": "Atera",
+        "total_laid_off": 30
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Product",
+        "total_laid_off": 300
+      },
+      {
+        "industry": "Infrastructure",
+        "total_laid_off": 190
+      },
+      {
+        "industry": "Other",
+        "total_laid_off": 30
+      }
+    ],
+    "country_top": [
+      {
+        "country": "United States",
+        "total_laid_off": 300
+      },
+      {
+        "country": "Germany",
+        "total_laid_off": 190
+      },
+      {
+        "country": "Israel",
+        "total_laid_off": 30
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Acquired",
+        "total_laid_off": 490
+      },
+      {
+        "stage": "Series B",
+        "total_laid_off": 30
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 0
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 3
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 0
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-11-02",
+        "company": "Squarespace",
+        "num_laid_off": 300,
+        "percentage_laid_off": 0.19,
+        "industry": "Product",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.theverge.com/tech/1024447/squarespace-layoffs-19-percent"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "SUSE",
+        "num_laid_off": 190,
+        "percentage_laid_off": 0.1,
+        "industry": "Infrastructure",
+        "country": "Germany",
+        "stage": "Acquired",
+        "source": "https://www.theregister.com/software/2026/11/02/suse-to-cut-one-in-ten-employees-because-of-ai/5306950"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "Atera",
+        "num_laid_off": 30,
+        "percentage_laid_off": 0.1,
+        "industry": "Other",
+        "country": "Israel",
+        "stage": "Series B",
+        "source": "https://www.calcalistech.com/ctechnews/article/qcdholfjg"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-11-02",
+        "company": "Squarespace",
+        "num_laid_off": 300,
+        "percentage_laid_off": 0.19,
+        "industry": "Product",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.theverge.com/tech/1024447/squarespace-layoffs-19-percent"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "SUSE",
+        "num_laid_off": 190,
+        "percentage_laid_off": 0.1,
+        "industry": "Infrastructure",
+        "country": "Germany",
+        "stage": "Acquired",
+        "source": "https://www.theregister.com/software/2026/11/02/suse-to-cut-one-in-ten-employees-because-of-ai/5306950"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "Atera",
+        "num_laid_off": 30,
+        "percentage_laid_off": 0.1,
+        "industry": "Other",
+        "country": "Israel",
+        "stage": "Series B",
+        "source": "https://www.calcalistech.com/ctechnews/article/qcdholfjg"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "Netflix",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Media",
+        "country": "United Kingdom",
+        "stage": "Post-IPO",
+        "source": "https://deadline.com/2026/11/netflix-uk-layoffs-anna-mallett-1000-layoffs-sarandos-1237211138/"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "Xtend",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.1,
+        "industry": "Other",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/zgne8yr11"
+      }
+    ],
+    "high_intensity_events": []
+  },
+  "insights": [
+    "2026-11-02 includes 5 public layoff events and 520 reported layoffs.",
+    "The largest company contributor is Squarespace with 300 reported layoffs.",
+    "The leading named industry is Product with 300 reported layoffs."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

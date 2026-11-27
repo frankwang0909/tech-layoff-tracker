@@ -1,0 +1,221 @@
+{
+  "report_type": "daily",
+  "period": "2026-11-03",
+  "status": "final",
+  "date_range": {
+    "start": "2026-11-03",
+    "end": "2026-11-03"
+  },
+  "updated_at": "2026-11-20",
+  "canonical_url": "/reports/daily/2026-11-03.html",
+  "kpis": {
+    "total_laid_off": 5071,
+    "event_count": 4,
+    "headcount_event_count": 4,
+    "company_count": 4,
+    "country_count": 3,
+    "industry_count": 3,
+    "average_layoffs_per_headcount_event": 1267.75,
+    "median_layoffs_per_headcount_event": 885.5,
+    "high_intensity_event_count": 0
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-11-02",
+      "total_laid_off": 520,
+      "event_count": 5,
+      "total_laid_off_delta": 4551,
+      "total_laid_off_pct_change": 8.7519,
+      "event_count_delta": -1,
+      "event_count_pct_change": -0.2,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-11-03",
+      "total_laid_off": null,
+      "event_count": null,
+      "total_laid_off_delta": null,
+      "total_laid_off_pct_change": null,
+      "event_count_delta": null,
+      "event_count_pct_change": null,
+      "note": "No comparison data is available for this period."
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Fiserv",
+        "total_laid_off": 3000
+      },
+      {
+        "company": "Canva",
+        "total_laid_off": 1271
+      },
+      {
+        "company": "Nice",
+        "total_laid_off": 500
+      },
+      {
+        "company": "Angi",
+        "total_laid_off": 300
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Finance",
+        "total_laid_off": 3000
+      },
+      {
+        "industry": "Consumer",
+        "total_laid_off": 1571
+      },
+      {
+        "industry": "Support",
+        "total_laid_off": 500
+      }
+    ],
+    "country_top": [
+      {
+        "country": "United States",
+        "total_laid_off": 3300
+      },
+      {
+        "country": "Australia",
+        "total_laid_off": 1271
+      },
+      {
+        "country": "Israel",
+        "total_laid_off": 500
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 3300
+      },
+      {
+        "stage": "Unknown",
+        "total_laid_off": 1771
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 1
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 1
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 0
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-11-03",
+        "company": "Fiserv",
+        "num_laid_off": 3000,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.reuters.com/business/world-at-work/fiserv-cuts-3000-employees-contractor-jobs-under-new-ceo-2026-11-03/"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Canva",
+        "num_laid_off": 1271,
+        "percentage_laid_off": 0.22,
+        "industry": "Consumer",
+        "country": "Australia",
+        "stage": "Unknown",
+        "source": "https://www.canva.com/newsroom/news/canva-team-update/"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Nice",
+        "num_laid_off": 500,
+        "percentage_laid_off": 0.05,
+        "industry": "Support",
+        "country": "Israel",
+        "stage": "Unknown",
+        "source": "https://www.calcalistech.com/ctechnews/article/selqjgkso"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Angi",
+        "num_laid_off": 300,
+        "percentage_laid_off": null,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://ir.angi.com/node/13486/html"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-11-03",
+        "company": "Fiserv",
+        "num_laid_off": 3000,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.reuters.com/business/world-at-work/fiserv-cuts-3000-employees-contractor-jobs-under-new-ceo-2026-11-03/"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Canva",
+        "num_laid_off": 1271,
+        "percentage_laid_off": 0.22,
+        "industry": "Consumer",
+        "country": "Australia",
+        "stage": "Unknown",
+        "source": "https://www.canva.com/newsroom/news/canva-team-update/"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Nice",
+        "num_laid_off": 500,
+        "percentage_laid_off": 0.05,
+        "industry": "Support",
+        "country": "Israel",
+        "stage": "Unknown",
+        "source": "https://www.calcalistech.com/ctechnews/article/selqjgkso"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Angi",
+        "num_laid_off": 300,
+        "percentage_laid_off": null,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://ir.angi.com/node/13486/html"
+      }
+    ],
+    "high_intensity_events": []
+  },
+  "insights": [
+    "2026-11-03 includes 4 public layoff events and 5,071 reported layoffs.",
+    "The largest company contributor is Fiserv with 3,000 reported layoffs.",
+    "The leading named industry is Finance with 3,000 reported layoffs."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

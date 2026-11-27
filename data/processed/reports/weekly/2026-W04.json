@@ -6,17 +6,17 @@
     "start": "2026-01-21",
     "end": "2026-01-25"
   },
-  "updated_at": "2026-10-13",
+  "updated_at": "2026-11-20",
   "canonical_url": "/reports/weekly/2026-W04.html",
   "kpis": {
-    "total_laid_off": 1220,
-    "event_count": 5,
-    "headcount_event_count": 2,
-    "company_count": 5,
+    "total_laid_off": 1380,
+    "event_count": 6,
+    "headcount_event_count": 3,
+    "company_count": 6,
     "country_count": 3,
-    "industry_count": 4,
-    "average_layoffs_per_headcount_event": 610.0,
-    "median_layoffs_per_headcount_event": 610.0,
+    "industry_count": 5,
+    "average_layoffs_per_headcount_event": 460.0,
+    "median_layoffs_per_headcount_event": 220.0,
     "high_intensity_event_count": 1
   },
   "comparisons": {
@@ -24,20 +24,20 @@
       "period": "2026-W03",
       "total_laid_off": 4066,
       "event_count": 11,
-      "total_laid_off_delta": -2846,
-      "total_laid_off_pct_change": -0.7,
-      "event_count_delta": -6,
-      "event_count_pct_change": -0.5455,
+      "total_laid_off_delta": -2686,
+      "total_laid_off_pct_change": -0.6606,
+      "event_count_delta": -5,
+      "event_count_pct_change": -0.4545,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-W04",
       "total_laid_off": 366,
       "event_count": 3,
-      "total_laid_off_delta": 854,
-      "total_laid_off_pct_change": 2.3333,
-      "event_count_delta": 2,
-      "event_count_pct_change": 0.6667,
+      "total_laid_off_delta": 1014,
+      "total_laid_off_pct_change": 2.7705,
+      "event_count_delta": 3,
+      "event_count_pct_change": 1.0,
       "note": null
     }
   },
@@ -50,6 +50,10 @@
       {
         "company": "Roof Stacks",
         "total_laid_off": 220
+      },
+      {
+        "company": "Enphase Energy",
+        "total_laid_off": 160
       }
     ],
     "industry_top": [
@@ -60,12 +64,16 @@
       {
         "industry": "Consumer",
         "total_laid_off": 220
+      },
+      {
+        "industry": "Energy",
+        "total_laid_off": 160
       }
     ],
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 1000
+        "total_laid_off": 1160
       },
       {
         "country": "Turkey",
@@ -75,7 +83,7 @@
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 1000
+        "total_laid_off": 1160
       },
       {
         "stage": "Seed",
@@ -85,7 +93,7 @@
     "layoff_pct_distribution": [
       {
         "bucket": "<10%",
-        "event_count": 1
+        "event_count": 2
       },
       {
         "bucket": "10-24%",
@@ -126,6 +134,16 @@
         "country": "Turkey",
         "stage": "Seed",
         "source": "https://www.yenicaggazetesi.com/erdoganin-mektup-arkadasinin-sirketinde-skandal-olay-yuzlerce-kisi-isten-cikarildi-995293h.htm"
+      },
+      {
+        "date": "2026-01-23",
+        "company": "Enphase Energy",
+        "num_laid_off": 160,
+        "percentage_laid_off": 0.06,
+        "industry": "Energy",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825"
       }
     ],
     "recent_events": [
@@ -148,6 +166,16 @@
         "country": "Turkey",
         "stage": "Seed",
         "source": "https://www.yenicaggazetesi.com/erdoganin-mektup-arkadasinin-sirketinde-skandal-olay-yuzlerce-kisi-isten-cikarildi-995293h.htm"
+      },
+      {
+        "date": "2026-01-23",
+        "company": "Enphase Energy",
+        "num_laid_off": 160,
+        "percentage_laid_off": 0.06,
+        "industry": "Energy",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825"
       },
       {
         "date": "2026-01-22",
@@ -194,7 +222,7 @@
     ]
   },
   "insights": [
-    "2026-W04 includes 5 public layoff events and 1,220 reported layoffs.",
+    "2026-W04 includes 6 public layoff events and 1,380 reported layoffs.",
     "The largest company contributor is Autodesk with 1,000 reported layoffs.",
     "The leading named industry is Consumer with 220 reported layoffs.",
     "1 events report a layoff percentage of 25% or higher."

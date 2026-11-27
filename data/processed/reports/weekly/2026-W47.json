@@ -1,0 +1,433 @@
+{
+  "report_type": "weekly",
+  "period": "2026-W47",
+  "status": "rolling",
+  "date_range": {
+    "start": "2026-11-16",
+    "end": "2026-11-20"
+  },
+  "updated_at": "2026-11-20",
+  "canonical_url": "/reports/weekly/2026-W47.html",
+  "kpis": {
+    "total_laid_off": 1945,
+    "event_count": 16,
+    "headcount_event_count": 8,
+    "company_count": 16,
+    "country_count": 4,
+    "industry_count": 11,
+    "average_layoffs_per_headcount_event": 243.12,
+    "median_layoffs_per_headcount_event": 90.0,
+    "high_intensity_event_count": 1
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-W46",
+      "total_laid_off": 5213,
+      "event_count": 15,
+      "total_laid_off_delta": -3268,
+      "total_laid_off_pct_change": -0.6269,
+      "event_count_delta": 1,
+      "event_count_pct_change": 0.0667,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-W47",
+      "total_laid_off": 1302,
+      "event_count": 7,
+      "total_laid_off_delta": 643,
+      "total_laid_off_pct_change": 0.4939,
+      "event_count_delta": 9,
+      "event_count_pct_change": 1.2857,
+      "note": null
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Cellebrite",
+        "total_laid_off": 1200
+      },
+      {
+        "company": "Enphase Energy",
+        "total_laid_off": 320
+      },
+      {
+        "company": "F-Secure",
+        "total_laid_off": 108
+      },
+      {
+        "company": "GoHealth",
+        "total_laid_off": 103
+      },
+      {
+        "company": "Calendly",
+        "total_laid_off": 77
+      },
+      {
+        "company": "Crunchbase",
+        "total_laid_off": 67
+      },
+      {
+        "company": "Kuda",
+        "total_laid_off": 40
+      },
+      {
+        "company": "Cardlytics",
+        "total_laid_off": 30
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Other",
+        "total_laid_off": 1277
+      },
+      {
+        "industry": "Energy",
+        "total_laid_off": 320
+      },
+      {
+        "industry": "Security",
+        "total_laid_off": 108
+      },
+      {
+        "industry": "Healthcare",
+        "total_laid_off": 103
+      },
+      {
+        "industry": "Sales",
+        "total_laid_off": 67
+      },
+      {
+        "industry": "Finance",
+        "total_laid_off": 40
+      },
+      {
+        "industry": "Marketing",
+        "total_laid_off": 30
+      }
+    ],
+    "country_top": [
+      {
+        "country": "Israel",
+        "total_laid_off": 1200
+      },
+      {
+        "country": "United States",
+        "total_laid_off": 597
+      },
+      {
+        "country": "Finland",
+        "total_laid_off": 108
+      },
+      {
+        "country": "Nigeria",
+        "total_laid_off": 40
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 1761
+      },
+      {
+        "stage": "Series B",
+        "total_laid_off": 117
+      },
+      {
+        "stage": "Series D",
+        "total_laid_off": 67
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 1
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 4
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 0
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-11-16",
+        "company": "Cellebrite",
+        "num_laid_off": 1200,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/c7953589s"
+      },
+      {
+        "date": "2026-11-20",
+        "company": "Enphase Energy",
+        "num_laid_off": 320,
+        "percentage_laid_off": 0.1,
+        "industry": "Energy",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "F-Secure",
+        "num_laid_off": 108,
+        "percentage_laid_off": 0.18,
+        "industry": "Security",
+        "country": "Finland",
+        "stage": "Post-IPO",
+        "source": "https://investors.f-secure.com/en/releases?publicationId=50202938-34b2-46f9-925b-a3ed8cc1ca8a"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "GoHealth",
+        "num_laid_off": 103,
+        "percentage_laid_off": null,
+        "industry": "Healthcare",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://hoodline.com/2026/11/gohealth-to-cut-103-chicago-hq-jobs-after-a-6-6-billion-ipo/"
+      },
+      {
+        "date": "2026-11-20",
+        "company": "Calendly",
+        "num_laid_off": 77,
+        "percentage_laid_off": 0.23,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Series B",
+        "source": "Internal memo"
+      },
+      {
+        "date": "2026-11-19",
+        "company": "Crunchbase",
+        "num_laid_off": 67,
+        "percentage_laid_off": null,
+        "industry": "Sales",
+        "country": "United States",
+        "stage": "Series D",
+        "source": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php"
+      },
+      {
+        "date": "2026-11-19",
+        "company": "Kuda",
+        "num_laid_off": 40,
+        "percentage_laid_off": 0.07,
+        "industry": "Finance",
+        "country": "Nigeria",
+        "stage": "Series B",
+        "source": "https://guardian.ng/business-services/rising-costs-push-kuda-to-cut-40-jobs-across-seven-countries/"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "Cardlytics",
+        "num_laid_off": 30,
+        "percentage_laid_off": 0.15,
+        "industry": "Marketing",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-11-20",
+        "company": "Enphase Energy",
+        "num_laid_off": 320,
+        "percentage_laid_off": 0.1,
+        "industry": "Energy",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825"
+      },
+      {
+        "date": "2026-11-20",
+        "company": "Calendly",
+        "num_laid_off": 77,
+        "percentage_laid_off": 0.23,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Series B",
+        "source": "Internal memo"
+      },
+      {
+        "date": "2026-11-19",
+        "company": "Crunchbase",
+        "num_laid_off": 67,
+        "percentage_laid_off": null,
+        "industry": "Sales",
+        "country": "United States",
+        "stage": "Series D",
+        "source": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php"
+      },
+      {
+        "date": "2026-11-19",
+        "company": "Kuda",
+        "num_laid_off": 40,
+        "percentage_laid_off": 0.07,
+        "industry": "Finance",
+        "country": "Nigeria",
+        "stage": "Series B",
+        "source": "https://guardian.ng/business-services/rising-costs-push-kuda-to-cut-40-jobs-across-seven-countries/"
+      },
+      {
+        "date": "2026-11-19",
+        "company": "Cisco",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Infrastructure",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sdxcentral.com/news/cisco-lays-off-more-employees/"
+      },
+      {
+        "date": "2026-11-18",
+        "company": "Tipalti",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Series F",
+        "source": "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7"
+      },
+      {
+        "date": "2026-11-18",
+        "company": "Yelp",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.05,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm"
+      },
+      {
+        "date": "2026-11-17",
+        "company": "Bubble",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Product",
+        "country": "United States",
+        "stage": "Series A",
+        "source": "https://www.linkedin.com/feed/update/urn:li:share:7528533406423613440/"
+      },
+      {
+        "date": "2026-11-17",
+        "company": "Intel",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Hardware",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.businessinsider.com/intel-layoffs-restructuring-ceo-lip-bu-tan-2026-11"
+      },
+      {
+        "date": "2026-11-17",
+        "company": "Salesforce",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Sales",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.businessinsider.com/salesforce-starts-cutting-more-jobs-internal-messages-show-2026-11"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "Cellebrite",
+        "num_laid_off": 1200,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/c7953589s"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "F-Secure",
+        "num_laid_off": 108,
+        "percentage_laid_off": 0.18,
+        "industry": "Security",
+        "country": "Finland",
+        "stage": "Post-IPO",
+        "source": "https://investors.f-secure.com/en/releases?publicationId=50202938-34b2-46f9-925b-a3ed8cc1ca8a"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "GoHealth",
+        "num_laid_off": 103,
+        "percentage_laid_off": null,
+        "industry": "Healthcare",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://hoodline.com/2026/11/gohealth-to-cut-103-chicago-hq-jobs-after-a-6-6-billion-ipo/"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "Cardlytics",
+        "num_laid_off": 30,
+        "percentage_laid_off": 0.15,
+        "industry": "Marketing",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "Athenahealth",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.04,
+        "industry": "Healthcare",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.bostonglobe.com/2026/11/16/business/athenahealth-layoff-4-percent-bain-capital/"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "Mem",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Series A",
+        "source": "https://get.mem.ai/blog/mem-is-shutting-down"
+      }
+    ],
+    "high_intensity_events": [
+      {
+        "date": "2026-11-16",
+        "company": "Mem",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Series A",
+        "source": "https://get.mem.ai/blog/mem-is-shutting-down"
+      }
+    ]
+  },
+  "insights": [
+    "2026-W47 includes 16 public layoff events and 1,945 reported layoffs.",
+    "The largest company contributor is Cellebrite with 1,200 reported layoffs.",
+    "The leading named industry is Energy with 320 reported layoffs.",
+    "1 events report a layoff percentage of 25% or higher."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

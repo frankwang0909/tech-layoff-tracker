@@ -6,38 +6,38 @@
     "start": "2026-03-02",
     "end": "2026-03-31"
   },
-  "updated_at": "2026-10-13",
+  "updated_at": "2026-11-20",
   "canonical_url": "/reports/monthly/2026-03.html",
   "kpis": {
-    "total_laid_off": 16698,
-    "event_count": 35,
-    "headcount_event_count": 22,
-    "company_count": 35,
-    "country_count": 9,
+    "total_laid_off": 17498,
+    "event_count": 37,
+    "headcount_event_count": 23,
+    "company_count": 37,
+    "country_count": 10,
     "industry_count": 17,
-    "average_layoffs_per_headcount_event": 759.0,
+    "average_layoffs_per_headcount_event": 760.78,
     "median_layoffs_per_headcount_event": 100.0,
-    "high_intensity_event_count": 11
+    "high_intensity_event_count": 12
   },
   "comparisons": {
     "previous_period": {
       "period": "2026-02",
       "total_laid_off": 11349,
       "event_count": 29,
-      "total_laid_off_delta": 5349,
-      "total_laid_off_pct_change": 0.4713,
-      "event_count_delta": 6,
-      "event_count_pct_change": 0.2069,
+      "total_laid_off_delta": 6149,
+      "total_laid_off_pct_change": 0.5418,
+      "event_count_delta": 8,
+      "event_count_pct_change": 0.2759,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-03",
       "total_laid_off": 8914,
       "event_count": 22,
-      "total_laid_off_delta": 7784,
-      "total_laid_off_pct_change": 0.8732,
-      "event_count_delta": 13,
-      "event_count_pct_change": 0.5909,
+      "total_laid_off_delta": 8584,
+      "total_laid_off_pct_change": 0.963,
+      "event_count_delta": 15,
+      "event_count_pct_change": 0.6818,
       "note": null
     }
   },
@@ -54,6 +54,10 @@
       {
         "company": "Epic Games",
         "total_laid_off": 1000
+      },
+      {
+        "company": "Confluent",
+        "total_laid_off": 800
       },
       {
         "company": "Meta",
@@ -78,10 +82,6 @@
       {
         "company": "Envato",
         "total_laid_off": 200
-      },
-      {
-        "company": "InvestCloud",
-        "total_laid_off": 150
       }
     ],
     "industry_top": [
@@ -96,6 +96,10 @@
       {
         "industry": "Other",
         "total_laid_off": 1649
+      },
+      {
+        "industry": "Data",
+        "total_laid_off": 870
       },
       {
         "industry": "Retail",
@@ -120,16 +124,12 @@
       {
         "industry": "Energy",
         "total_laid_off": 100
-      },
-      {
-        "industry": "Sales",
-        "total_laid_off": 93
       }
     ],
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 13582
+        "total_laid_off": 14382
       },
       {
         "country": "Australia",
@@ -163,7 +163,7 @@
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 13934
+        "total_laid_off": 14734
       },
       {
         "stage": "Unknown",
@@ -197,7 +197,7 @@
       },
       {
         "bucket": "10-24%",
-        "event_count": 4
+        "event_count": 5
       },
       {
         "bucket": "25-49%",
@@ -244,6 +244,16 @@
         "country": "United States",
         "stage": "Unknown",
         "source": "https://www.epicgames.com/site/en-US/news/todays-layoffs"
+      },
+      {
+        "date": "2026-03-20",
+        "company": "Confluent",
+        "num_laid_off": 800,
+        "percentage_laid_off": 0.2,
+        "industry": "Data",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://saasocalypse.com/analysis/ibm-confluent-acquisition-real-time-ai-layoffs"
       },
       {
         "date": "2026-03-25",
@@ -304,16 +314,6 @@
         "country": "Australia",
         "stage": "Unknown",
         "source": "https://www.startupdaily.net/advice/business-strategy/shutterstock-owned-envato-is-slashing-its-workforce/"
-      },
-      {
-        "date": "2026-03-10",
-        "company": "InvestCloud",
-        "num_laid_off": 150,
-        "percentage_laid_off": null,
-        "industry": "Finance",
-        "country": "United States",
-        "stage": "Private Equity",
-        "source": "https://citywire.com/ria/news/investcloud-lays-off-150-sources/a2485606"
       }
     ],
     "recent_events": [
@@ -429,6 +429,16 @@
       },
       {
         "date": "2026-03-24",
+        "company": "Balancer Labs",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Crypto",
+        "country": "Portugal",
+        "stage": "Series A",
+        "source": "https://www.coindesk.com/tech/2026/03/24/balancer-labs-will-shut-down-as-corporate-entity-became-a-liability-after-usd110-million-exploit"
+      },
+      {
+        "date": "2026-03-24",
         "company": "Flex AI",
         "num_laid_off": null,
         "percentage_laid_off": 1.0,
@@ -459,6 +469,16 @@
       },
       {
         "date": "2026-03-20",
+        "company": "Confluent",
+        "num_laid_off": 800,
+        "percentage_laid_off": 0.2,
+        "industry": "Data",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://saasocalypse.com/analysis/ibm-confluent-acquisition-real-time-ai-layoffs"
+      },
+      {
+        "date": "2026-03-20",
         "company": "Gemini",
         "num_laid_off": null,
         "percentage_laid_off": 0.3,
@@ -466,16 +486,6 @@
         "country": "United States",
         "stage": "Unknown",
         "source": "https://www.bloomberg.com/news/articles/2026-03-19/winklevosses-says-jobs-cuts-at-gemini-exchange-reach-30?embedded-checkout=true"
-      },
-      {
-        "date": "2026-03-19",
-        "company": "Snowflake",
-        "num_laid_off": 70,
-        "percentage_laid_off": null,
-        "industry": "Data",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.businessinsider.com/snowflake-layoffs-strategy-ai-growth-2026-3"
       },
       {
         "date": "2026-03-19",
@@ -488,6 +498,16 @@
         "source": "https://www.cnbc.com/2026/03/19/crypto-com-layoffs-12percent-ai-job-loss.html"
       },
       {
+        "date": "2026-03-19",
+        "company": "Snowflake",
+        "num_laid_off": 70,
+        "percentage_laid_off": null,
+        "industry": "Data",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.businessinsider.com/snowflake-layoffs-strategy-ai-growth-2026-3"
+      },
+      {
         "date": "2026-03-18",
         "company": "Algorand Foundation",
         "num_laid_off": null,
@@ -496,26 +516,6 @@
         "country": "Singapore",
         "stage": "Unknown",
         "source": "https://x.com/AlgoFoundation/status/2034298850878652616"
-      },
-      {
-        "date": "2026-03-17",
-        "company": "FranShares",
-        "num_laid_off": null,
-        "percentage_laid_off": 1.0,
-        "industry": "Finance",
-        "country": "United States",
-        "stage": "Seed",
-        "source": "https://www.bizjournals.com/chicago/news/2026/03/17/franshares-chicago-startup-shuts-down.html"
-      },
-      {
-        "date": "2026-03-16",
-        "company": "Dell",
-        "num_laid_off": 11000,
-        "percentage_laid_off": 0.1,
-        "industry": "Hardware",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.reuters.com/business/world-at-work/dell-workforce-drops-10-fiscal-2026-filing-shows-2026-03-16/"
       }
     ],
     "high_intensity_events": [
@@ -570,6 +570,16 @@
         "source": "https://betakit.com/personal-training-app-flex-ai-is-shutting-down/"
       },
       {
+        "date": "2026-03-24",
+        "company": "Balancer Labs",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Crypto",
+        "country": "Portugal",
+        "stage": "Series A",
+        "source": "https://www.coindesk.com/tech/2026/03/24/balancer-labs-will-shut-down-as-corporate-entity-became-a-liability-after-usd110-million-exploit"
+      },
+      {
         "date": "2026-03-17",
         "company": "FranShares",
         "num_laid_off": null,
@@ -590,16 +600,6 @@
         "source": "https://www.latimes.com/business/story/2026-03-04/irvine-startup-lays-off-close-to-300-employees"
       },
       {
-        "date": "2026-03-20",
-        "company": "Gemini",
-        "num_laid_off": null,
-        "percentage_laid_off": 0.3,
-        "industry": "Crypto",
-        "country": "United States",
-        "stage": "Unknown",
-        "source": "https://www.bloomberg.com/news/articles/2026-03-19/winklevosses-says-jobs-cuts-at-gemini-exchange-reach-30?embedded-checkout=true"
-      },
-      {
         "date": "2026-03-26",
         "company": "Monte Carlo",
         "num_laid_off": null,
@@ -610,22 +610,22 @@
         "source": "https://www.linkedin.com/feed/update/urn:li:activity:7442678720647184385/"
       },
       {
-        "date": "2026-03-04",
-        "company": "Envato",
-        "num_laid_off": 200,
+        "date": "2026-03-20",
+        "company": "Gemini",
+        "num_laid_off": null,
         "percentage_laid_off": 0.3,
-        "industry": "Marketing",
-        "country": "Australia",
+        "industry": "Crypto",
+        "country": "United States",
         "stage": "Unknown",
-        "source": "https://www.startupdaily.net/advice/business-strategy/shutterstock-owned-envato-is-slashing-its-workforce/"
+        "source": "https://www.bloomberg.com/news/articles/2026-03-19/winklevosses-says-jobs-cuts-at-gemini-exchange-reach-30?embedded-checkout=true"
       }
     ]
   },
   "insights": [
-    "2026-03 includes 35 public layoff events and 16,698 reported layoffs.",
+    "2026-03 includes 37 public layoff events and 17,498 reported layoffs.",
     "The largest company contributor is Dell with 11,000 reported layoffs.",
     "The leading named industry is Hardware with 11,000 reported layoffs.",
-    "11 events report a layoff percentage of 25% or higher."
+    "12 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

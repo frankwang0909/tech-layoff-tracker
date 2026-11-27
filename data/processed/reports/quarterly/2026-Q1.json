@@ -6,38 +6,38 @@
     "start": "2026-01-05",
     "end": "2026-03-31"
   },
-  "updated_at": "2026-10-13",
+  "updated_at": "2026-11-20",
   "canonical_url": "/reports/quarterly/2026-Q1.html",
   "kpis": {
-    "total_laid_off": 53230,
-    "event_count": 96,
-    "headcount_event_count": 66,
-    "company_count": 93,
-    "country_count": 16,
+    "total_laid_off": 54190,
+    "event_count": 99,
+    "headcount_event_count": 68,
+    "company_count": 96,
+    "country_count": 17,
     "industry_count": 24,
-    "average_layoffs_per_headcount_event": 806.52,
-    "median_layoffs_per_headcount_event": 168.5,
-    "high_intensity_event_count": 21
+    "average_layoffs_per_headcount_event": 796.91,
+    "median_layoffs_per_headcount_event": 173.5,
+    "high_intensity_event_count": 22
   },
   "comparisons": {
     "previous_period": {
       "period": "2025-Q4",
       "total_laid_off": 29724,
       "event_count": 71,
-      "total_laid_off_delta": 23506,
-      "total_laid_off_pct_change": 0.7908,
-      "event_count_delta": 25,
-      "event_count_pct_change": 0.3521,
+      "total_laid_off_delta": 24466,
+      "total_laid_off_pct_change": 0.8231,
+      "event_count_delta": 28,
+      "event_count_pct_change": 0.3944,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-Q1",
       "total_laid_off": 27925,
       "event_count": 105,
-      "total_laid_off_delta": 25305,
-      "total_laid_off_pct_change": 0.9062,
-      "event_count_delta": -9,
-      "event_count_pct_change": -0.0857,
+      "total_laid_off_delta": 26265,
+      "total_laid_off_pct_change": 0.9406,
+      "event_count_delta": -6,
+      "event_count_pct_change": -0.0571,
       "note": null
     }
   },
@@ -68,19 +68,19 @@
         "total_laid_off": 1700
       },
       {
-        "company": "Atlassian",
-        "total_laid_off": 1600
-      },
-      {
         "company": "Ericsson",
         "total_laid_off": 1600
       },
       {
-        "company": "Livspace",
+        "company": "Atlassian",
+        "total_laid_off": 1600
+      },
+      {
+        "company": "Epic Games",
         "total_laid_off": 1000
       },
       {
-        "company": "Ocado",
+        "company": "Autodesk",
         "total_laid_off": 1000
       }
     ],
@@ -114,22 +114,22 @@
         "total_laid_off": 1187
       },
       {
+        "industry": "Data",
+        "total_laid_off": 905
+      },
+      {
         "industry": "Security",
         "total_laid_off": 830
       },
       {
         "industry": "Transportation",
         "total_laid_off": 551
-      },
-      {
-        "industry": "HR",
-        "total_laid_off": 400
       }
     ],
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 39692
+        "total_laid_off": 40652
       },
       {
         "country": "Australia",
@@ -171,7 +171,7 @@
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 46692
+        "total_laid_off": 47652
       },
       {
         "stage": "Unknown",
@@ -213,11 +213,11 @@
     "layoff_pct_distribution": [
       {
         "bucket": "<10%",
-        "event_count": 11
+        "event_count": 12
       },
       {
         "bucket": "10-24%",
-        "event_count": 12
+        "event_count": 13
       },
       {
         "bucket": "25-49%",
@@ -349,16 +349,6 @@
       },
       {
         "date": "2026-03-31",
-        "company": "Covrzy",
-        "num_laid_off": null,
-        "percentage_laid_off": 1.0,
-        "industry": "Finance",
-        "country": "India",
-        "stage": "Seed",
-        "source": "https://inc42.com/buzz/antler-backed-covrzy-shuts-down-due-to-cash-crunch/"
-      },
-      {
-        "date": "2026-03-31",
         "company": "Rec Room",
         "num_laid_off": null,
         "percentage_laid_off": 1.0,
@@ -386,6 +376,16 @@
         "country": "United States",
         "stage": "Unknown",
         "source": "https://ir.soundthinking.com/sec-filings/all-sec-filings/content/0001351636-26-000006/0001351636-26-000006.pdf"
+      },
+      {
+        "date": "2026-03-31",
+        "company": "Covrzy",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Finance",
+        "country": "India",
+        "stage": "Seed",
+        "source": "https://inc42.com/buzz/antler-backed-covrzy-shuts-down-due-to-cash-crunch/"
       },
       {
         "date": "2026-03-27",
@@ -468,6 +468,16 @@
         "source": "https://www.epicgames.com/site/en-US/news/todays-layoffs"
       },
       {
+        "date": "2026-03-24",
+        "company": "Balancer Labs",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Crypto",
+        "country": "Portugal",
+        "stage": "Series A",
+        "source": "https://www.coindesk.com/tech/2026/03/24/balancer-labs-will-shut-down-as-corporate-entity-became-a-liability-after-usd110-million-exploit"
+      },
+      {
         "date": "2026-03-23",
         "company": "Spotify",
         "num_laid_off": 15,
@@ -476,6 +486,16 @@
         "country": "Sweden",
         "stage": "Post-IPO",
         "source": "https://variety.com/2026/digital/news/spotify-podcast-layoffs-the-ringer-spotify-studios-1236697019/"
+      },
+      {
+        "date": "2026-03-20",
+        "company": "Confluent",
+        "num_laid_off": 800,
+        "percentage_laid_off": 0.2,
+        "industry": "Data",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://saasocalypse.com/analysis/ibm-confluent-acquisition-real-time-ai-layoffs"
       },
       {
         "date": "2026-03-20",
@@ -516,26 +536,6 @@
         "country": "Singapore",
         "stage": "Unknown",
         "source": "https://x.com/AlgoFoundation/status/2034298850878652616"
-      },
-      {
-        "date": "2026-03-17",
-        "company": "FranShares",
-        "num_laid_off": null,
-        "percentage_laid_off": 1.0,
-        "industry": "Finance",
-        "country": "United States",
-        "stage": "Seed",
-        "source": "https://www.bizjournals.com/chicago/news/2026/03/17/franshares-chicago-startup-shuts-down.html"
-      },
-      {
-        "date": "2026-03-16",
-        "company": "Dell",
-        "num_laid_off": 11000,
-        "percentage_laid_off": 0.1,
-        "industry": "Hardware",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.reuters.com/business/world-at-work/dell-workforce-drops-10-fiscal-2026-filing-shows-2026-03-16/"
       }
     ],
     "high_intensity_events": [
@@ -578,6 +578,16 @@
         "country": "Germany",
         "stage": "Acquired",
         "source": "https://finance.yahoo.com/markets/stocks/articles/quandoo-shut-restaurant-booking-platform-112913577.html"
+      },
+      {
+        "date": "2026-03-24",
+        "company": "Balancer Labs",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Crypto",
+        "country": "Portugal",
+        "stage": "Series A",
+        "source": "https://www.coindesk.com/tech/2026/03/24/balancer-labs-will-shut-down-as-corporate-entity-became-a-liability-after-usd110-million-exploit"
       },
       {
         "date": "2026-03-24",
@@ -628,24 +638,14 @@
         "country": "United States",
         "stage": "Unknown",
         "source": "https://www.latimes.com/business/story/2026-03-04/irvine-startup-lays-off-close-to-300-employees"
-      },
-      {
-        "date": "2026-02-28",
-        "company": "Zap Africa",
-        "num_laid_off": null,
-        "percentage_laid_off": 0.44,
-        "industry": "Finance",
-        "country": "Nigeria",
-        "stage": "Seed",
-        "source": "https://techcabal.com/2026/02/28/zap-africa-layoffs/"
       }
     ]
   },
   "insights": [
-    "2026-Q1 includes 96 public layoff events and 53,230 reported layoffs.",
+    "2026-Q1 includes 99 public layoff events and 54,190 reported layoffs.",
     "The largest company contributor is Amazon with 16,100 reported layoffs.",
     "The leading named industry is Retail with 17,781 reported layoffs.",
-    "21 events report a layoff percentage of 25% or higher."
+    "22 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

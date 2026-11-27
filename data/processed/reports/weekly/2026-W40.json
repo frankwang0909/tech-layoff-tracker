@@ -6,17 +6,17 @@
     "start": "2026-09-28",
     "end": "2026-10-02"
   },
-  "updated_at": "2026-10-13",
+  "updated_at": "2026-11-20",
   "canonical_url": "/reports/weekly/2026-W40.html",
   "kpis": {
-    "total_laid_off": 525,
-    "event_count": 4,
-    "headcount_event_count": 1,
+    "total_laid_off": 605,
+    "event_count": 5,
+    "headcount_event_count": 2,
     "company_count": 4,
     "country_count": 1,
     "industry_count": 4,
-    "average_layoffs_per_headcount_event": 525.0,
-    "median_layoffs_per_headcount_event": 525.0,
+    "average_layoffs_per_headcount_event": 302.5,
+    "median_layoffs_per_headcount_event": 302.5,
     "high_intensity_event_count": 1
   },
   "comparisons": {
@@ -24,20 +24,20 @@
       "period": "2026-W39",
       "total_laid_off": 706,
       "event_count": 5,
-      "total_laid_off_delta": -181,
-      "total_laid_off_pct_change": -0.2564,
-      "event_count_delta": -1,
-      "event_count_pct_change": -0.2,
+      "total_laid_off_delta": -101,
+      "total_laid_off_pct_change": -0.1431,
+      "event_count_delta": 0,
+      "event_count_pct_change": 0.0,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-W40",
       "total_laid_off": 850,
       "event_count": 5,
-      "total_laid_off_delta": -325,
-      "total_laid_off_pct_change": -0.3824,
-      "event_count_delta": -1,
-      "event_count_pct_change": -0.2,
+      "total_laid_off_delta": -245,
+      "total_laid_off_pct_change": -0.2882,
+      "event_count_delta": 0,
+      "event_count_pct_change": 0.0,
       "note": null
     }
   },
@@ -45,25 +45,25 @@
     "company_top": [
       {
         "company": "Workday",
-        "total_laid_off": 525
+        "total_laid_off": 605
       }
     ],
     "industry_top": [
       {
         "industry": "HR",
-        "total_laid_off": 525
+        "total_laid_off": 605
       }
     ],
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 525
+        "total_laid_off": 605
       }
     ],
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 525
+        "total_laid_off": 605
       }
     ],
     "layoff_pct_distribution": [
@@ -100,6 +100,16 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://seekingalpha.com/news/4648205-workday-reduces-headcount-by-2_5-percent-mainly-affects-product-and-technology-team"
+      },
+      {
+        "date": "2026-10-01",
+        "company": "Workday",
+        "num_laid_off": 80,
+        "percentage_laid_off": null,
+        "industry": "HR",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.businesspost.ie/companies/workday-to-cut-irish-jobs-at-dublin-hq/"
       }
     ],
     "recent_events": [
@@ -112,6 +122,16 @@
         "country": "United States",
         "stage": "Series D",
         "source": "https://cryptobriefing.com/anchorage-digital-lays-off-17-percent-staff/"
+      },
+      {
+        "date": "2026-10-01",
+        "company": "Workday",
+        "num_laid_off": 80,
+        "percentage_laid_off": null,
+        "industry": "HR",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.businesspost.ie/companies/workday-to-cut-irish-jobs-at-dublin-hq/"
       },
       {
         "date": "2026-09-30",
@@ -158,9 +178,9 @@
     ]
   },
   "insights": [
-    "2026-W40 includes 4 public layoff events and 525 reported layoffs.",
-    "The largest company contributor is Workday with 525 reported layoffs.",
-    "The leading named industry is HR with 525 reported layoffs.",
+    "2026-W40 includes 5 public layoff events and 605 reported layoffs.",
+    "The largest company contributor is Workday with 605 reported layoffs.",
+    "The leading named industry is HR with 605 reported layoffs.",
     "1 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [

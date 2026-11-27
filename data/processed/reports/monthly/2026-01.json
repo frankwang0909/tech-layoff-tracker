@@ -6,17 +6,17 @@
     "start": "2026-01-05",
     "end": "2026-01-30"
   },
-  "updated_at": "2026-10-13",
+  "updated_at": "2026-11-20",
   "canonical_url": "/reports/monthly/2026-01.html",
   "kpis": {
-    "total_laid_off": 25183,
-    "event_count": 32,
-    "headcount_event_count": 24,
-    "company_count": 32,
+    "total_laid_off": 25343,
+    "event_count": 33,
+    "headcount_event_count": 25,
+    "company_count": 33,
     "country_count": 12,
-    "industry_count": 15,
-    "average_layoffs_per_headcount_event": 1049.29,
-    "median_layoffs_per_headcount_event": 210.0,
+    "industry_count": 16,
+    "average_layoffs_per_headcount_event": 1013.72,
+    "median_layoffs_per_headcount_event": 200.0,
     "high_intensity_event_count": 3
   },
   "comparisons": {
@@ -24,20 +24,20 @@
       "period": "2025-12",
       "total_laid_off": 1552,
       "event_count": 21,
-      "total_laid_off_delta": 23631,
-      "total_laid_off_pct_change": 15.2262,
-      "event_count_delta": 11,
-      "event_count_pct_change": 0.5238,
+      "total_laid_off_delta": 23791,
+      "total_laid_off_pct_change": 15.3293,
+      "event_count_delta": 12,
+      "event_count_pct_change": 0.5714,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-01",
       "total_laid_off": 2537,
       "event_count": 32,
-      "total_laid_off_delta": 22646,
-      "total_laid_off_pct_change": 8.9263,
-      "event_count_delta": 0,
-      "event_count_pct_change": 0.0,
+      "total_laid_off_delta": 22806,
+      "total_laid_off_pct_change": 8.9894,
+      "event_count_delta": 1,
+      "event_count_pct_change": 0.0312,
       "note": null
     }
   },
@@ -76,11 +76,11 @@
         "total_laid_off": 350
       },
       {
-        "company": "Kaseya",
+        "company": "Kiwi.com",
         "total_laid_off": 250
       },
       {
-        "company": "Kiwi.com",
+        "company": "Kaseya",
         "total_laid_off": 250
       }
     ],
@@ -106,11 +106,11 @@
         "total_laid_off": 250
       },
       {
-        "industry": "Travel",
+        "industry": "Security",
         "total_laid_off": 250
       },
       {
-        "industry": "Security",
+        "industry": "Travel",
         "total_laid_off": 250
       },
       {
@@ -118,18 +118,18 @@
         "total_laid_off": 205
       },
       {
-        "industry": "Crypto",
-        "total_laid_off": 60
+        "industry": "Energy",
+        "total_laid_off": 160
       },
       {
-        "industry": "Education",
-        "total_laid_off": 55
+        "industry": "Crypto",
+        "total_laid_off": 60
       }
     ],
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 20158
+        "total_laid_off": 20318
       },
       {
         "country": "Netherlands",
@@ -171,7 +171,7 @@
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 23721
+        "total_laid_off": 23881
       },
       {
         "stage": "Unknown",
@@ -205,7 +205,7 @@
     "layoff_pct_distribution": [
       {
         "bucket": "<10%",
-        "event_count": 5
+        "event_count": 6
       },
       {
         "bucket": "10-24%",
@@ -308,16 +308,6 @@
         "source": "https://ir.angi.com/node/12951/html"
       },
       {
-        "date": "2026-01-08",
-        "company": "Kaseya",
-        "num_laid_off": 250,
-        "percentage_laid_off": 0.05,
-        "industry": "Security",
-        "country": "United States",
-        "stage": "Private Equity",
-        "source": "https://www.crn.com/news/channel-news/2026/kaseya-lays-off-5-percent-of-workforce-to-align-our-go-to-market-teams?itc=refresh"
-      },
-      {
         "date": "2026-01-29",
         "company": "Kiwi.com",
         "num_laid_off": 250,
@@ -326,6 +316,16 @@
         "country": "Czech Republic",
         "stage": "Unknown",
         "source": "https://forbes.cz/kiwi-pokracuje-v-propousteni-odchazi-tretina-zamestnancu/"
+      },
+      {
+        "date": "2026-01-08",
+        "company": "Kaseya",
+        "num_laid_off": 250,
+        "percentage_laid_off": 0.05,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Private Equity",
+        "source": "https://www.crn.com/news/channel-news/2026/kaseya-lays-off-5-percent-of-workforce-to-align-our-go-to-market-teams?itc=refresh"
       }
     ],
     "recent_events": [
@@ -440,6 +440,16 @@
         "source": "https://www.yenicaggazetesi.com/erdoganin-mektup-arkadasinin-sirketinde-skandal-olay-yuzlerce-kisi-isten-cikarildi-995293h.htm"
       },
       {
+        "date": "2026-01-23",
+        "company": "Enphase Energy",
+        "num_laid_off": 160,
+        "percentage_laid_off": 0.06,
+        "industry": "Energy",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825"
+      },
+      {
         "date": "2026-01-22",
         "company": "Autodesk",
         "num_laid_off": 1000,
@@ -491,16 +501,6 @@
       },
       {
         "date": "2026-01-15",
-        "company": "Tipalti",
-        "num_laid_off": 100,
-        "percentage_laid_off": null,
-        "industry": "Finance",
-        "country": "United States",
-        "stage": "Series F",
-        "source": "https://en.globes.co.il/en/article-tipalti-laying-off-dozens-of-employees-1001532153"
-      },
-      {
-        "date": "2026-01-15",
         "company": "Ericsson",
         "num_laid_off": 1600,
         "percentage_laid_off": null,
@@ -508,6 +508,16 @@
         "country": "Sweden",
         "stage": "Post-IPO",
         "source": "https://www.reuters.com/business/world-at-work/ericsson-shed-1600-jobs-sweden-2026-01-15/"
+      },
+      {
+        "date": "2026-01-15",
+        "company": "Tipalti",
+        "num_laid_off": 100,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Series F",
+        "source": "https://en.globes.co.il/en/article-tipalti-laying-off-dozens-of-employees-1001532153"
       },
       {
         "date": "2026-01-14",
@@ -518,16 +528,6 @@
         "country": "Israel",
         "stage": "Post-IPO",
         "source": "https://www.calcalistech.com/ctechnews/article/bkl6xzhswe"
-      },
-      {
-        "date": "2026-01-14",
-        "company": "Aleph Alpha",
-        "num_laid_off": 50,
-        "percentage_laid_off": 0.16,
-        "industry": "AI",
-        "country": "Germany",
-        "stage": "Series B",
-        "source": "https://www.startbase.com/news/aleph-alpha-baut-rund-50-stellen-ab/"
       }
     ],
     "high_intensity_events": [
@@ -564,7 +564,7 @@
     ]
   },
   "insights": [
-    "2026-01 includes 32 public layoff events and 25,183 reported layoffs.",
+    "2026-01 includes 33 public layoff events and 25,343 reported layoffs.",
     "The largest company contributor is Amazon with 16,000 reported layoffs.",
     "The leading named industry is Retail with 16,116 reported layoffs.",
     "3 events report a layoff percentage of 25% or higher."

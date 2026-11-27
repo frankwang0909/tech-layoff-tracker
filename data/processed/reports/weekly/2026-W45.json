@@ -1,0 +1,523 @@
+{
+  "report_type": "weekly",
+  "period": "2026-W45",
+  "status": "final",
+  "date_range": {
+    "start": "2026-11-02",
+    "end": "2026-11-06"
+  },
+  "updated_at": "2026-11-20",
+  "canonical_url": "/reports/weekly/2026-W45.html",
+  "kpis": {
+    "total_laid_off": 5727,
+    "event_count": 18,
+    "headcount_event_count": 10,
+    "company_count": 18,
+    "country_count": 5,
+    "industry_count": 11,
+    "average_layoffs_per_headcount_event": 572.7,
+    "median_layoffs_per_headcount_event": 245.0,
+    "high_intensity_event_count": 4
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-W44",
+      "total_laid_off": 1467,
+      "event_count": 7,
+      "total_laid_off_delta": 4260,
+      "total_laid_off_pct_change": 2.9039,
+      "event_count_delta": 11,
+      "event_count_pct_change": 1.5714,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-W45",
+      "total_laid_off": 643,
+      "event_count": 6,
+      "total_laid_off_delta": 5084,
+      "total_laid_off_pct_change": 7.9067,
+      "event_count_delta": 12,
+      "event_count_pct_change": 2.0,
+      "note": null
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Fiserv",
+        "total_laid_off": 3000
+      },
+      {
+        "company": "Canva",
+        "total_laid_off": 1271
+      },
+      {
+        "company": "Nice",
+        "total_laid_off": 500
+      },
+      {
+        "company": "Angi",
+        "total_laid_off": 300
+      },
+      {
+        "company": "Squarespace",
+        "total_laid_off": 300
+      },
+      {
+        "company": "SUSE",
+        "total_laid_off": 190
+      },
+      {
+        "company": "Heidi Health",
+        "total_laid_off": 108
+      },
+      {
+        "company": "Atera",
+        "total_laid_off": 30
+      },
+      {
+        "company": "Bria",
+        "total_laid_off": 20
+      },
+      {
+        "company": "Phunware",
+        "total_laid_off": 8
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Finance",
+        "total_laid_off": 3000
+      },
+      {
+        "industry": "Consumer",
+        "total_laid_off": 1571
+      },
+      {
+        "industry": "Support",
+        "total_laid_off": 500
+      },
+      {
+        "industry": "Product",
+        "total_laid_off": 300
+      },
+      {
+        "industry": "Infrastructure",
+        "total_laid_off": 190
+      },
+      {
+        "industry": "Healthcare",
+        "total_laid_off": 108
+      },
+      {
+        "industry": "Other",
+        "total_laid_off": 38
+      },
+      {
+        "industry": "AI",
+        "total_laid_off": 20
+      }
+    ],
+    "country_top": [
+      {
+        "country": "United States",
+        "total_laid_off": 3608
+      },
+      {
+        "country": "Australia",
+        "total_laid_off": 1379
+      },
+      {
+        "country": "Israel",
+        "total_laid_off": 550
+      },
+      {
+        "country": "Germany",
+        "total_laid_off": 190
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 3308
+      },
+      {
+        "stage": "Unknown",
+        "total_laid_off": 1771
+      },
+      {
+        "stage": "Acquired",
+        "total_laid_off": 490
+      },
+      {
+        "stage": "Series C",
+        "total_laid_off": 108
+      },
+      {
+        "stage": "Series B",
+        "total_laid_off": 50
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 1
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 5
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 2
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-11-03",
+        "company": "Fiserv",
+        "num_laid_off": 3000,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.reuters.com/business/world-at-work/fiserv-cuts-3000-employees-contractor-jobs-under-new-ceo-2026-11-03/"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Canva",
+        "num_laid_off": 1271,
+        "percentage_laid_off": 0.22,
+        "industry": "Consumer",
+        "country": "Australia",
+        "stage": "Unknown",
+        "source": "https://www.canva.com/newsroom/news/canva-team-update/"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Nice",
+        "num_laid_off": 500,
+        "percentage_laid_off": 0.05,
+        "industry": "Support",
+        "country": "Israel",
+        "stage": "Unknown",
+        "source": "https://www.calcalistech.com/ctechnews/article/selqjgkso"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Angi",
+        "num_laid_off": 300,
+        "percentage_laid_off": null,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://ir.angi.com/node/13486/html"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "Squarespace",
+        "num_laid_off": 300,
+        "percentage_laid_off": 0.19,
+        "industry": "Product",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.theverge.com/tech/1024447/squarespace-layoffs-19-percent"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "SUSE",
+        "num_laid_off": 190,
+        "percentage_laid_off": 0.1,
+        "industry": "Infrastructure",
+        "country": "Germany",
+        "stage": "Acquired",
+        "source": "https://www.theregister.com/software/2026/11/02/suse-to-cut-one-in-ten-employees-because-of-ai/5306950"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Heidi Health",
+        "num_laid_off": 108,
+        "percentage_laid_off": 0.18,
+        "industry": "Healthcare",
+        "country": "Australia",
+        "stage": "Series C",
+        "source": "https://www.smh.com.au/technology/ai-start-up-heidi-cuts-jobs-weeks-after-raising-475-million-20261105-p61bl8.html"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "Atera",
+        "num_laid_off": 30,
+        "percentage_laid_off": 0.1,
+        "industry": "Other",
+        "country": "Israel",
+        "stage": "Series B",
+        "source": "https://www.calcalistech.com/ctechnews/article/qcdholfjg"
+      },
+      {
+        "date": "2026-11-05",
+        "company": "Bria",
+        "num_laid_off": 20,
+        "percentage_laid_off": 0.33,
+        "industry": "AI",
+        "country": "Israel",
+        "stage": "Series B",
+        "source": "https://www.calcalistech.com/ctechnews/article/5nu7gxmim"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Phunware",
+        "num_laid_off": 8,
+        "percentage_laid_off": 0.26,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526455414/phun-20261104.htm"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-11-06",
+        "company": "Abridge",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Healthcare",
+        "country": "United States",
+        "stage": "Series E",
+        "source": "https://www.modernhealthcare.com/health-tech/mh-abridge-layoffs-realignment-ai/"
+      },
+      {
+        "date": "2026-11-06",
+        "company": "ServiceNow",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Support",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/s1t03axtg"
+      },
+      {
+        "date": "2026-11-05",
+        "company": "Bria",
+        "num_laid_off": 20,
+        "percentage_laid_off": 0.33,
+        "industry": "AI",
+        "country": "Israel",
+        "stage": "Series B",
+        "source": "https://www.calcalistech.com/ctechnews/article/5nu7gxmim"
+      },
+      {
+        "date": "2026-11-05",
+        "company": "SoundHound",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.27,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://cryptobriefing.com/soundhound-ai-cuts-27-percent-workforce/"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Heidi Health",
+        "num_laid_off": 108,
+        "percentage_laid_off": 0.18,
+        "industry": "Healthcare",
+        "country": "Australia",
+        "stage": "Series C",
+        "source": "https://www.smh.com.au/technology/ai-start-up-heidi-cuts-jobs-weeks-after-raising-475-million-20261105-p61bl8.html"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Phunware",
+        "num_laid_off": 8,
+        "percentage_laid_off": 0.26,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526455414/phun-20261104.htm"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Block",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.businessinsider.com/jack-dorsey-block-layoffs-second-round-job-cuts-cash-app-2026-11"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Circle",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.05,
+        "industry": "Crypto",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.theblock.co/news/business/2026-11-04-circle-reports-865-million-in-q3-revenue-and-reserve-income-discloses-5-workforce-reduction-432671"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Explorium",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Data",
+        "country": "Israel",
+        "stage": "Series C",
+        "source": "https://www.calcalistech.com/ctechnews/article/skvs9uupme"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Nice",
+        "num_laid_off": 500,
+        "percentage_laid_off": 0.05,
+        "industry": "Support",
+        "country": "Israel",
+        "stage": "Unknown",
+        "source": "https://www.calcalistech.com/ctechnews/article/selqjgkso"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Angi",
+        "num_laid_off": 300,
+        "percentage_laid_off": null,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://ir.angi.com/node/13486/html"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Fiserv",
+        "num_laid_off": 3000,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.reuters.com/business/world-at-work/fiserv-cuts-3000-employees-contractor-jobs-under-new-ceo-2026-11-03/"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Canva",
+        "num_laid_off": 1271,
+        "percentage_laid_off": 0.22,
+        "industry": "Consumer",
+        "country": "Australia",
+        "stage": "Unknown",
+        "source": "https://www.canva.com/newsroom/news/canva-team-update/"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "Squarespace",
+        "num_laid_off": 300,
+        "percentage_laid_off": 0.19,
+        "industry": "Product",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.theverge.com/tech/1024447/squarespace-layoffs-19-percent"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "SUSE",
+        "num_laid_off": 190,
+        "percentage_laid_off": 0.1,
+        "industry": "Infrastructure",
+        "country": "Germany",
+        "stage": "Acquired",
+        "source": "https://www.theregister.com/software/2026/11/02/suse-to-cut-one-in-ten-employees-because-of-ai/5306950"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "Atera",
+        "num_laid_off": 30,
+        "percentage_laid_off": 0.1,
+        "industry": "Other",
+        "country": "Israel",
+        "stage": "Series B",
+        "source": "https://www.calcalistech.com/ctechnews/article/qcdholfjg"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "Netflix",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Media",
+        "country": "United Kingdom",
+        "stage": "Post-IPO",
+        "source": "https://deadline.com/2026/11/netflix-uk-layoffs-anna-mallett-1000-layoffs-sarandos-1237211138/"
+      },
+      {
+        "date": "2026-11-02",
+        "company": "Xtend",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.1,
+        "industry": "Other",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/zgne8yr11"
+      }
+    ],
+    "high_intensity_events": [
+      {
+        "date": "2026-11-04",
+        "company": "Explorium",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Data",
+        "country": "Israel",
+        "stage": "Series C",
+        "source": "https://www.calcalistech.com/ctechnews/article/skvs9uupme"
+      },
+      {
+        "date": "2026-11-05",
+        "company": "Bria",
+        "num_laid_off": 20,
+        "percentage_laid_off": 0.33,
+        "industry": "AI",
+        "country": "Israel",
+        "stage": "Series B",
+        "source": "https://www.calcalistech.com/ctechnews/article/5nu7gxmim"
+      },
+      {
+        "date": "2026-11-05",
+        "company": "SoundHound",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.27,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://cryptobriefing.com/soundhound-ai-cuts-27-percent-workforce/"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Phunware",
+        "num_laid_off": 8,
+        "percentage_laid_off": 0.26,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526455414/phun-20261104.htm"
+      }
+    ]
+  },
+  "insights": [
+    "2026-W45 includes 18 public layoff events and 5,727 reported layoffs.",
+    "The largest company contributor is Fiserv with 3,000 reported layoffs.",
+    "The leading named industry is Finance with 3,000 reported layoffs.",
+    "4 events report a layoff percentage of 25% or higher."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

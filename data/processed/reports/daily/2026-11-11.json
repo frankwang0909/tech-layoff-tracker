@@ -1,0 +1,171 @@
+{
+  "report_type": "daily",
+  "period": "2026-11-11",
+  "status": "final",
+  "date_range": {
+    "start": "2026-11-11",
+    "end": "2026-11-11"
+  },
+  "updated_at": "2026-11-20",
+  "canonical_url": "/reports/daily/2026-11-11.html",
+  "kpis": {
+    "total_laid_off": 1580,
+    "event_count": 3,
+    "headcount_event_count": 2,
+    "company_count": 3,
+    "country_count": 3,
+    "industry_count": 3,
+    "average_layoffs_per_headcount_event": 790.0,
+    "median_layoffs_per_headcount_event": 790.0,
+    "high_intensity_event_count": 0
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-11-10",
+      "total_laid_off": 80,
+      "event_count": 2,
+      "total_laid_off_delta": 1500,
+      "total_laid_off_pct_change": 18.75,
+      "event_count_delta": 1,
+      "event_count_pct_change": 0.5,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-11-11",
+      "total_laid_off": null,
+      "event_count": null,
+      "total_laid_off_delta": null,
+      "total_laid_off_pct_change": null,
+      "event_count_delta": null,
+      "event_count_pct_change": null,
+      "note": "No comparison data is available for this period."
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Qualcomm",
+        "total_laid_off": 1500
+      },
+      {
+        "company": "Innoviz",
+        "total_laid_off": 80
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Hardware",
+        "total_laid_off": 1500
+      },
+      {
+        "industry": "Transportation",
+        "total_laid_off": 80
+      }
+    ],
+    "country_top": [
+      {
+        "country": "India",
+        "total_laid_off": 1500
+      },
+      {
+        "country": "Israel",
+        "total_laid_off": 80
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 1580
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 0
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 1
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 0
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-11-11",
+        "company": "Qualcomm",
+        "num_laid_off": 1500,
+        "percentage_laid_off": null,
+        "industry": "Hardware",
+        "country": "India",
+        "stage": "Post-IPO",
+        "source": "https://timesofindia.indiatimes.com/business/india-business/qualcomm-layoffs-1500-employees-in-india-amid-restructuring/amp_articleshow/135741996.cms"
+      },
+      {
+        "date": "2026-11-11",
+        "company": "Innoviz",
+        "num_laid_off": 80,
+        "percentage_laid_off": 0.2,
+        "industry": "Transportation",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/j23ch7kvd"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-11-11",
+        "company": "Qualcomm",
+        "num_laid_off": 1500,
+        "percentage_laid_off": null,
+        "industry": "Hardware",
+        "country": "India",
+        "stage": "Post-IPO",
+        "source": "https://timesofindia.indiatimes.com/business/india-business/qualcomm-layoffs-1500-employees-in-india-amid-restructuring/amp_articleshow/135741996.cms"
+      },
+      {
+        "date": "2026-11-11",
+        "company": "Innoviz",
+        "num_laid_off": 80,
+        "percentage_laid_off": 0.2,
+        "industry": "Transportation",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/j23ch7kvd"
+      },
+      {
+        "date": "2026-11-11",
+        "company": "Polymarket",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Series E",
+        "source": "https://www.reuters.com/business/polymarket-cuts-jobs-contracts-prediction-market-competition-heats-up-2026-11-11/"
+      }
+    ],
+    "high_intensity_events": []
+  },
+  "insights": [
+    "2026-11-11 includes 3 public layoff events and 1,580 reported layoffs.",
+    "The largest company contributor is Qualcomm with 1,500 reported layoffs.",
+    "The leading named industry is Hardware with 1,500 reported layoffs."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

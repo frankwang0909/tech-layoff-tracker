@@ -6,28 +6,28 @@
     "start": "2026-10-13",
     "end": "2026-10-13"
   },
-  "updated_at": "2026-10-13",
+  "updated_at": "2026-11-20",
   "canonical_url": "/reports/daily/2026-10-13.html",
   "kpis": {
-    "total_laid_off": 250,
-    "event_count": 2,
-    "headcount_event_count": 1,
-    "company_count": 2,
-    "country_count": 2,
-    "industry_count": 2,
-    "average_layoffs_per_headcount_event": 250.0,
+    "total_laid_off": 530,
+    "event_count": 4,
+    "headcount_event_count": 3,
+    "company_count": 4,
+    "country_count": 3,
+    "industry_count": 4,
+    "average_layoffs_per_headcount_event": 176.67,
     "median_layoffs_per_headcount_event": 250.0,
-    "high_intensity_event_count": 1
+    "high_intensity_event_count": 2
   },
   "comparisons": {
     "previous_period": {
       "period": "2026-10-12",
       "total_laid_off": 0,
       "event_count": 2,
-      "total_laid_off_delta": 250,
+      "total_laid_off_delta": 530,
       "total_laid_off_pct_change": null,
-      "event_count_delta": 0,
-      "event_count_pct_change": 0.0,
+      "event_count_delta": 2,
+      "event_count_pct_change": 1.0,
       "note": null
     },
     "same_period_last_year": {
@@ -46,24 +46,56 @@
       {
         "company": "Lightspeed Commerce",
         "total_laid_off": 250
+      },
+      {
+        "company": "XM Cyber",
+        "total_laid_off": 250
+      },
+      {
+        "company": "ShipHero",
+        "total_laid_off": 30
       }
     ],
     "industry_top": [
       {
         "industry": "Retail",
         "total_laid_off": 250
+      },
+      {
+        "industry": "Security",
+        "total_laid_off": 250
+      },
+      {
+        "industry": "Logistics",
+        "total_laid_off": 30
       }
     ],
     "country_top": [
       {
         "country": "Canada",
         "total_laid_off": 250
+      },
+      {
+        "country": "Israel",
+        "total_laid_off": 250
+      },
+      {
+        "country": "United States",
+        "total_laid_off": 30
       }
     ],
     "stage_top": [
       {
+        "stage": "Acquired",
+        "total_laid_off": 250
+      },
+      {
         "stage": "Post-IPO",
         "total_laid_off": 250
+      },
+      {
+        "stage": "Unknown",
+        "total_laid_off": 30
       }
     ],
     "layoff_pct_distribution": [
@@ -81,7 +113,7 @@
       },
       {
         "bucket": "50-99%",
-        "event_count": 0
+        "event_count": 1
       },
       {
         "bucket": "100%+",
@@ -100,6 +132,26 @@
         "country": "Canada",
         "stage": "Post-IPO",
         "source": "https://www.theglobeandmail.com/business/article-montreal-software-lightspeed-job-cuts/"
+      },
+      {
+        "date": "2026-10-13",
+        "company": "XM Cyber",
+        "num_laid_off": 250,
+        "percentage_laid_off": 0.62,
+        "industry": "Security",
+        "country": "Israel",
+        "stage": "Acquired",
+        "source": "https://www.calcalistech.com/ctechnews/article/0x146nqil"
+      },
+      {
+        "date": "2026-10-13",
+        "company": "ShipHero",
+        "num_laid_off": 30,
+        "percentage_laid_off": null,
+        "industry": "Logistics",
+        "country": "United States",
+        "stage": "Unknown",
+        "source": "https://www.linkedin.com/posts/aaronandml_we-laid-off-or-parted-ways-with-about-30-share-7515916345356517376-H7zG/"
       }
     ],
     "recent_events": [
@@ -112,6 +164,26 @@
         "country": "Canada",
         "stage": "Post-IPO",
         "source": "https://www.theglobeandmail.com/business/article-montreal-software-lightspeed-job-cuts/"
+      },
+      {
+        "date": "2026-10-13",
+        "company": "XM Cyber",
+        "num_laid_off": 250,
+        "percentage_laid_off": 0.62,
+        "industry": "Security",
+        "country": "Israel",
+        "stage": "Acquired",
+        "source": "https://www.calcalistech.com/ctechnews/article/0x146nqil"
+      },
+      {
+        "date": "2026-10-13",
+        "company": "ShipHero",
+        "num_laid_off": 30,
+        "percentage_laid_off": null,
+        "industry": "Logistics",
+        "country": "United States",
+        "stage": "Unknown",
+        "source": "https://www.linkedin.com/posts/aaronandml_we-laid-off-or-parted-ways-with-about-30-share-7515916345356517376-H7zG/"
       },
       {
         "date": "2026-10-13",
@@ -134,14 +206,24 @@
         "country": "United States",
         "stage": "Series A",
         "source": "https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html"
+      },
+      {
+        "date": "2026-10-13",
+        "company": "XM Cyber",
+        "num_laid_off": 250,
+        "percentage_laid_off": 0.62,
+        "industry": "Security",
+        "country": "Israel",
+        "stage": "Acquired",
+        "source": "https://www.calcalistech.com/ctechnews/article/0x146nqil"
       }
     ]
   },
   "insights": [
-    "2026-10-13 includes 2 public layoff events and 250 reported layoffs.",
+    "2026-10-13 includes 4 public layoff events and 530 reported layoffs.",
     "The largest company contributor is Lightspeed Commerce with 250 reported layoffs.",
     "The leading named industry is Retail with 250 reported layoffs.",
-    "1 events report a layoff percentage of 25% or higher."
+    "2 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

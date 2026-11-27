@@ -4,9 +4,9 @@
   "generated_from": "data/processed/*.json",
   "data_range": {
     "start": "2025-01-06",
-    "end": "2026-10-13"
+    "end": "2026-11-20"
   },
-  "summary": "Tech Layoff Tracker reports 254,543 public tech layoffs from 2025-01-06 to 2026-10-13. The dataset covers 361 companies across 26 countries or regions. The largest month is 2026-06 with 26,663 reported layoffs. The top company is Amazon; the leading named industry is Hardware; and the leading country or region is United States.",
+  "summary": "Tech Layoff Tracker reports 273,323 public tech layoffs from 2025-01-06 to 2026-11-20. The dataset covers 392 companies across 27 countries or regions. The largest month is 2026-06 with 26,663 reported layoffs. The top company is Amazon; the leading named industry is Hardware; and the leading country or region is United States.",
   "facts": [
     {
       "name": "Canonical analysis URL",
@@ -14,23 +14,23 @@
     },
     {
       "name": "Data range",
-      "value": "2025-01-06 to 2026-10-13"
+      "value": "2025-01-06 to 2026-11-20"
     },
     {
       "name": "Total reported layoffs",
-      "value": "254,543"
+      "value": "273,323"
     },
     {
       "name": "2026 YTD reported layoffs",
-      "value": "131,937"
+      "value": "150,717"
     },
     {
       "name": "Companies affected",
-      "value": "361"
+      "value": "392"
     },
     {
       "name": "Countries or regions",
-      "value": "26"
+      "value": "27"
     },
     {
       "name": "Peak month",
@@ -38,35 +38,35 @@
     },
     {
       "name": "Top company",
-      "value": "Amazon (31,720 layoffs)"
+      "value": "Amazon (31,970 layoffs)"
     },
     {
       "name": "Leading named industry",
-      "value": "Hardware (50,662 layoffs)"
+      "value": "Hardware (52,219 layoffs)"
     },
     {
       "name": "Leading country or region",
-      "value": "United States (209,123 layoffs)"
+      "value": "United States (221,389 layoffs)"
     }
   ],
   "insights": [
-    "Amazon is the highest-ranked company by reported layoffs in the current company summary, with 31,720 layoffs.",
-    "Hardware is the largest industry category, accounting for 50,662 reported layoffs.",
-    "United States is the leading country or region in the current dataset, with 209,123 reported layoffs.",
+    "Amazon is the highest-ranked company by reported layoffs in the current company summary, with 31,970 layoffs.",
+    "Hardware is the largest industry category, accounting for 52,219 reported layoffs.",
+    "United States is the leading country or region in the current dataset, with 221,389 reported layoffs.",
     "The peak month is 2026-06, with 26,663 reported layoffs."
   ],
   "faq": [
     {
       "question": "What is the latest tech layoff trend?",
-      "answer": "The current data covers 2025-01-06 to 2026-10-13. The month with the highest reported layoff total is 2026-06."
+      "answer": "The current data covers 2025-01-06 to 2026-11-20. The month with the highest reported layoff total is 2026-06."
     },
     {
       "question": "Which tech company had the most layoffs in this dataset?",
-      "answer": "Amazon ranks first in the current company summary with 31,720 reported layoffs."
+      "answer": "Amazon ranks first in the current company summary with 31,970 reported layoffs."
     },
     {
       "question": "Which industry is most affected by tech layoffs?",
-      "answer": "Hardware is the largest industry category in the current this data, with 50,662 reported layoffs."
+      "answer": "Hardware is the largest industry category in the current this data, with 52,219 reported layoffs."
     },
     {
       "question": "Does this report prove that AI caused tech layoffs?",
@@ -97,94 +97,94 @@
       {
         "name": "Hardware",
         "canonical_url": "https://tech.debugcanada.com/industries/hardware.html",
-        "total_laid_off": 50662,
-        "event_count": 29
+        "total_laid_off": 52219,
+        "event_count": 33
       },
       {
         "name": "Retail",
         "canonical_url": "https://tech.debugcanada.com/industries/retail.html",
-        "total_laid_off": 36766,
-        "event_count": 50
+        "total_laid_off": 38179,
+        "event_count": 53
       },
       {
         "name": "Consumer",
         "canonical_url": "https://tech.debugcanada.com/industries/consumer.html",
-        "total_laid_off": 27508,
-        "event_count": 88
+        "total_laid_off": 29479,
+        "event_count": 95
       },
       {
         "name": "Finance",
         "canonical_url": "https://tech.debugcanada.com/industries/finance.html",
-        "total_laid_off": 15181,
-        "event_count": 71
+        "total_laid_off": 18221,
+        "event_count": 77
       },
       {
         "name": "Transportation",
         "canonical_url": "https://tech.debugcanada.com/industries/transportation.html",
-        "total_laid_off": 9605,
-        "event_count": 33
+        "total_laid_off": 9745,
+        "event_count": 35
       },
       {
         "name": "Sales",
         "canonical_url": "https://tech.debugcanada.com/industries/sales.html",
-        "total_laid_off": 6854,
-        "event_count": 18
+        "total_laid_off": 7188,
+        "event_count": 22
       },
       {
         "name": "HR",
         "canonical_url": "https://tech.debugcanada.com/industries/hr.html",
-        "total_laid_off": 6316,
-        "event_count": 16
+        "total_laid_off": 6396,
+        "event_count": 17
       },
       {
         "name": "Security",
         "canonical_url": "https://tech.debugcanada.com/industries/security.html",
-        "total_laid_off": 5189,
-        "event_count": 39
+        "total_laid_off": 5613,
+        "event_count": 42
       },
       {
-        "name": "Infrastructure",
-        "canonical_url": "https://tech.debugcanada.com/industries/infrastructure.html",
-        "total_laid_off": 4221,
-        "event_count": 4
+        "name": "Support",
+        "canonical_url": "https://tech.debugcanada.com/industries/support.html",
+        "total_laid_off": 5464,
+        "event_count": 17
       },
       {
-        "name": "Marketing",
-        "canonical_url": "https://tech.debugcanada.com/industries/marketing.html",
-        "total_laid_off": 4141,
-        "event_count": 29
+        "name": "Data",
+        "canonical_url": "https://tech.debugcanada.com/industries/data.html",
+        "total_laid_off": 5384,
+        "event_count": 26
       }
     ],
     "countries": [
       {
         "name": "United States",
         "canonical_url": "https://tech.debugcanada.com/countries/united-states.html",
-        "total_laid_off": 209123,
-        "event_count": 409
+        "total_laid_off": 221389,
+        "event_count": 462
       },
       {
         "name": "India",
         "canonical_url": "https://tech.debugcanada.com/countries/india.html",
-        "total_laid_off": 11360,
-        "event_count": 64
+        "total_laid_off": 13410,
+        "event_count": 67
       },
       {
         "name": "Israel",
         "canonical_url": "https://tech.debugcanada.com/countries/israel.html",
-        "total_laid_off": 7673,
-        "event_count": 71
+        "total_laid_off": 9953,
+        "event_count": 81
+      },
+      {
+        "name": "Australia",
+        "canonical_url": "https://tech.debugcanada.com/countries/australia.html",
+        "total_laid_off": 5751,
+        "event_count": 16
       },
       {
         "name": "Sweden",
         "canonical_url": "https://tech.debugcanada.com/countries/sweden.html",
         "total_laid_off": 5035,
         "event_count": 8
-      },
-      {
-        "name": "Australia",
-        "canonical_url": "https://tech.debugcanada.com/countries/australia.html",
-        "total_laid_off": 4372,
-        "event_count": 14
       },
       {
         "name": "Canada",
@@ -195,20 +195,20 @@
       {
         "name": "Netherlands",
         "canonical_url": "https://tech.debugcanada.com/countries/netherlands.html",
-        "total_laid_off": 3170,
-        "event_count": 7
+        "total_laid_off": 3370,
+        "event_count": 8
       },
       {
         "name": "Germany",
         "canonical_url": "https://tech.debugcanada.com/countries/germany.html",
-        "total_laid_off": 2350,
-        "event_count": 18
+        "total_laid_off": 2540,
+        "event_count": 19
       },
       {
         "name": "United Kingdom",
         "canonical_url": "https://tech.debugcanada.com/countries/united-kingdom.html",
         "total_laid_off": 1922,
-        "event_count": 20
+        "event_count": 21
       },
       {
         "name": "Kenya",

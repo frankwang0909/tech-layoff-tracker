@@ -1,0 +1,253 @@
+{
+  "report_type": "daily",
+  "period": "2026-11-16",
+  "status": "final",
+  "date_range": {
+    "start": "2026-11-16",
+    "end": "2026-11-16"
+  },
+  "updated_at": "2026-11-20",
+  "canonical_url": "/reports/daily/2026-11-16.html",
+  "kpis": {
+    "total_laid_off": 1441,
+    "event_count": 6,
+    "headcount_event_count": 4,
+    "company_count": 6,
+    "country_count": 3,
+    "industry_count": 5,
+    "average_layoffs_per_headcount_event": 360.25,
+    "median_layoffs_per_headcount_event": 105.5,
+    "high_intensity_event_count": 1
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-11-15",
+      "total_laid_off": 57,
+      "event_count": 2,
+      "total_laid_off_delta": 1384,
+      "total_laid_off_pct_change": 24.2807,
+      "event_count_delta": 4,
+      "event_count_pct_change": 2.0,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-11-16",
+      "total_laid_off": 240,
+      "event_count": 2,
+      "total_laid_off_delta": 1201,
+      "total_laid_off_pct_change": 5.0042,
+      "event_count_delta": 4,
+      "event_count_pct_change": 2.0,
+      "note": null
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Cellebrite",
+        "total_laid_off": 1200
+      },
+      {
+        "company": "F-Secure",
+        "total_laid_off": 108
+      },
+      {
+        "company": "GoHealth",
+        "total_laid_off": 103
+      },
+      {
+        "company": "Cardlytics",
+        "total_laid_off": 30
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Other",
+        "total_laid_off": 1200
+      },
+      {
+        "industry": "Security",
+        "total_laid_off": 108
+      },
+      {
+        "industry": "Healthcare",
+        "total_laid_off": 103
+      },
+      {
+        "industry": "Marketing",
+        "total_laid_off": 30
+      }
+    ],
+    "country_top": [
+      {
+        "country": "Israel",
+        "total_laid_off": 1200
+      },
+      {
+        "country": "United States",
+        "total_laid_off": 133
+      },
+      {
+        "country": "Finland",
+        "total_laid_off": 108
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 1441
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 0
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 2
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 0
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-11-16",
+        "company": "Cellebrite",
+        "num_laid_off": 1200,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/c7953589s"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "F-Secure",
+        "num_laid_off": 108,
+        "percentage_laid_off": 0.18,
+        "industry": "Security",
+        "country": "Finland",
+        "stage": "Post-IPO",
+        "source": "https://investors.f-secure.com/en/releases?publicationId=50202938-34b2-46f9-925b-a3ed8cc1ca8a"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "GoHealth",
+        "num_laid_off": 103,
+        "percentage_laid_off": null,
+        "industry": "Healthcare",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://hoodline.com/2026/11/gohealth-to-cut-103-chicago-hq-jobs-after-a-6-6-billion-ipo/"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "Cardlytics",
+        "num_laid_off": 30,
+        "percentage_laid_off": 0.15,
+        "industry": "Marketing",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-11-16",
+        "company": "Cellebrite",
+        "num_laid_off": 1200,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/c7953589s"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "F-Secure",
+        "num_laid_off": 108,
+        "percentage_laid_off": 0.18,
+        "industry": "Security",
+        "country": "Finland",
+        "stage": "Post-IPO",
+        "source": "https://investors.f-secure.com/en/releases?publicationId=50202938-34b2-46f9-925b-a3ed8cc1ca8a"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "GoHealth",
+        "num_laid_off": 103,
+        "percentage_laid_off": null,
+        "industry": "Healthcare",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://hoodline.com/2026/11/gohealth-to-cut-103-chicago-hq-jobs-after-a-6-6-billion-ipo/"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "Cardlytics",
+        "num_laid_off": 30,
+        "percentage_laid_off": 0.15,
+        "industry": "Marketing",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "Athenahealth",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.04,
+        "industry": "Healthcare",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.bostonglobe.com/2026/11/16/business/athenahealth-layoff-4-percent-bain-capital/"
+      },
+      {
+        "date": "2026-11-16",
+        "company": "Mem",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Series A",
+        "source": "https://get.mem.ai/blog/mem-is-shutting-down"
+      }
+    ],
+    "high_intensity_events": [
+      {
+        "date": "2026-11-16",
+        "company": "Mem",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Series A",
+        "source": "https://get.mem.ai/blog/mem-is-shutting-down"
+      }
+    ]
+  },
+  "insights": [
+    "2026-11-16 includes 6 public layoff events and 1,441 reported layoffs.",
+    "The largest company contributor is Cellebrite with 1,200 reported layoffs.",
+    "The leading named industry is Security with 108 reported layoffs.",
+    "1 events report a layoff percentage of 25% or higher."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

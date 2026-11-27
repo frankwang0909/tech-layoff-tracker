@@ -1,0 +1,217 @@
+{
+  "report_type": "daily",
+  "period": "2026-11-04",
+  "status": "final",
+  "date_range": {
+    "start": "2026-11-04",
+    "end": "2026-11-04"
+  },
+  "updated_at": "2026-11-20",
+  "canonical_url": "/reports/daily/2026-11-04.html",
+  "kpis": {
+    "total_laid_off": 116,
+    "event_count": 5,
+    "headcount_event_count": 2,
+    "company_count": 5,
+    "country_count": 3,
+    "industry_count": 5,
+    "average_layoffs_per_headcount_event": 58.0,
+    "median_layoffs_per_headcount_event": 58.0,
+    "high_intensity_event_count": 2
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-11-03",
+      "total_laid_off": 5071,
+      "event_count": 4,
+      "total_laid_off_delta": -4955,
+      "total_laid_off_pct_change": -0.9771,
+      "event_count_delta": 1,
+      "event_count_pct_change": 0.25,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-11-04",
+      "total_laid_off": 350,
+      "event_count": 1,
+      "total_laid_off_delta": -234,
+      "total_laid_off_pct_change": -0.6686,
+      "event_count_delta": 4,
+      "event_count_pct_change": 4.0,
+      "note": null
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Heidi Health",
+        "total_laid_off": 108
+      },
+      {
+        "company": "Phunware",
+        "total_laid_off": 8
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Healthcare",
+        "total_laid_off": 108
+      },
+      {
+        "industry": "Other",
+        "total_laid_off": 8
+      }
+    ],
+    "country_top": [
+      {
+        "country": "Australia",
+        "total_laid_off": 108
+      },
+      {
+        "country": "United States",
+        "total_laid_off": 8
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Series C",
+        "total_laid_off": 108
+      },
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 8
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 0
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 1
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 1
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-11-04",
+        "company": "Heidi Health",
+        "num_laid_off": 108,
+        "percentage_laid_off": 0.18,
+        "industry": "Healthcare",
+        "country": "Australia",
+        "stage": "Series C",
+        "source": "https://www.smh.com.au/technology/ai-start-up-heidi-cuts-jobs-weeks-after-raising-475-million-20261105-p61bl8.html"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Phunware",
+        "num_laid_off": 8,
+        "percentage_laid_off": 0.26,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526455414/phun-20261104.htm"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-11-04",
+        "company": "Heidi Health",
+        "num_laid_off": 108,
+        "percentage_laid_off": 0.18,
+        "industry": "Healthcare",
+        "country": "Australia",
+        "stage": "Series C",
+        "source": "https://www.smh.com.au/technology/ai-start-up-heidi-cuts-jobs-weeks-after-raising-475-million-20261105-p61bl8.html"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Phunware",
+        "num_laid_off": 8,
+        "percentage_laid_off": 0.26,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526455414/phun-20261104.htm"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Block",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.businessinsider.com/jack-dorsey-block-layoffs-second-round-job-cuts-cash-app-2026-11"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Circle",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.05,
+        "industry": "Crypto",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.theblock.co/news/business/2026-11-04-circle-reports-865-million-in-q3-revenue-and-reserve-income-discloses-5-workforce-reduction-432671"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Explorium",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Data",
+        "country": "Israel",
+        "stage": "Series C",
+        "source": "https://www.calcalistech.com/ctechnews/article/skvs9uupme"
+      }
+    ],
+    "high_intensity_events": [
+      {
+        "date": "2026-11-04",
+        "company": "Explorium",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Data",
+        "country": "Israel",
+        "stage": "Series C",
+        "source": "https://www.calcalistech.com/ctechnews/article/skvs9uupme"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Phunware",
+        "num_laid_off": 8,
+        "percentage_laid_off": 0.26,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526455414/phun-20261104.htm"
+      }
+    ]
+  },
+  "insights": [
+    "2026-11-04 includes 5 public layoff events and 116 reported layoffs.",
+    "The largest company contributor is Heidi Health with 108 reported layoffs.",
+    "The leading named industry is Healthcare with 108 reported layoffs.",
+    "2 events report a layoff percentage of 25% or higher."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

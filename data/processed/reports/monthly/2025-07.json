@@ -6,13 +6,13 @@
     "start": "2025-07-02",
     "end": "2025-07-30"
   },
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-11-29",
   "canonical_url": "/reports/monthly/2025-07.html",
   "kpis": {
     "total_laid_off": 16648,
-    "event_count": 31,
+    "event_count": 32,
     "headcount_event_count": 17,
-    "company_count": 31,
+    "company_count": 32,
     "country_count": 8,
     "industry_count": 18,
     "average_layoffs_per_headcount_event": 979.29,
@@ -26,8 +26,8 @@
       "event_count": 16,
       "total_laid_off_delta": 15042,
       "total_laid_off_pct_change": 9.3661,
-      "event_count_delta": 15,
-      "event_count_pct_change": 0.9375,
+      "event_count_delta": 16,
+      "event_count_pct_change": 1.0,
       "note": null
     },
     "same_period_last_year": {
@@ -309,16 +309,6 @@
       },
       {
         "date": "2025-07-28",
-        "company": "Krutrim",
-        "num_laid_off": 100,
-        "percentage_laid_off": null,
-        "industry": "AI",
-        "country": "India",
-        "stage": "Unknown",
-        "source": "https://inc42.com/buzz/krutrim-lays-off-over-100-staff-in-fresh-job-cuts-report/"
-      },
-      {
-        "date": "2025-07-28",
         "company": "Eyeo",
         "num_laid_off": null,
         "percentage_laid_off": 0.4,
@@ -336,6 +326,26 @@
         "country": "India",
         "stage": "Unknown",
         "source": "https://inc42.com/buzz/aravind-srinivas-backed-ai-startup-astra-shuts-operations/"
+      },
+      {
+        "date": "2025-07-28",
+        "company": "Krutrim",
+        "num_laid_off": 100,
+        "percentage_laid_off": null,
+        "industry": "AI",
+        "country": "India",
+        "stage": "Unknown",
+        "source": "https://inc42.com/buzz/krutrim-lays-off-over-100-staff-in-fresh-job-cuts-report/"
+      },
+      {
+        "date": "2025-07-27",
+        "company": "Napster",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "AI",
+        "country": "United States",
+        "stage": "Unknown",
+        "source": "https://gamesbeat.com/napster-formerly-infinite-reality-lays-off-some-of-its-team-exclusive/"
       },
       {
         "date": "2025-07-24",
@@ -486,16 +496,6 @@
         "country": "Sweden",
         "stage": "Acquired",
         "source": "https://mobilegamer.biz/laid-off-king-staff-set-to-be-replaced-by-the-ai-tools-they-helped-build-say-sources/"
-      },
-      {
-        "date": "2025-07-12",
-        "company": "Blip",
-        "num_laid_off": null,
-        "percentage_laid_off": 1.0,
-        "industry": "Retail",
-        "country": "India",
-        "stage": "Unknown",
-        "source": "https://inc42.com/buzz/quick-fashion-startup-blip-shuts-shop/"
       }
     ],
     "high_intensity_events": [
@@ -602,7 +602,7 @@
     ]
   },
   "insights": [
-    "2025-07 includes 31 public layoff events and 16,648 reported layoffs.",
+    "2025-07 includes 32 public layoff events and 16,648 reported layoffs.",
     "The largest company contributor is Microsoft with 9,000 reported layoffs.",
     "The leading named industry is Hardware with 5,100 reported layoffs.",
     "12 events report a layoff percentage of 25% or higher."

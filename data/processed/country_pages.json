@@ -7,13 +7,13 @@
     "canonical_url": "/countries/united-states.html",
     "date_range": {
       "start": "2025-01-02",
-      "end": "2026-11-20"
+      "end": "2026-11-25"
     },
     "kpis": {
-      "total_laid_off": 221389,
-      "event_count": 462,
-      "headcount_event_count": 296,
-      "company_count": 339,
+      "total_laid_off": 221478,
+      "event_count": 466,
+      "headcount_event_count": 297,
+      "company_count": 343,
       "country_count": 1,
       "industry_count": 30,
       "high_intensity_event_count": 67
@@ -110,7 +110,7 @@
         },
         {
           "month": "2026-11",
-          "total_laid_off": 7838
+          "total_laid_off": 7927
         }
       ],
       "company_top": [
@@ -158,6 +158,26 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-11-25",
+          "company": "ECAM",
+          "num_laid_off": 89,
+          "percentage_laid_off": null,
+          "industry": "Security",
+          "country": "United States",
+          "stage": "Unknown",
+          "source": "https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/"
+        },
+        {
+          "date": "2026-11-23",
+          "company": "Gopuff",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Food",
+          "country": "United States",
+          "stage": "Series H",
+          "source": "https://technical.ly/entrepreneurship/gopuff-lays-off-it-and-people-ops-workers/"
+        },
         {
           "date": "2026-11-20",
           "company": "Enphase Energy",
@@ -287,30 +307,10 @@
           "country": "United States",
           "stage": "Series A",
           "source": "https://get.mem.ai/blog/mem-is-shutting-down"
-        },
-        {
-          "date": "2026-11-15",
-          "company": "Intel",
-          "num_laid_off": 57,
-          "percentage_laid_off": null,
-          "industry": "Hardware",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php"
-        },
-        {
-          "date": "2026-11-13",
-          "company": "SpaceX",
-          "num_laid_off": 60,
-          "percentage_laid_off": null,
-          "industry": "Transportation",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.theinformation.com/articles/elon-musks-ai-group-guts-grok-video-generation-team?rc=o3z1tk"
         }
       ]
     },
-    "summary": "United States has 221,389 reported tech layoffs across 462 public events from 2025-01-02 to 2026-11-20."
+    "summary": "United States has 221,478 reported tech layoffs across 466 public events from 2025-01-02 to 2026-11-25."
   },
   {
     "type": "country",
@@ -320,16 +320,16 @@
     "canonical_url": "/countries/india.html",
     "date_range": {
       "start": "2025-01-15",
-      "end": "2026-11-13"
+      "end": "2026-11-29"
     },
     "kpis": {
-      "total_laid_off": 13410,
-      "event_count": 67,
-      "headcount_event_count": 51,
-      "company_count": 56,
+      "total_laid_off": 13780,
+      "event_count": 70,
+      "headcount_event_count": 53,
+      "company_count": 59,
       "country_count": 1,
       "industry_count": 18,
-      "high_intensity_event_count": 25
+      "high_intensity_event_count": 26
     },
     "charts": {
       "monthly_trend": [
@@ -415,7 +415,7 @@
         },
         {
           "month": "2026-11",
-          "total_laid_off": 1500
+          "total_laid_off": 1870
         }
       ],
       "company_top": [
@@ -424,11 +424,11 @@
           "total_laid_off": 1500
         },
         {
-          "company": "Livspace",
+          "company": "Ola Electric",
           "total_laid_off": 1000
         },
         {
-          "company": "Ola Electric",
+          "company": "Livspace",
           "total_laid_off": 1000
         },
         {
@@ -456,13 +456,43 @@
           "total_laid_off": 500
         },
         {
-          "company": "Paytm",
+          "company": "GamesKraft",
           "total_laid_off": 400
         }
       ]
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-11-29",
+          "company": "Rocket",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
+          "industry": "Product",
+          "country": "India",
+          "stage": "Seed",
+          "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        },
+        {
+          "date": "2026-11-27",
+          "company": "Swiggy",
+          "num_laid_off": 340,
+          "percentage_laid_off": null,
+          "industry": "Food",
+          "country": "India",
+          "stage": "Unknown",
+          "source": "https://www.moneycontrol.com/news/business/startup/swiggy-s-quick-commerce-arm-instamart-to-let-go-of-340-employees-amid-ai-push-14090143.html"
+        },
+        {
+          "date": "2026-11-23",
+          "company": "Google",
+          "num_laid_off": 30,
+          "percentage_laid_off": null,
+          "industry": "Consumer",
+          "country": "India",
+          "stage": "Post-IPO",
+          "source": "https://x.com/GoogleCloud_IN/status/2124956253495472164"
+        },
         {
           "date": "2026-11-13",
           "company": "Zupee",
@@ -582,40 +612,267 @@
           "country": "India",
           "stage": "Seed",
           "source": "https://inc42.com/buzz/koo-cofounder-mayank-bidawatka-shuts-new-startup-picsee/"
-        },
-        {
-          "date": "2026-07-03",
-          "company": "CorroHealth",
-          "num_laid_off": 800,
-          "percentage_laid_off": null,
-          "industry": "Healthcare",
-          "country": "India",
-          "stage": "Private Equity",
-          "source": "https://www.onmanorama.com/news/kerala/2026/07/03/kerala-job-cuts-protest.html"
-        },
-        {
-          "date": "2026-06-26",
-          "company": "JiviAI",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Healthcare",
-          "country": "India",
-          "stage": "Seed",
-          "source": "https://entrackr.com/exclusive/exclusive-jiviai-shuts-down-founder-ankur-jain-may-rejoin-bharatpe-12108207"
-        },
-        {
-          "date": "2026-06-22",
-          "company": "91Trucks",
-          "num_laid_off": 100,
-          "percentage_laid_off": 0.7,
-          "industry": "Transportation",
-          "country": "India",
-          "stage": "Series A",
-          "source": "https://entrackr.com/exclusive/exclusive-91trucks-lays-off-nearly-70-workforce-shuts-stores-as-growth-slows-12061133"
         }
       ]
     },
-    "summary": "India has 13,410 reported tech layoffs across 67 public events from 2025-01-15 to 2026-11-13."
+    "summary": "India has 13,780 reported tech layoffs across 70 public events from 2025-01-15 to 2026-11-29."
+  },
+  {
+    "type": "country",
+    "name": "Germany",
+    "slug": "germany",
+    "title": "Tech Layoffs by Country: Germany",
+    "canonical_url": "/countries/germany.html",
+    "date_range": {
+      "start": "2025-01-10",
+      "end": "2026-11-27"
+    },
+    "kpis": {
+      "total_laid_off": 12540,
+      "event_count": 20,
+      "headcount_event_count": 14,
+      "company_count": 19,
+      "country_count": 1,
+      "industry_count": 13,
+      "high_intensity_event_count": 4
+    },
+    "charts": {
+      "monthly_trend": [
+        {
+          "month": "2025-01",
+          "total_laid_off": 930
+        },
+        {
+          "month": "2025-03",
+          "total_laid_off": 340
+        },
+        {
+          "month": "2025-04",
+          "total_laid_off": 200
+        },
+        {
+          "month": "2025-10",
+          "total_laid_off": 165
+        },
+        {
+          "month": "2026-01",
+          "total_laid_off": 50
+        },
+        {
+          "month": "2026-03",
+          "total_laid_off": 100
+        },
+        {
+          "month": "2026-05",
+          "total_laid_off": 467
+        },
+        {
+          "month": "2026-08",
+          "total_laid_off": 98
+        },
+        {
+          "month": "2026-11",
+          "total_laid_off": 10190
+        }
+      ],
+      "company_top": [
+        {
+          "company": "SAP",
+          "total_laid_off": 10000
+        },
+        {
+          "company": "Wayfair",
+          "total_laid_off": 1070
+        },
+        {
+          "company": "DeepL",
+          "total_laid_off": 250
+        },
+        {
+          "company": "Forto",
+          "total_laid_off": 200
+        },
+        {
+          "company": "SUSE",
+          "total_laid_off": 190
+        },
+        {
+          "company": "Staffbase",
+          "total_laid_off": 176
+        },
+        {
+          "company": "Personio",
+          "total_laid_off": 165
+        },
+        {
+          "company": "Chrono24",
+          "total_laid_off": 110
+        },
+        {
+          "company": "Enpal",
+          "total_laid_off": 100
+        },
+        {
+          "company": "Infineon",
+          "total_laid_off": 98
+        }
+      ]
+    },
+    "tables": {
+      "recent_events": [
+        {
+          "date": "2026-11-27",
+          "company": "SAP",
+          "num_laid_off": 10000,
+          "percentage_laid_off": null,
+          "industry": "Other",
+          "country": "Germany",
+          "stage": "Post-IPO",
+          "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+        },
+        {
+          "date": "2026-11-02",
+          "company": "SUSE",
+          "num_laid_off": 190,
+          "percentage_laid_off": 0.1,
+          "industry": "Infrastructure",
+          "country": "Germany",
+          "stage": "Acquired",
+          "source": "https://www.theregister.com/software/2026/11/02/suse-to-cut-one-in-ten-employees-because-of-ai/5306950"
+        },
+        {
+          "date": "2026-09-03",
+          "company": "Hale",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
+          "industry": "Healthcare",
+          "country": "Germany",
+          "stage": "Seed",
+          "source": "https://femtechinsider.com/pelvic-pain-startup-hale-announces-closure/"
+        },
+        {
+          "date": "2026-08-06",
+          "company": "Infineon",
+          "num_laid_off": 98,
+          "percentage_laid_off": null,
+          "industry": "Manufacturing",
+          "country": "Germany",
+          "stage": "Post-IPO",
+          "source": "https://www.abc15.com/news/business/german-semiconductor-firm-shutters-mesa-plant-lays-off-workers"
+        },
+        {
+          "date": "2026-06-16",
+          "company": "Matter Labs",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Crypto",
+          "country": "Germany",
+          "stage": "Unknown",
+          "source": "https://x.com/gluk64/status/2066964567884747146"
+        },
+        {
+          "date": "2026-05-11",
+          "company": "One Identity",
+          "num_laid_off": 41,
+          "percentage_laid_off": null,
+          "industry": "Security",
+          "country": "Germany",
+          "stage": "Unknown",
+          "source": "https://www.heise.de/news/Verlagerung-ins-Ausland-One-Identity-schliesst-Entwicklung-in-Deutschland-11287793.html"
+        },
+        {
+          "date": "2026-05-08",
+          "company": "Staffbase",
+          "num_laid_off": 176,
+          "percentage_laid_off": 0.22,
+          "industry": "Other",
+          "country": "Germany",
+          "stage": "Series E",
+          "source": "https://www.msn.com/de-de/finanzen/top-stories/harter-einschnitt-bei-sachsens-einhorn-staffbase-streicht-jede-f%C3%BCnfte-stelle/ar-AA22HHQv"
+        },
+        {
+          "date": "2026-05-07",
+          "company": "DeepL",
+          "num_laid_off": 250,
+          "percentage_laid_off": 0.21,
+          "industry": "AI",
+          "country": "Germany",
+          "stage": "Unknown",
+          "source": "https://www.linkedin.com/pulse/important-update-deepl-jarek-kutylowski-66yxe/"
+        },
+        {
+          "date": "2026-03-27",
+          "company": "Enpal",
+          "num_laid_off": 100,
+          "percentage_laid_off": null,
+          "industry": "Energy",
+          "country": "Germany",
+          "stage": "Series E",
+          "source": "https://www.businessinsider.de/gruenderszene/business/enpal-alle-zugaenge-kurz-nach-bekanntgabe-gesperrt-fast-100-mitarbeiter-entlassen/"
+        },
+        {
+          "date": "2026-03-26",
+          "company": "Quandoo",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
+          "industry": "Food",
+          "country": "Germany",
+          "stage": "Acquired",
+          "source": "https://finance.yahoo.com/markets/stocks/articles/quandoo-shut-restaurant-booking-platform-112913577.html"
+        },
+        {
+          "date": "2026-01-14",
+          "company": "Aleph Alpha",
+          "num_laid_off": 50,
+          "percentage_laid_off": 0.16,
+          "industry": "AI",
+          "country": "Germany",
+          "stage": "Series B",
+          "source": "https://www.startbase.com/news/aleph-alpha-baut-rund-50-stellen-ab/"
+        },
+        {
+          "date": "2025-12-11",
+          "company": "EyeEm",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
+          "industry": "Other",
+          "country": "Germany",
+          "stage": "Acquired",
+          "source": "https://petapixel.com/2025/12/11/eyeem-is-shutting-down/"
+        },
+        {
+          "date": "2025-10-29",
+          "company": "Personio",
+          "num_laid_off": 165,
+          "percentage_laid_off": 0.1,
+          "industry": "HR",
+          "country": "Germany",
+          "stage": "Series E",
+          "source": "Internal memo"
+        },
+        {
+          "date": "2025-07-28",
+          "company": "Eyeo",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.4,
+          "industry": "Other",
+          "country": "Germany",
+          "stage": "Unknown",
+          "source": "https://www.adexchanger.com/privacy/eyeo-names-new-ceo-cuts-40-of-staff-and-refocuses-the-business-on-privacy/"
+        },
+        {
+          "date": "2025-04-12",
+          "company": "Forto",
+          "num_laid_off": 200,
+          "percentage_laid_off": null,
+          "industry": "Logistics",
+          "country": "Germany",
+          "stage": "Series D",
+          "source": "https://www.businessinsider.de/gruenderszene/automotive-mobility/forto-entlassungen-gruende/"
+        }
+      ]
+    },
+    "summary": "Germany has 12,540 reported tech layoffs across 20 public events from 2025-01-10 to 2026-11-27."
   },
   {
     "type": "country",
@@ -1768,278 +2025,21 @@
   },
   {
     "type": "country",
-    "name": "Germany",
-    "slug": "germany",
-    "title": "Tech Layoffs by Country: Germany",
-    "canonical_url": "/countries/germany.html",
-    "date_range": {
-      "start": "2025-01-10",
-      "end": "2026-11-02"
-    },
-    "kpis": {
-      "total_laid_off": 2540,
-      "event_count": 19,
-      "headcount_event_count": 13,
-      "company_count": 18,
-      "country_count": 1,
-      "industry_count": 13,
-      "high_intensity_event_count": 4
-    },
-    "charts": {
-      "monthly_trend": [
-        {
-          "month": "2025-01",
-          "total_laid_off": 930
-        },
-        {
-          "month": "2025-03",
-          "total_laid_off": 340
-        },
-        {
-          "month": "2025-04",
-          "total_laid_off": 200
-        },
-        {
-          "month": "2025-10",
-          "total_laid_off": 165
-        },
-        {
-          "month": "2026-01",
-          "total_laid_off": 50
-        },
-        {
-          "month": "2026-03",
-          "total_laid_off": 100
-        },
-        {
-          "month": "2026-05",
-          "total_laid_off": 467
-        },
-        {
-          "month": "2026-08",
-          "total_laid_off": 98
-        },
-        {
-          "month": "2026-11",
-          "total_laid_off": 190
-        }
-      ],
-      "company_top": [
-        {
-          "company": "Wayfair",
-          "total_laid_off": 1070
-        },
-        {
-          "company": "DeepL",
-          "total_laid_off": 250
-        },
-        {
-          "company": "Forto",
-          "total_laid_off": 200
-        },
-        {
-          "company": "SUSE",
-          "total_laid_off": 190
-        },
-        {
-          "company": "Staffbase",
-          "total_laid_off": 176
-        },
-        {
-          "company": "Personio",
-          "total_laid_off": 165
-        },
-        {
-          "company": "Chrono24",
-          "total_laid_off": 110
-        },
-        {
-          "company": "Enpal",
-          "total_laid_off": 100
-        },
-        {
-          "company": "Infineon",
-          "total_laid_off": 98
-        },
-        {
-          "company": "HeyJobs",
-          "total_laid_off": 90
-        }
-      ]
-    },
-    "tables": {
-      "recent_events": [
-        {
-          "date": "2026-11-02",
-          "company": "SUSE",
-          "num_laid_off": 190,
-          "percentage_laid_off": 0.1,
-          "industry": "Infrastructure",
-          "country": "Germany",
-          "stage": "Acquired",
-          "source": "https://www.theregister.com/software/2026/11/02/suse-to-cut-one-in-ten-employees-because-of-ai/5306950"
-        },
-        {
-          "date": "2026-09-03",
-          "company": "Hale",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Healthcare",
-          "country": "Germany",
-          "stage": "Seed",
-          "source": "https://femtechinsider.com/pelvic-pain-startup-hale-announces-closure/"
-        },
-        {
-          "date": "2026-08-06",
-          "company": "Infineon",
-          "num_laid_off": 98,
-          "percentage_laid_off": null,
-          "industry": "Manufacturing",
-          "country": "Germany",
-          "stage": "Post-IPO",
-          "source": "https://www.abc15.com/news/business/german-semiconductor-firm-shutters-mesa-plant-lays-off-workers"
-        },
-        {
-          "date": "2026-06-16",
-          "company": "Matter Labs",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Crypto",
-          "country": "Germany",
-          "stage": "Unknown",
-          "source": "https://x.com/gluk64/status/2066964567884747146"
-        },
-        {
-          "date": "2026-05-11",
-          "company": "One Identity",
-          "num_laid_off": 41,
-          "percentage_laid_off": null,
-          "industry": "Security",
-          "country": "Germany",
-          "stage": "Unknown",
-          "source": "https://www.heise.de/news/Verlagerung-ins-Ausland-One-Identity-schliesst-Entwicklung-in-Deutschland-11287793.html"
-        },
-        {
-          "date": "2026-05-08",
-          "company": "Staffbase",
-          "num_laid_off": 176,
-          "percentage_laid_off": 0.22,
-          "industry": "Other",
-          "country": "Germany",
-          "stage": "Series E",
-          "source": "https://www.msn.com/de-de/finanzen/top-stories/harter-einschnitt-bei-sachsens-einhorn-staffbase-streicht-jede-f%C3%BCnfte-stelle/ar-AA22HHQv"
-        },
-        {
-          "date": "2026-05-07",
-          "company": "DeepL",
-          "num_laid_off": 250,
-          "percentage_laid_off": 0.21,
-          "industry": "AI",
-          "country": "Germany",
-          "stage": "Unknown",
-          "source": "https://www.linkedin.com/pulse/important-update-deepl-jarek-kutylowski-66yxe/"
-        },
-        {
-          "date": "2026-03-27",
-          "company": "Enpal",
-          "num_laid_off": 100,
-          "percentage_laid_off": null,
-          "industry": "Energy",
-          "country": "Germany",
-          "stage": "Series E",
-          "source": "https://www.businessinsider.de/gruenderszene/business/enpal-alle-zugaenge-kurz-nach-bekanntgabe-gesperrt-fast-100-mitarbeiter-entlassen/"
-        },
-        {
-          "date": "2026-03-26",
-          "company": "Quandoo",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Food",
-          "country": "Germany",
-          "stage": "Acquired",
-          "source": "https://finance.yahoo.com/markets/stocks/articles/quandoo-shut-restaurant-booking-platform-112913577.html"
-        },
-        {
-          "date": "2026-01-14",
-          "company": "Aleph Alpha",
-          "num_laid_off": 50,
-          "percentage_laid_off": 0.16,
-          "industry": "AI",
-          "country": "Germany",
-          "stage": "Series B",
-          "source": "https://www.startbase.com/news/aleph-alpha-baut-rund-50-stellen-ab/"
-        },
-        {
-          "date": "2025-12-11",
-          "company": "EyeEm",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Other",
-          "country": "Germany",
-          "stage": "Acquired",
-          "source": "https://petapixel.com/2025/12/11/eyeem-is-shutting-down/"
-        },
-        {
-          "date": "2025-10-29",
-          "company": "Personio",
-          "num_laid_off": 165,
-          "percentage_laid_off": 0.1,
-          "industry": "HR",
-          "country": "Germany",
-          "stage": "Series E",
-          "source": "Internal memo"
-        },
-        {
-          "date": "2025-07-28",
-          "company": "Eyeo",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.4,
-          "industry": "Other",
-          "country": "Germany",
-          "stage": "Unknown",
-          "source": "https://www.adexchanger.com/privacy/eyeo-names-new-ceo-cuts-40-of-staff-and-refocuses-the-business-on-privacy/"
-        },
-        {
-          "date": "2025-04-12",
-          "company": "Forto",
-          "num_laid_off": 200,
-          "percentage_laid_off": null,
-          "industry": "Logistics",
-          "country": "Germany",
-          "stage": "Series D",
-          "source": "https://www.businessinsider.de/gruenderszene/automotive-mobility/forto-entlassungen-gruende/"
-        },
-        {
-          "date": "2025-03-07",
-          "company": "Wayfair",
-          "num_laid_off": 340,
-          "percentage_laid_off": null,
-          "industry": "Retail",
-          "country": "Germany",
-          "stage": "Post-IPO",
-          "source": "https://finance.yahoo.com/news/retailer-wayfair-restructures-technology-team-135556649.html"
-        }
-      ]
-    },
-    "summary": "Germany has 2,540 reported tech layoffs across 19 public events from 2025-01-10 to 2026-11-02."
-  },
-  {
-    "type": "country",
     "name": "United Kingdom",
     "slug": "united-kingdom",
     "title": "Tech Layoffs by Country: United Kingdom",
     "canonical_url": "/countries/united-kingdom.html",
     "date_range": {
       "start": "2025-01-21",
-      "end": "2026-11-02"
+      "end": "2026-11-23"
     },
     "kpis": {
-      "total_laid_off": 1922,
-      "event_count": 21,
-      "headcount_event_count": 9,
-      "company_count": 20,
+      "total_laid_off": 2072,
+      "event_count": 22,
+      "headcount_event_count": 10,
+      "company_count": 21,
       "country_count": 1,
-      "industry_count": 14,
+      "industry_count": 15,
       "high_intensity_event_count": 4
     },
     "charts": {
@@ -2071,6 +2071,10 @@
         {
           "month": "2026-07",
           "total_laid_off": 100
+        },
+        {
+          "month": "2026-11",
+          "total_laid_off": 150
         }
       ],
       "company_top": [
@@ -2089,6 +2093,10 @@
         {
           "company": "Deliveroo",
           "total_laid_off": 187
+        },
+        {
+          "company": "Skyscanner",
+          "total_laid_off": 150
         },
         {
           "company": "Nothing",
@@ -2114,6 +2122,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-11-23",
+          "company": "Skyscanner",
+          "num_laid_off": 150,
+          "percentage_laid_off": 0.1,
+          "industry": "Travel",
+          "country": "United Kingdom",
+          "stage": "Acquired",
+          "source": "https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration"
+        },
         {
           "date": "2026-11-02",
           "company": "Netflix",
@@ -2253,20 +2271,10 @@
           "country": "United Kingdom",
           "stage": "Series D",
           "source": "https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/"
-        },
-        {
-          "date": "2025-05-01",
-          "company": "Beam",
-          "num_laid_off": 200,
-          "percentage_laid_off": 1.0,
-          "industry": "Other",
-          "country": "United Kingdom",
-          "stage": "Unknown",
-          "source": "https://sifted.eu/articles/beam-robotics-shuts-down"
         }
       ]
     },
-    "summary": "United Kingdom has 1,922 reported tech layoffs across 21 public events from 2025-01-21 to 2026-11-02."
+    "summary": "United Kingdom has 2,072 reported tech layoffs across 22 public events from 2025-01-21 to 2026-11-23."
   },
   {
     "type": "country",

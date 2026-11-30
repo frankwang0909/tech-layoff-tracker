@@ -4,45 +4,49 @@
   "status": "rolling",
   "date_range": {
     "start": "2026-10-01",
-    "end": "2026-11-20"
+    "end": "2026-11-29"
   },
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-11-29",
   "canonical_url": "/reports/quarterly/2026-Q4.html",
   "kpis": {
-    "total_laid_off": 19035,
-    "event_count": 82,
-    "headcount_event_count": 47,
-    "company_count": 78,
+    "total_laid_off": 29644,
+    "event_count": 90,
+    "headcount_event_count": 52,
+    "company_count": 86,
     "country_count": 12,
     "industry_count": 24,
-    "average_layoffs_per_headcount_event": 405.0,
-    "median_layoffs_per_headcount_event": 200.0,
-    "high_intensity_event_count": 11
+    "average_layoffs_per_headcount_event": 570.08,
+    "median_layoffs_per_headcount_event": 195.0,
+    "high_intensity_event_count": 12
   },
   "comparisons": {
     "previous_period": {
       "period": "2026-Q3",
       "total_laid_off": 21502,
       "event_count": 122,
-      "total_laid_off_delta": -2467,
-      "total_laid_off_pct_change": -0.1147,
-      "event_count_delta": -40,
-      "event_count_pct_change": -0.3279,
+      "total_laid_off_delta": 8142,
+      "total_laid_off_pct_change": 0.3787,
+      "event_count_delta": -32,
+      "event_count_pct_change": -0.2623,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-Q4",
       "total_laid_off": 29724,
       "event_count": 71,
-      "total_laid_off_delta": -10689,
-      "total_laid_off_pct_change": -0.3596,
-      "event_count_delta": 11,
-      "event_count_pct_change": 0.1549,
+      "total_laid_off_delta": -80,
+      "total_laid_off_pct_change": -0.0027,
+      "event_count_delta": 19,
+      "event_count_pct_change": 0.2676,
       "note": null
     }
   },
   "charts": {
     "company_top": [
+      {
+        "company": "SAP",
+        "total_laid_off": 10000
+      },
       {
         "company": "Amdocs",
         "total_laid_off": 3000
@@ -78,13 +82,13 @@
       {
         "company": "Innodata",
         "total_laid_off": 550
-      },
-      {
-        "company": "Nice",
-        "total_laid_off": 500
       }
     ],
     "industry_top": [
+      {
+        "industry": "Other",
+        "total_laid_off": 11715
+      },
       {
         "industry": "Support",
         "total_laid_off": 3970
@@ -95,11 +99,7 @@
       },
       {
         "industry": "Consumer",
-        "total_laid_off": 1971
-      },
-      {
-        "industry": "Other",
-        "total_laid_off": 1715
+        "total_laid_off": 2001
       },
       {
         "industry": "Retail",
@@ -114,12 +114,12 @@
         "total_laid_off": 1000
       },
       {
-        "industry": "Marketing",
-        "total_laid_off": 769
+        "industry": "Security",
+        "total_laid_off": 783
       },
       {
-        "industry": "Security",
-        "total_laid_off": 694
+        "industry": "Marketing",
+        "total_laid_off": 769
       },
       {
         "industry": "Data",
@@ -129,15 +129,19 @@
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 12236
+        "total_laid_off": 12325
+      },
+      {
+        "country": "Germany",
+        "total_laid_off": 10190
+      },
+      {
+        "country": "India",
+        "total_laid_off": 2420
       },
       {
         "country": "Israel",
         "total_laid_off": 2315
-      },
-      {
-        "country": "India",
-        "total_laid_off": 2050
       },
       {
         "country": "Australia",
@@ -156,30 +160,26 @@
         "total_laid_off": 200
       },
       {
-        "country": "Germany",
-        "total_laid_off": 190
+        "country": "United Kingdom",
+        "total_laid_off": 150
       },
       {
         "country": "Finland",
         "total_laid_off": 108
-      },
-      {
-        "country": "Nigeria",
-        "total_laid_off": 40
       }
     ],
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 14256
+        "total_laid_off": 24286
       },
       {
         "stage": "Unknown",
-        "total_laid_off": 1801
+        "total_laid_off": 2230
       },
       {
         "stage": "Acquired",
-        "total_laid_off": 1476
+        "total_laid_off": 1626
       },
       {
         "stage": "Series B",
@@ -217,7 +217,7 @@
       },
       {
         "bucket": "10-24%",
-        "event_count": 14
+        "event_count": 15
       },
       {
         "bucket": "25-49%",
@@ -235,6 +235,16 @@
   },
   "tables": {
     "largest_events": [
+      {
+        "date": "2026-11-27",
+        "company": "SAP",
+        "num_laid_off": 10000,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Germany",
+        "stage": "Post-IPO",
+        "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+      },
       {
         "date": "2026-11-12",
         "company": "Amdocs",
@@ -324,19 +334,79 @@
         "country": "India",
         "stage": "Post-IPO",
         "source": "https://www.ndtv.com/india-news/us-ai-company-innodata-cuts-nearly-550-jobs-in-india-employees-lose-laptop-access-12248583"
-      },
-      {
-        "date": "2026-11-03",
-        "company": "Nice",
-        "num_laid_off": 500,
-        "percentage_laid_off": 0.05,
-        "industry": "Support",
-        "country": "Israel",
-        "stage": "Unknown",
-        "source": "https://www.calcalistech.com/ctechnews/article/selqjgkso"
       }
     ],
     "recent_events": [
+      {
+        "date": "2026-11-29",
+        "company": "Rocket",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Product",
+        "country": "India",
+        "stage": "Seed",
+        "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      },
+      {
+        "date": "2026-11-27",
+        "company": "Swiggy",
+        "num_laid_off": 340,
+        "percentage_laid_off": null,
+        "industry": "Food",
+        "country": "India",
+        "stage": "Unknown",
+        "source": "https://www.moneycontrol.com/news/business/startup/swiggy-s-quick-commerce-arm-instamart-to-let-go-of-340-employees-amid-ai-push-14090143.html"
+      },
+      {
+        "date": "2026-11-27",
+        "company": "SAP",
+        "num_laid_off": 10000,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Germany",
+        "stage": "Post-IPO",
+        "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+      },
+      {
+        "date": "2026-11-25",
+        "company": "ECAM",
+        "num_laid_off": 89,
+        "percentage_laid_off": null,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Unknown",
+        "source": "https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Skyscanner",
+        "num_laid_off": 150,
+        "percentage_laid_off": 0.1,
+        "industry": "Travel",
+        "country": "United Kingdom",
+        "stage": "Acquired",
+        "source": "https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Google",
+        "num_laid_off": 30,
+        "percentage_laid_off": null,
+        "industry": "Consumer",
+        "country": "India",
+        "stage": "Post-IPO",
+        "source": "https://x.com/GoogleCloud_IN/status/2124956253495472164"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Gopuff",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Food",
+        "country": "United States",
+        "stage": "Series H",
+        "source": "https://technical.ly/entrepreneurship/gopuff-lays-off-it-and-people-ops-workers/"
+      },
       {
         "date": "2026-11-20",
         "company": "Enphase Energy",
@@ -359,16 +429,6 @@
       },
       {
         "date": "2026-11-19",
-        "company": "Crunchbase",
-        "num_laid_off": 67,
-        "percentage_laid_off": null,
-        "industry": "Sales",
-        "country": "United States",
-        "stage": "Series D",
-        "source": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php"
-      },
-      {
-        "date": "2026-11-19",
         "company": "Cisco",
         "num_laid_off": null,
         "percentage_laid_off": null,
@@ -376,6 +436,16 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.sdxcentral.com/news/cisco-lays-off-more-employees/"
+      },
+      {
+        "date": "2026-11-19",
+        "company": "Crunchbase",
+        "num_laid_off": 67,
+        "percentage_laid_off": null,
+        "industry": "Sales",
+        "country": "United States",
+        "stage": "Series D",
+        "source": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php"
       },
       {
         "date": "2026-11-19",
@@ -449,16 +519,6 @@
       },
       {
         "date": "2026-11-16",
-        "company": "Mem",
-        "num_laid_off": null,
-        "percentage_laid_off": 1.0,
-        "industry": "Consumer",
-        "country": "United States",
-        "stage": "Series A",
-        "source": "https://get.mem.ai/blog/mem-is-shutting-down"
-      },
-      {
-        "date": "2026-11-16",
         "company": "Athenahealth",
         "num_laid_off": null,
         "percentage_laid_off": 0.04,
@@ -469,76 +529,26 @@
       },
       {
         "date": "2026-11-16",
-        "company": "F-Secure",
-        "num_laid_off": 108,
-        "percentage_laid_off": 0.18,
-        "industry": "Security",
-        "country": "Finland",
-        "stage": "Post-IPO",
-        "source": "https://investors.f-secure.com/en/releases?publicationId=50202938-34b2-46f9-925b-a3ed8cc1ca8a"
-      },
-      {
-        "date": "2026-11-16",
-        "company": "GoHealth",
-        "num_laid_off": 103,
-        "percentage_laid_off": null,
-        "industry": "Healthcare",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://hoodline.com/2026/11/gohealth-to-cut-103-chicago-hq-jobs-after-a-6-6-billion-ipo/"
-      },
-      {
-        "date": "2026-11-16",
-        "company": "Cellebrite",
-        "num_laid_off": 1200,
-        "percentage_laid_off": null,
-        "industry": "Other",
-        "country": "Israel",
-        "stage": "Post-IPO",
-        "source": "https://www.calcalistech.com/ctechnews/article/c7953589s"
-      },
-      {
-        "date": "2026-11-15",
-        "company": "Intel",
-        "num_laid_off": 57,
-        "percentage_laid_off": null,
-        "industry": "Hardware",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php"
-      },
-      {
-        "date": "2026-11-15",
-        "company": "eToro",
-        "num_laid_off": null,
-        "percentage_laid_off": null,
-        "industry": "Finance",
-        "country": "Israel",
-        "stage": "Unknown",
-        "source": "https://www.calcalistech.com/ctechnews/article/kz5juy6e0"
-      },
-      {
-        "date": "2026-11-13",
-        "company": "SpaceX",
-        "num_laid_off": 60,
-        "percentage_laid_off": null,
-        "industry": "Transportation",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.theinformation.com/articles/elon-musks-ai-group-guts-grok-video-generation-team?rc=o3z1tk"
-      },
-      {
-        "date": "2026-11-13",
-        "company": "Zupee",
+        "company": "Mem",
         "num_laid_off": null,
         "percentage_laid_off": 1.0,
         "industry": "Consumer",
-        "country": "India",
-        "stage": "Series B",
-        "source": "https://inc42.com/buzz/why-zupees-ai-pivot-was-a-smokescreen-for-its-shutdown/?login=1"
+        "country": "United States",
+        "stage": "Series A",
+        "source": "https://get.mem.ai/blog/mem-is-shutting-down"
       }
     ],
     "high_intensity_events": [
+      {
+        "date": "2026-11-29",
+        "company": "Rocket",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Product",
+        "country": "India",
+        "stage": "Seed",
+        "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      },
       {
         "date": "2026-11-16",
         "company": "Mem",
@@ -628,24 +638,14 @@
         "country": "Israel",
         "stage": "Series B",
         "source": "https://www.calcalistech.com/ctechnews/article/5nu7gxmim"
-      },
-      {
-        "date": "2026-11-05",
-        "company": "SoundHound",
-        "num_laid_off": null,
-        "percentage_laid_off": 0.27,
-        "industry": "Other",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://cryptobriefing.com/soundhound-ai-cuts-27-percent-workforce/"
       }
     ]
   },
   "insights": [
-    "2026-Q4 includes 82 public layoff events and 19,035 reported layoffs.",
-    "The largest company contributor is Amdocs with 3,000 reported layoffs.",
+    "2026-Q4 includes 90 public layoff events and 29,644 reported layoffs.",
+    "The largest company contributor is SAP with 10,000 reported layoffs.",
     "The leading named industry is Support with 3,970 reported layoffs.",
-    "11 events report a layoff percentage of 25% or higher."
+    "12 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

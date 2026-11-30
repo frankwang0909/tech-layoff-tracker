@@ -1,0 +1,293 @@
+{
+  "report_type": "weekly",
+  "period": "2026-W48",
+  "status": "rolling",
+  "date_range": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "updated_at": "2026-11-29",
+  "canonical_url": "/reports/weekly/2026-W48.html",
+  "kpis": {
+    "total_laid_off": 10609,
+    "event_count": 7,
+    "headcount_event_count": 5,
+    "company_count": 7,
+    "country_count": 4,
+    "industry_count": 6,
+    "average_layoffs_per_headcount_event": 2121.8,
+    "median_layoffs_per_headcount_event": 150.0,
+    "high_intensity_event_count": 1
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-W47",
+      "total_laid_off": 1945,
+      "event_count": 16,
+      "total_laid_off_delta": 8664,
+      "total_laid_off_pct_change": 4.4545,
+      "event_count_delta": -9,
+      "event_count_pct_change": -0.5625,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-W48",
+      "total_laid_off": 4350,
+      "event_count": 3,
+      "total_laid_off_delta": 6259,
+      "total_laid_off_pct_change": 1.4389,
+      "event_count_delta": 4,
+      "event_count_pct_change": 1.3333,
+      "note": null
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "SAP",
+        "total_laid_off": 10000
+      },
+      {
+        "company": "Swiggy",
+        "total_laid_off": 340
+      },
+      {
+        "company": "Skyscanner",
+        "total_laid_off": 150
+      },
+      {
+        "company": "ECAM",
+        "total_laid_off": 89
+      },
+      {
+        "company": "Google",
+        "total_laid_off": 30
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Other",
+        "total_laid_off": 10000
+      },
+      {
+        "industry": "Food",
+        "total_laid_off": 340
+      },
+      {
+        "industry": "Travel",
+        "total_laid_off": 150
+      },
+      {
+        "industry": "Security",
+        "total_laid_off": 89
+      },
+      {
+        "industry": "Consumer",
+        "total_laid_off": 30
+      }
+    ],
+    "country_top": [
+      {
+        "country": "Germany",
+        "total_laid_off": 10000
+      },
+      {
+        "country": "India",
+        "total_laid_off": 370
+      },
+      {
+        "country": "United Kingdom",
+        "total_laid_off": 150
+      },
+      {
+        "country": "United States",
+        "total_laid_off": 89
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 10030
+      },
+      {
+        "stage": "Unknown",
+        "total_laid_off": 429
+      },
+      {
+        "stage": "Acquired",
+        "total_laid_off": 150
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 0
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 1
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 0
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-11-27",
+        "company": "SAP",
+        "num_laid_off": 10000,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Germany",
+        "stage": "Post-IPO",
+        "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+      },
+      {
+        "date": "2026-11-27",
+        "company": "Swiggy",
+        "num_laid_off": 340,
+        "percentage_laid_off": null,
+        "industry": "Food",
+        "country": "India",
+        "stage": "Unknown",
+        "source": "https://www.moneycontrol.com/news/business/startup/swiggy-s-quick-commerce-arm-instamart-to-let-go-of-340-employees-amid-ai-push-14090143.html"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Skyscanner",
+        "num_laid_off": 150,
+        "percentage_laid_off": 0.1,
+        "industry": "Travel",
+        "country": "United Kingdom",
+        "stage": "Acquired",
+        "source": "https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration"
+      },
+      {
+        "date": "2026-11-25",
+        "company": "ECAM",
+        "num_laid_off": 89,
+        "percentage_laid_off": null,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Unknown",
+        "source": "https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Google",
+        "num_laid_off": 30,
+        "percentage_laid_off": null,
+        "industry": "Consumer",
+        "country": "India",
+        "stage": "Post-IPO",
+        "source": "https://x.com/GoogleCloud_IN/status/2124956253495472164"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-11-29",
+        "company": "Rocket",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Product",
+        "country": "India",
+        "stage": "Seed",
+        "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      },
+      {
+        "date": "2026-11-27",
+        "company": "SAP",
+        "num_laid_off": 10000,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Germany",
+        "stage": "Post-IPO",
+        "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+      },
+      {
+        "date": "2026-11-27",
+        "company": "Swiggy",
+        "num_laid_off": 340,
+        "percentage_laid_off": null,
+        "industry": "Food",
+        "country": "India",
+        "stage": "Unknown",
+        "source": "https://www.moneycontrol.com/news/business/startup/swiggy-s-quick-commerce-arm-instamart-to-let-go-of-340-employees-amid-ai-push-14090143.html"
+      },
+      {
+        "date": "2026-11-25",
+        "company": "ECAM",
+        "num_laid_off": 89,
+        "percentage_laid_off": null,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Unknown",
+        "source": "https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Skyscanner",
+        "num_laid_off": 150,
+        "percentage_laid_off": 0.1,
+        "industry": "Travel",
+        "country": "United Kingdom",
+        "stage": "Acquired",
+        "source": "https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Google",
+        "num_laid_off": 30,
+        "percentage_laid_off": null,
+        "industry": "Consumer",
+        "country": "India",
+        "stage": "Post-IPO",
+        "source": "https://x.com/GoogleCloud_IN/status/2124956253495472164"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Gopuff",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Food",
+        "country": "United States",
+        "stage": "Series H",
+        "source": "https://technical.ly/entrepreneurship/gopuff-lays-off-it-and-people-ops-workers/"
+      }
+    ],
+    "high_intensity_events": [
+      {
+        "date": "2026-11-29",
+        "company": "Rocket",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Product",
+        "country": "India",
+        "stage": "Seed",
+        "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      }
+    ]
+  },
+  "insights": [
+    "2026-W48 includes 7 public layoff events and 10,609 reported layoffs.",
+    "The largest company contributor is SAP with 10,000 reported layoffs.",
+    "The leading named industry is Food with 340 reported layoffs.",
+    "1 events report a layoff percentage of 25% or higher."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

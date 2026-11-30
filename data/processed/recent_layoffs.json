@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-11-29",
+    "company": "Rocket",
+    "num_laid_off": null,
+    "percentage_laid_off": 1.0,
+    "industry": "Product",
+    "country": "India",
+    "stage": "Seed",
+    "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+  },
+  {
+    "date": "2026-11-27",
+    "company": "Swiggy",
+    "num_laid_off": 340,
+    "percentage_laid_off": null,
+    "industry": "Food",
+    "country": "India",
+    "stage": "Unknown",
+    "source": "https://www.moneycontrol.com/news/business/startup/swiggy-s-quick-commerce-arm-instamart-to-let-go-of-340-employees-amid-ai-push-14090143.html"
+  },
+  {
+    "date": "2026-11-27",
+    "company": "SAP",
+    "num_laid_off": 10000,
+    "percentage_laid_off": null,
+    "industry": "Other",
+    "country": "Germany",
+    "stage": "Post-IPO",
+    "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+  },
+  {
+    "date": "2026-11-25",
+    "company": "ECAM",
+    "num_laid_off": 89,
+    "percentage_laid_off": null,
+    "industry": "Security",
+    "country": "United States",
+    "stage": "Unknown",
+    "source": "https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/"
+  },
+  {
+    "date": "2026-11-23",
+    "company": "Google",
+    "num_laid_off": 30,
+    "percentage_laid_off": null,
+    "industry": "Consumer",
+    "country": "India",
+    "stage": "Post-IPO",
+    "source": "https://x.com/GoogleCloud_IN/status/2124956253495472164"
+  },
+  {
+    "date": "2026-11-23",
+    "company": "Gopuff",
+    "num_laid_off": null,
+    "percentage_laid_off": null,
+    "industry": "Food",
+    "country": "United States",
+    "stage": "Series H",
+    "source": "https://technical.ly/entrepreneurship/gopuff-lays-off-it-and-people-ops-workers/"
+  },
+  {
+    "date": "2026-11-23",
+    "company": "Skyscanner",
+    "num_laid_off": 150,
+    "percentage_laid_off": 0.1,
+    "industry": "Travel",
+    "country": "United Kingdom",
+    "stage": "Acquired",
+    "source": "https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration"
+  },
+  {
     "date": "2026-11-20",
     "company": "Enphase Energy",
     "num_laid_off": 320,
@@ -31,16 +101,6 @@
   },
   {
     "date": "2026-11-19",
-    "company": "Cisco",
-    "num_laid_off": null,
-    "percentage_laid_off": null,
-    "industry": "Infrastructure",
-    "country": "United States",
-    "stage": "Post-IPO",
-    "source": "https://www.sdxcentral.com/news/cisco-lays-off-more-employees/"
-  },
-  {
-    "date": "2026-11-19",
     "company": "Kuda",
     "num_laid_off": 40,
     "percentage_laid_off": 0.07,
@@ -50,73 +110,13 @@
     "source": "https://guardian.ng/business-services/rising-costs-push-kuda-to-cut-40-jobs-across-seven-countries/"
   },
   {
-    "date": "2026-11-18",
-    "company": "Tipalti",
+    "date": "2026-11-19",
+    "company": "Cisco",
     "num_laid_off": null,
     "percentage_laid_off": null,
-    "industry": "Finance",
-    "country": "United States",
-    "stage": "Series F",
-    "source": "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7"
-  },
-  {
-    "date": "2026-11-18",
-    "company": "Yelp",
-    "num_laid_off": null,
-    "percentage_laid_off": 0.05,
-    "industry": "Consumer",
+    "industry": "Infrastructure",
     "country": "United States",
     "stage": "Post-IPO",
-    "source": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm"
-  },
-  {
-    "date": "2026-11-17",
-    "company": "Bubble",
-    "num_laid_off": null,
-    "percentage_laid_off": null,
-    "industry": "Product",
-    "country": "United States",
-    "stage": "Series A",
-    "source": "https://www.linkedin.com/feed/update/urn:li:share:7528533406423613440/"
-  },
-  {
-    "date": "2026-11-17",
-    "company": "Intel",
-    "num_laid_off": null,
-    "percentage_laid_off": null,
-    "industry": "Hardware",
-    "country": "United States",
-    "stage": "Post-IPO",
-    "source": "https://www.businessinsider.com/intel-layoffs-restructuring-ceo-lip-bu-tan-2026-11"
-  },
-  {
-    "date": "2026-11-17",
-    "company": "Salesforce",
-    "num_laid_off": null,
-    "percentage_laid_off": null,
-    "industry": "Sales",
-    "country": "United States",
-    "stage": "Post-IPO",
-    "source": "https://www.businessinsider.com/salesforce-starts-cutting-more-jobs-internal-messages-show-2026-11"
-  },
-  {
-    "date": "2026-11-16",
-    "company": "Cardlytics",
-    "num_laid_off": 30,
-    "percentage_laid_off": 0.15,
-    "industry": "Marketing",
-    "country": "United States",
-    "stage": "Post-IPO",
-    "source": "https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm"
-  },
-  {
-    "date": "2026-11-16",
-    "company": "Athenahealth",
-    "num_laid_off": null,
-    "percentage_laid_off": 0.04,
-    "industry": "Healthcare",
-    "country": "United States",
-    "stage": "Acquired",
-    "source": "https://www.bostonglobe.com/2026/11/16/business/athenahealth-layoff-4-percent-bain-capital/"
+    "source": "https://www.sdxcentral.com/news/cisco-lays-off-more-employees/"
   }
 ]

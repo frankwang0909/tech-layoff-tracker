@@ -6,15 +6,15 @@
     "start": "2026-11-09",
     "end": "2026-11-15"
   },
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-11-29",
   "canonical_url": "/reports/weekly/2026-W46.html",
   "kpis": {
     "total_laid_off": 5213,
-    "event_count": 15,
+    "event_count": 16,
     "headcount_event_count": 9,
-    "company_count": 15,
+    "company_count": 16,
     "country_count": 3,
-    "industry_count": 11,
+    "industry_count": 12,
     "average_layoffs_per_headcount_event": 579.22,
     "median_layoffs_per_headcount_event": 80.0,
     "high_intensity_event_count": 2
@@ -26,8 +26,8 @@
       "event_count": 18,
       "total_laid_off_delta": -514,
       "total_laid_off_pct_change": -0.0898,
-      "event_count_delta": -3,
-      "event_count_pct_change": -0.1667,
+      "event_count_delta": -2,
+      "event_count_pct_change": -0.1111,
       "note": null
     },
     "same_period_last_year": {
@@ -36,8 +36,8 @@
       "event_count": 9,
       "total_laid_off_delta": 2576,
       "total_laid_off_pct_change": 0.9769,
-      "event_count_delta": 6,
-      "event_count_pct_change": 0.6667,
+      "event_count_delta": 7,
+      "event_count_pct_change": 0.7778,
       "note": null
     }
   },
@@ -291,6 +291,16 @@
       },
       {
         "date": "2026-11-13",
+        "company": "MegaETH",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.2,
+        "industry": "Crypto",
+        "country": "United States",
+        "stage": "Unknown",
+        "source": "https://www.theblock.co/news/business/2026-11-13-megaeth-mega-layoffs-20-percent-restructuring-440206"
+      },
+      {
+        "date": "2026-11-13",
         "company": "Zupee",
         "num_laid_off": null,
         "percentage_laid_off": 1.0,
@@ -434,7 +444,7 @@
     ]
   },
   "insights": [
-    "2026-W46 includes 15 public layoff events and 5,213 reported layoffs.",
+    "2026-W46 includes 16 public layoff events and 5,213 reported layoffs.",
     "The largest company contributor is Amdocs with 3,000 reported layoffs.",
     "The leading named industry is Support with 3,270 reported layoffs.",
     "2 events report a layoff percentage of 25% or higher."

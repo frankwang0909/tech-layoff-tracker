@@ -4,17 +4,17 @@
   "status": "final",
   "date_range": {
     "start": "2025-07-21",
-    "end": "2025-07-24"
+    "end": "2025-07-27"
   },
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-11-29",
   "canonical_url": "/reports/weekly/2025-W30.html",
   "kpis": {
     "total_laid_off": 112,
-    "event_count": 6,
+    "event_count": 7,
     "headcount_event_count": 2,
-    "company_count": 6,
+    "company_count": 7,
     "country_count": 4,
-    "industry_count": 6,
+    "industry_count": 7,
     "average_layoffs_per_headcount_event": 56.0,
     "median_layoffs_per_headcount_event": 56.0,
     "high_intensity_event_count": 3
@@ -26,8 +26,8 @@
       "event_count": 9,
       "total_laid_off_delta": -589,
       "total_laid_off_pct_change": -0.8402,
-      "event_count_delta": -3,
-      "event_count_pct_change": -0.3333,
+      "event_count_delta": -2,
+      "event_count_pct_change": -0.2222,
       "note": null
     },
     "same_period_last_year": {
@@ -130,6 +130,16 @@
     ],
     "recent_events": [
       {
+        "date": "2025-07-27",
+        "company": "Napster",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "AI",
+        "country": "United States",
+        "stage": "Unknown",
+        "source": "https://gamesbeat.com/napster-formerly-infinite-reality-lays-off-some-of-its-team-exclusive/"
+      },
+      {
         "date": "2025-07-24",
         "company": "Ohm Mobility",
         "num_laid_off": null,
@@ -224,7 +234,7 @@
     ]
   },
   "insights": [
-    "2025-W30 includes 6 public layoff events and 112 reported layoffs.",
+    "2025-W30 includes 7 public layoff events and 112 reported layoffs.",
     "The largest company contributor is PlaxidityX with 65 reported layoffs.",
     "The leading named industry is Security with 65 reported layoffs.",
     "3 events report a layoff percentage of 25% or higher."

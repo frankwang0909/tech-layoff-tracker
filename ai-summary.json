@@ -4,9 +4,9 @@
   "generated_from": "data/processed/*.json",
   "data_range": {
     "start": "2025-01-06",
-    "end": "2026-11-27"
+    "end": "2026-11-30"
   },
-  "summary": "Tech Layoff Tracker reports 283,932 public tech layoffs from 2025-01-06 to 2026-11-27. The dataset covers 396 companies across 27 countries or regions. The largest month is 2026-06 with 26,663 reported layoffs. The top company is Amazon; the leading named industry is Hardware; and the leading country or region is United States.",
+  "summary": "Tech Layoff Tracker reports 283,962 public tech layoffs from 2025-01-06 to 2026-11-30. The dataset covers 396 companies across 27 countries or regions. The largest month is 2026-06 with 26,663 reported layoffs. The top company is Amazon; the leading named industry is Hardware; and the leading country or region is United States.",
   "facts": [
     {
       "name": "Canonical analysis URL",
@@ -14,15 +14,15 @@
     },
     {
       "name": "Data range",
-      "value": "2025-01-06 to 2026-11-27"
+      "value": "2025-01-06 to 2026-11-30"
     },
     {
       "name": "Total reported layoffs",
-      "value": "283,932"
+      "value": "283,962"
     },
     {
       "name": "2026 YTD reported layoffs",
-      "value": "161,326"
+      "value": "161,356"
     },
     {
       "name": "Companies affected",
@@ -46,19 +46,19 @@
     },
     {
       "name": "Leading country or region",
-      "value": "United States (221,478 layoffs)"
+      "value": "United States (221,508 layoffs)"
     }
   ],
   "insights": [
     "Amazon is the highest-ranked company by reported layoffs in the current company summary, with 31,970 layoffs.",
     "Hardware is the largest industry category, accounting for 52,219 reported layoffs.",
-    "United States is the leading country or region in the current dataset, with 221,478 reported layoffs.",
+    "United States is the leading country or region in the current dataset, with 221,508 reported layoffs.",
     "The peak month is 2026-06, with 26,663 reported layoffs."
   ],
   "faq": [
     {
       "question": "What is the latest tech layoff trend?",
-      "answer": "The current data covers 2025-01-06 to 2026-11-27. The month with the highest reported layoff total is 2026-06."
+      "answer": "The current data covers 2025-01-06 to 2026-11-30. The month with the highest reported layoff total is 2026-06."
     },
     {
       "question": "Which tech company had the most layoffs in this dataset?",
@@ -159,8 +159,8 @@
       {
         "name": "United States",
         "canonical_url": "https://tech.debugcanada.com/countries/united-states.html",
-        "total_laid_off": 221478,
-        "event_count": 466
+        "total_laid_off": 221508,
+        "event_count": 467
       },
       {
         "name": "India",

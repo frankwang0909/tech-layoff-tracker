@@ -7,12 +7,12 @@
     "canonical_url": "/countries/united-states.html",
     "date_range": {
       "start": "2025-01-02",
-      "end": "2026-11-25"
+      "end": "2026-11-30"
     },
     "kpis": {
-      "total_laid_off": 221478,
-      "event_count": 466,
-      "headcount_event_count": 297,
+      "total_laid_off": 221508,
+      "event_count": 467,
+      "headcount_event_count": 298,
       "company_count": 343,
       "country_count": 1,
       "industry_count": 30,
@@ -110,7 +110,7 @@
         },
         {
           "month": "2026-11",
-          "total_laid_off": 7927
+          "total_laid_off": 7957
         }
       ],
       "company_top": [
@@ -158,6 +158,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-11-30",
+          "company": "Automattic",
+          "num_laid_off": 30,
+          "percentage_laid_off": null,
+          "industry": "Other",
+          "country": "United States",
+          "stage": "Series E",
+          "source": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
+        },
         {
           "date": "2026-11-25",
           "company": "ECAM",
@@ -270,23 +280,13 @@
         },
         {
           "date": "2026-11-16",
-          "company": "GoHealth",
-          "num_laid_off": 103,
-          "percentage_laid_off": null,
-          "industry": "Healthcare",
+          "company": "Mem",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
+          "industry": "Consumer",
           "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://hoodline.com/2026/11/gohealth-to-cut-103-chicago-hq-jobs-after-a-6-6-billion-ipo/"
-        },
-        {
-          "date": "2026-11-16",
-          "company": "Cardlytics",
-          "num_laid_off": 30,
-          "percentage_laid_off": 0.15,
-          "industry": "Marketing",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm"
+          "stage": "Series A",
+          "source": "https://get.mem.ai/blog/mem-is-shutting-down"
         },
         {
           "date": "2026-11-16",
@@ -300,17 +300,17 @@
         },
         {
           "date": "2026-11-16",
-          "company": "Mem",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Consumer",
+          "company": "Cardlytics",
+          "num_laid_off": 30,
+          "percentage_laid_off": 0.15,
+          "industry": "Marketing",
           "country": "United States",
-          "stage": "Series A",
-          "source": "https://get.mem.ai/blog/mem-is-shutting-down"
+          "stage": "Post-IPO",
+          "source": "https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm"
         }
       ]
     },
-    "summary": "United States has 221,478 reported tech layoffs across 466 public events from 2025-01-02 to 2026-11-25."
+    "summary": "United States has 221,508 reported tech layoffs across 467 public events from 2025-01-02 to 2026-11-30."
   },
   {
     "type": "country",

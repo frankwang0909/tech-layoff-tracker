@@ -4,19 +4,19 @@
   "status": "rolling",
   "date_range": {
     "start": "2026-11-02",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "canonical_url": "/reports/monthly/2026-11.html",
   "kpis": {
-    "total_laid_off": 23494,
-    "event_count": 57,
-    "headcount_event_count": 32,
-    "company_count": 56,
+    "total_laid_off": 23524,
+    "event_count": 58,
+    "headcount_event_count": 33,
+    "company_count": 57,
     "country_count": 8,
     "industry_count": 22,
-    "average_layoffs_per_headcount_event": 734.19,
-    "median_layoffs_per_headcount_event": 105.5,
+    "average_layoffs_per_headcount_event": 712.85,
+    "median_layoffs_per_headcount_event": 103.0,
     "high_intensity_event_count": 8
   },
   "comparisons": {
@@ -24,20 +24,20 @@
       "period": "2026-10",
       "total_laid_off": 6150,
       "event_count": 33,
-      "total_laid_off_delta": 17344,
-      "total_laid_off_pct_change": 2.8202,
-      "event_count_delta": 24,
-      "event_count_pct_change": 0.7273,
+      "total_laid_off_delta": 17374,
+      "total_laid_off_pct_change": 2.825,
+      "event_count_delta": 25,
+      "event_count_pct_change": 0.7576,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-11",
       "total_laid_off": 8932,
       "event_count": 25,
-      "total_laid_off_delta": 14562,
-      "total_laid_off_pct_change": 1.6303,
-      "event_count_delta": 32,
-      "event_count_pct_change": 1.28,
+      "total_laid_off_delta": 14592,
+      "total_laid_off_pct_change": 1.6337,
+      "event_count_delta": 33,
+      "event_count_pct_change": 1.32,
       "note": null
     }
   },
@@ -87,7 +87,7 @@
     "industry_top": [
       {
         "industry": "Other",
-        "total_laid_off": 11315
+        "total_laid_off": 11345
       },
       {
         "industry": "Support",
@@ -133,7 +133,7 @@
       },
       {
         "country": "United States",
-        "total_laid_off": 7927
+        "total_laid_off": 7957
       },
       {
         "country": "India",
@@ -182,16 +182,16 @@
         "total_laid_off": 108
       },
       {
+        "stage": "Series E",
+        "total_laid_off": 96
+      },
+      {
         "stage": "Subsidiary",
         "total_laid_off": 80
       },
       {
         "stage": "Series D",
         "total_laid_off": 67
-      },
-      {
-        "stage": "Series E",
-        "total_laid_off": 66
       }
     ],
     "layoff_pct_distribution": [
@@ -230,16 +230,6 @@
         "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
       },
       {
-        "date": "2026-11-12",
-        "company": "Amdocs",
-        "num_laid_off": 3000,
-        "percentage_laid_off": 0.1,
-        "industry": "Support",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.calcalistech.com/ctechnews/article/dp8busmx8"
-      },
-      {
         "date": "2026-11-03",
         "company": "Fiserv",
         "num_laid_off": 3000,
@@ -248,6 +238,16 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.reuters.com/business/world-at-work/fiserv-cuts-3000-employees-contractor-jobs-under-new-ceo-2026-11-03/"
+      },
+      {
+        "date": "2026-11-12",
+        "company": "Amdocs",
+        "num_laid_off": 3000,
+        "percentage_laid_off": 0.1,
+        "industry": "Support",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/dp8busmx8"
       },
       {
         "date": "2026-11-11",
@@ -310,17 +310,27 @@
         "source": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825"
       },
       {
-        "date": "2026-11-03",
-        "company": "Angi",
+        "date": "2026-11-02",
+        "company": "Squarespace",
         "num_laid_off": 300,
-        "percentage_laid_off": null,
-        "industry": "Consumer",
+        "percentage_laid_off": 0.19,
+        "industry": "Product",
         "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://ir.angi.com/node/13486/html"
+        "stage": "Acquired",
+        "source": "https://www.theverge.com/tech/1024447/squarespace-layoffs-19-percent"
       }
     ],
     "recent_events": [
+      {
+        "date": "2026-11-30",
+        "company": "Automattic",
+        "num_laid_off": 30,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Series E",
+        "source": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
+      },
       {
         "date": "2026-11-29",
         "company": "Rocket",
@@ -333,16 +343,6 @@
       },
       {
         "date": "2026-11-27",
-        "company": "Swiggy",
-        "num_laid_off": 340,
-        "percentage_laid_off": null,
-        "industry": "Food",
-        "country": "India",
-        "stage": "Unknown",
-        "source": "https://www.moneycontrol.com/news/business/startup/swiggy-s-quick-commerce-arm-instamart-to-let-go-of-340-employees-amid-ai-push-14090143.html"
-      },
-      {
-        "date": "2026-11-27",
         "company": "SAP",
         "num_laid_off": 10000,
         "percentage_laid_off": null,
@@ -350,6 +350,16 @@
         "country": "Germany",
         "stage": "Post-IPO",
         "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
+      },
+      {
+        "date": "2026-11-27",
+        "company": "Swiggy",
+        "num_laid_off": 340,
+        "percentage_laid_off": null,
+        "industry": "Food",
+        "country": "India",
+        "stage": "Unknown",
+        "source": "https://www.moneycontrol.com/news/business/startup/swiggy-s-quick-commerce-arm-instamart-to-let-go-of-340-employees-amid-ai-push-14090143.html"
       },
       {
         "date": "2026-11-25",
@@ -360,6 +370,16 @@
         "country": "United States",
         "stage": "Unknown",
         "source": "https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/"
+      },
+      {
+        "date": "2026-11-23",
+        "company": "Skyscanner",
+        "num_laid_off": 150,
+        "percentage_laid_off": 0.1,
+        "industry": "Travel",
+        "country": "United Kingdom",
+        "stage": "Acquired",
+        "source": "https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration"
       },
       {
         "date": "2026-11-23",
@@ -380,16 +400,6 @@
         "country": "United States",
         "stage": "Series H",
         "source": "https://technical.ly/entrepreneurship/gopuff-lays-off-it-and-people-ops-workers/"
-      },
-      {
-        "date": "2026-11-23",
-        "company": "Skyscanner",
-        "num_laid_off": 150,
-        "percentage_laid_off": 0.1,
-        "industry": "Travel",
-        "country": "United Kingdom",
-        "stage": "Acquired",
-        "source": "https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration"
       },
       {
         "date": "2026-11-20",
@@ -463,16 +473,6 @@
       },
       {
         "date": "2026-11-17",
-        "company": "Intel",
-        "num_laid_off": null,
-        "percentage_laid_off": null,
-        "industry": "Hardware",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.businessinsider.com/intel-layoffs-restructuring-ceo-lip-bu-tan-2026-11"
-      },
-      {
-        "date": "2026-11-17",
         "company": "Salesforce",
         "num_laid_off": null,
         "percentage_laid_off": null,
@@ -480,6 +480,16 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.businessinsider.com/salesforce-starts-cutting-more-jobs-internal-messages-show-2026-11"
+      },
+      {
+        "date": "2026-11-17",
+        "company": "Intel",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Hardware",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.businessinsider.com/intel-layoffs-restructuring-ceo-lip-bu-tan-2026-11"
       },
       {
         "date": "2026-11-17",
@@ -510,16 +520,6 @@
         "country": "Finland",
         "stage": "Post-IPO",
         "source": "https://investors.f-secure.com/en/releases?publicationId=50202938-34b2-46f9-925b-a3ed8cc1ca8a"
-      },
-      {
-        "date": "2026-11-16",
-        "company": "GoHealth",
-        "num_laid_off": 103,
-        "percentage_laid_off": null,
-        "industry": "Healthcare",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://hoodline.com/2026/11/gohealth-to-cut-103-chicago-hq-jobs-after-a-6-6-billion-ipo/"
       }
     ],
     "high_intensity_events": [
@@ -606,7 +606,7 @@
     ]
   },
   "insights": [
-    "2026-11 includes 57 public layoff events and 23,494 reported layoffs.",
+    "2026-11 includes 58 public layoff events and 23,524 reported layoffs.",
     "The largest company contributor is SAP with 10,000 reported layoffs.",
     "The leading named industry is Support with 3,770 reported layoffs.",
     "8 events report a layoff percentage of 25% or higher."

@@ -1,0 +1,129 @@
+{
+  "report_type": "weekly",
+  "period": "2026-W49",
+  "status": "rolling",
+  "date_range": {
+    "start": "2026-11-30",
+    "end": "2026-11-30"
+  },
+  "updated_at": "2026-11-30",
+  "canonical_url": "/reports/weekly/2026-W49.html",
+  "kpis": {
+    "total_laid_off": 30,
+    "event_count": 1,
+    "headcount_event_count": 1,
+    "company_count": 1,
+    "country_count": 1,
+    "industry_count": 1,
+    "average_layoffs_per_headcount_event": 30.0,
+    "median_layoffs_per_headcount_event": 30.0,
+    "high_intensity_event_count": 0
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-W48",
+      "total_laid_off": 10609,
+      "event_count": 7,
+      "total_laid_off_delta": -10579,
+      "total_laid_off_pct_change": -0.9972,
+      "event_count_delta": -6,
+      "event_count_pct_change": -0.8571,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-W49",
+      "total_laid_off": 220,
+      "event_count": 6,
+      "total_laid_off_delta": -190,
+      "total_laid_off_pct_change": -0.8636,
+      "event_count_delta": -5,
+      "event_count_pct_change": -0.8333,
+      "note": null
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Automattic",
+        "total_laid_off": 30
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Other",
+        "total_laid_off": 30
+      }
+    ],
+    "country_top": [
+      {
+        "country": "United States",
+        "total_laid_off": 30
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Series E",
+        "total_laid_off": 30
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 0
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 0
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 0
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-11-30",
+        "company": "Automattic",
+        "num_laid_off": 30,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Series E",
+        "source": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-11-30",
+        "company": "Automattic",
+        "num_laid_off": 30,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Series E",
+        "source": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
+      }
+    ],
+    "high_intensity_events": []
+  },
+  "insights": [
+    "2026-W49 includes 1 public layoff events and 30 reported layoffs.",
+    "The largest company contributor is Automattic with 30 reported layoffs.",
+    "The leading named industry is Other with 30 reported layoffs."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

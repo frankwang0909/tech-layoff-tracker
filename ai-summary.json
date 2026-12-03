@@ -4,9 +4,9 @@
   "generated_from": "data/processed/*.json",
   "data_range": {
     "start": "2025-01-06",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "summary": "Tech Layoff Tracker reports 283,962 public tech layoffs from 2025-01-06 to 2026-11-30. The dataset covers 396 companies across 27 countries or regions. The largest month is 2026-06 with 26,663 reported layoffs. The top company is Amazon; the leading named industry is Hardware; and the leading country or region is United States.",
+  "summary": "Tech Layoff Tracker reports 285,003 public tech layoffs from 2025-01-06 to 2026-12-02. The dataset covers 398 companies across 27 countries or regions. The largest month is 2026-06 with 26,663 reported layoffs. The top company is Amazon; the leading named industry is Hardware; and the leading country or region is United States.",
   "facts": [
     {
       "name": "Canonical analysis URL",
@@ -14,19 +14,19 @@
     },
     {
       "name": "Data range",
-      "value": "2025-01-06 to 2026-11-30"
+      "value": "2025-01-06 to 2026-12-02"
     },
     {
       "name": "Total reported layoffs",
-      "value": "283,962"
+      "value": "285,003"
     },
     {
       "name": "2026 YTD reported layoffs",
-      "value": "161,356"
+      "value": "162,397"
     },
     {
       "name": "Companies affected",
-      "value": "396"
+      "value": "398"
     },
     {
       "name": "Countries or regions",
@@ -46,19 +46,19 @@
     },
     {
       "name": "Leading country or region",
-      "value": "United States (221,508 layoffs)"
+      "value": "United States (222,110 layoffs)"
     }
   ],
   "insights": [
     "Amazon is the highest-ranked company by reported layoffs in the current company summary, with 31,970 layoffs.",
     "Hardware is the largest industry category, accounting for 52,219 reported layoffs.",
-    "United States is the leading country or region in the current dataset, with 221,508 reported layoffs.",
+    "United States is the leading country or region in the current dataset, with 222,110 reported layoffs.",
     "The peak month is 2026-06, with 26,663 reported layoffs."
   ],
   "faq": [
     {
       "question": "What is the latest tech layoff trend?",
-      "answer": "The current data covers 2025-01-06 to 2026-11-30. The month with the highest reported layoff total is 2026-06."
+      "answer": "The current data covers 2025-01-06 to 2026-12-02. The month with the highest reported layoff total is 2026-06."
     },
     {
       "question": "Which tech company had the most layoffs in this dataset?",
@@ -104,13 +104,13 @@
         "name": "Retail",
         "canonical_url": "https://tech.debugcanada.com/industries/retail.html",
         "total_laid_off": 38179,
-        "event_count": 53
+        "event_count": 54
       },
       {
         "name": "Consumer",
         "canonical_url": "https://tech.debugcanada.com/industries/consumer.html",
-        "total_laid_off": 29509,
-        "event_count": 96
+        "total_laid_off": 29884,
+        "event_count": 97
       },
       {
         "name": "Finance",
@@ -127,8 +127,8 @@
       {
         "name": "Sales",
         "canonical_url": "https://tech.debugcanada.com/industries/sales.html",
-        "total_laid_off": 7188,
-        "event_count": 22
+        "total_laid_off": 7207,
+        "event_count": 23
       },
       {
         "name": "HR",
@@ -139,8 +139,8 @@
       {
         "name": "Security",
         "canonical_url": "https://tech.debugcanada.com/industries/security.html",
-        "total_laid_off": 5702,
-        "event_count": 43
+        "total_laid_off": 6097,
+        "event_count": 45
       },
       {
         "name": "Support",
@@ -159,8 +159,8 @@
       {
         "name": "United States",
         "canonical_url": "https://tech.debugcanada.com/countries/united-states.html",
-        "total_laid_off": 221508,
-        "event_count": 467
+        "total_laid_off": 222110,
+        "event_count": 471
       },
       {
         "name": "India",
@@ -177,8 +177,8 @@
       {
         "name": "Israel",
         "canonical_url": "https://tech.debugcanada.com/countries/israel.html",
-        "total_laid_off": 9953,
-        "event_count": 81
+        "total_laid_off": 10328,
+        "event_count": 82
       },
       {
         "name": "Australia",
@@ -195,8 +195,8 @@
       {
         "name": "Canada",
         "canonical_url": "https://tech.debugcanada.com/countries/canada.html",
-        "total_laid_off": 3693,
-        "event_count": 28
+        "total_laid_off": 3712,
+        "event_count": 29
       },
       {
         "name": "Netherlands",
@@ -207,8 +207,8 @@
       {
         "name": "United Kingdom",
         "canonical_url": "https://tech.debugcanada.com/countries/united-kingdom.html",
-        "total_laid_off": 2072,
-        "event_count": 22
+        "total_laid_off": 2117,
+        "event_count": 23
       },
       {
         "name": "Kenya",

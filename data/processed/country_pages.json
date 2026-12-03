@@ -7,16 +7,16 @@
     "canonical_url": "/countries/united-states.html",
     "date_range": {
       "start": "2025-01-02",
-      "end": "2026-11-30"
+      "end": "2026-12-02"
     },
     "kpis": {
-      "total_laid_off": 221508,
-      "event_count": 467,
-      "headcount_event_count": 298,
+      "total_laid_off": 222110,
+      "event_count": 471,
+      "headcount_event_count": 301,
       "company_count": 343,
       "country_count": 1,
       "industry_count": 30,
-      "high_intensity_event_count": 67
+      "high_intensity_event_count": 68
     },
     "charts": {
       "monthly_trend": [
@@ -111,6 +111,10 @@
         {
           "month": "2026-11",
           "total_laid_off": 7957
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 602
         }
       ],
       "company_top": [
@@ -152,12 +156,52 @@
         },
         {
           "company": "Cisco",
-          "total_laid_off": 4221
+          "total_laid_off": 4403
         }
       ]
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-02",
+          "company": "Flock Safety",
+          "num_laid_off": 350,
+          "percentage_laid_off": 0.28,
+          "industry": "Security",
+          "country": "United States",
+          "stage": "Series I",
+          "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+        },
+        {
+          "date": "2026-12-01",
+          "company": "LinkedIn",
+          "num_laid_off": 70,
+          "percentage_laid_off": null,
+          "industry": "Recruiting",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
+        },
+        {
+          "date": "2026-12-01",
+          "company": "Amazon",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Retail",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
+        },
+        {
+          "date": "2026-12-01",
+          "company": "Cisco",
+          "num_laid_off": 182,
+          "percentage_laid_off": null,
+          "industry": "Infrastructure",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
+        },
         {
           "date": "2026-11-30",
           "company": "Automattic",
@@ -250,26 +294,6 @@
         },
         {
           "date": "2026-11-17",
-          "company": "Bubble",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Product",
-          "country": "United States",
-          "stage": "Series A",
-          "source": "https://www.linkedin.com/feed/update/urn:li:share:7528533406423613440/"
-        },
-        {
-          "date": "2026-11-17",
-          "company": "Intel",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Hardware",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.businessinsider.com/intel-layoffs-restructuring-ceo-lip-bu-tan-2026-11"
-        },
-        {
-          "date": "2026-11-17",
           "company": "Salesforce",
           "num_laid_off": null,
           "percentage_laid_off": null,
@@ -279,38 +303,18 @@
           "source": "https://www.businessinsider.com/salesforce-starts-cutting-more-jobs-internal-messages-show-2026-11"
         },
         {
-          "date": "2026-11-16",
-          "company": "Mem",
+          "date": "2026-11-17",
+          "company": "Bubble",
           "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Consumer",
+          "percentage_laid_off": null,
+          "industry": "Product",
           "country": "United States",
           "stage": "Series A",
-          "source": "https://get.mem.ai/blog/mem-is-shutting-down"
-        },
-        {
-          "date": "2026-11-16",
-          "company": "Athenahealth",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.04,
-          "industry": "Healthcare",
-          "country": "United States",
-          "stage": "Acquired",
-          "source": "https://www.bostonglobe.com/2026/11/16/business/athenahealth-layoff-4-percent-bain-capital/"
-        },
-        {
-          "date": "2026-11-16",
-          "company": "Cardlytics",
-          "num_laid_off": 30,
-          "percentage_laid_off": 0.15,
-          "industry": "Marketing",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm"
+          "source": "https://www.linkedin.com/feed/update/urn:li:share:7528533406423613440/"
         }
       ]
     },
-    "summary": "United States has 221,508 reported tech layoffs across 467 public events from 2025-01-02 to 2026-11-30."
+    "summary": "United States has 222,110 reported tech layoffs across 471 public events from 2025-01-02 to 2026-12-02."
   },
   {
     "type": "country",
@@ -882,12 +886,12 @@
     "canonical_url": "/countries/israel.html",
     "date_range": {
       "start": "2025-01-06",
-      "end": "2026-11-16"
+      "end": "2026-12-02"
     },
     "kpis": {
-      "total_laid_off": 9953,
-      "event_count": 81,
-      "headcount_event_count": 56,
+      "total_laid_off": 10328,
+      "event_count": 82,
+      "headcount_event_count": 57,
       "company_count": 69,
       "country_count": 1,
       "industry_count": 24,
@@ -974,12 +978,16 @@
         {
           "month": "2026-11",
           "total_laid_off": 1830
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 375
         }
       ],
       "company_top": [
         {
           "company": "Playtika",
-          "total_laid_off": 1290
+          "total_laid_off": 1665
         },
         {
           "company": "Cellebrite",
@@ -1021,6 +1029,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-02",
+          "company": "Playtika",
+          "num_laid_off": 375,
+          "percentage_laid_off": 0.15,
+          "industry": "Consumer",
+          "country": "Israel",
+          "stage": "Post-IPO",
+          "source": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
+        },
         {
           "date": "2026-11-16",
           "company": "Cellebrite",
@@ -1160,20 +1178,10 @@
           "country": "Israel",
           "stage": "Post-IPO",
           "source": "https://www.calcalistech.com/ctechnews/article/bjhjpyfdfl"
-        },
-        {
-          "date": "2026-08-23",
-          "company": "Wi-Charge",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Manufacturing",
-          "country": "Israel",
-          "stage": "Series C",
-          "source": "https://www.calcalistech.com/ctechnews/article/ry3w7nodgg"
         }
       ]
     },
-    "summary": "Israel has 9,953 reported tech layoffs across 81 public events from 2025-01-06 to 2026-11-16."
+    "summary": "Israel has 10,328 reported tech layoffs across 82 public events from 2025-01-06 to 2026-12-02."
   },
   {
     "type": "country",
@@ -1603,13 +1611,13 @@
     "canonical_url": "/countries/canada.html",
     "date_range": {
       "start": "2025-02-05",
-      "end": "2026-10-13"
+      "end": "2026-12-01"
     },
     "kpis": {
-      "total_laid_off": 3693,
-      "event_count": 28,
-      "headcount_event_count": 17,
-      "company_count": 21,
+      "total_laid_off": 3712,
+      "event_count": 29,
+      "headcount_event_count": 18,
+      "company_count": 22,
       "country_count": 1,
       "industry_count": 15,
       "high_intensity_event_count": 6
@@ -1659,6 +1667,10 @@
         {
           "month": "2026-10",
           "total_laid_off": 250
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 19
         }
       ],
       "company_top": [
@@ -1706,6 +1718,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-01",
+          "company": "Proposify",
+          "num_laid_off": 19,
+          "percentage_laid_off": null,
+          "industry": "Sales",
+          "country": "Canada",
+          "stage": "Unknown",
+          "source": "https://www.linkedin.com/posts/kyleracki_today-is-a-sad-day-at-proposify-we-said-share-7533284856445886464-uLR3/"
+        },
         {
           "date": "2026-10-13",
           "company": "Lightspeed Commerce",
@@ -1845,20 +1867,10 @@
           "country": "Canada",
           "stage": "Private Equity",
           "source": "https://betakit.com/citing-market-conditions-loopio-cuts-12-percent-of-staff/"
-        },
-        {
-          "date": "2026-03-05",
-          "company": "SSense",
-          "num_laid_off": 215,
-          "percentage_laid_off": null,
-          "industry": "Retail",
-          "country": "Canada",
-          "stage": "Series A",
-          "source": "https://betakit.com/ssense-cut-more-than-200-jobs-days-after-founders-won-bid-to-buy-back-company/"
         }
       ]
     },
-    "summary": "Canada has 3,693 reported tech layoffs across 28 public events from 2025-02-05 to 2026-10-13."
+    "summary": "Canada has 3,712 reported tech layoffs across 29 public events from 2025-02-05 to 2026-12-01."
   },
   {
     "type": "country",
@@ -2031,16 +2043,16 @@
     "canonical_url": "/countries/united-kingdom.html",
     "date_range": {
       "start": "2025-01-21",
-      "end": "2026-11-23"
+      "end": "2026-11-30"
     },
     "kpis": {
-      "total_laid_off": 2072,
-      "event_count": 22,
-      "headcount_event_count": 10,
-      "company_count": 21,
+      "total_laid_off": 2117,
+      "event_count": 23,
+      "headcount_event_count": 11,
+      "company_count": 22,
       "country_count": 1,
       "industry_count": 15,
-      "high_intensity_event_count": 4
+      "high_intensity_event_count": 5
     },
     "charts": {
       "monthly_trend": [
@@ -2074,7 +2086,7 @@
         },
         {
           "month": "2026-11",
-          "total_laid_off": 150
+          "total_laid_off": 195
         }
       ],
       "company_top": [
@@ -2083,11 +2095,11 @@
           "total_laid_off": 1000
         },
         {
-          "company": "Beam",
+          "company": "Zepz",
           "total_laid_off": 200
         },
         {
-          "company": "Zepz",
+          "company": "Beam",
           "total_laid_off": 200
         },
         {
@@ -2115,13 +2127,23 @@
           "total_laid_off": 50
         },
         {
-          "company": "Logically",
-          "total_laid_off": 40
+          "company": "PortSwigger",
+          "total_laid_off": 45
         }
       ]
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-11-30",
+          "company": "PortSwigger",
+          "num_laid_off": 45,
+          "percentage_laid_off": 0.25,
+          "industry": "Security",
+          "country": "United Kingdom",
+          "stage": "Unknown",
+          "source": "https://x.com/DafyddStuttard/status/2127797850570432868"
+        },
         {
           "date": "2026-11-23",
           "company": "Skyscanner",
@@ -2261,20 +2283,10 @@
           "country": "United Kingdom",
           "stage": "Acquired",
           "source": "https://www.wsj.com/tech/tiktok-to-lay-off-hundreds-of-u-k-content-moderators-in-ai-push-d040ae21"
-        },
-        {
-          "date": "2025-05-20",
-          "company": "Builder.ai",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "AI",
-          "country": "United Kingdom",
-          "stage": "Series D",
-          "source": "https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/"
         }
       ]
     },
-    "summary": "United Kingdom has 2,072 reported tech layoffs across 22 public events from 2025-01-21 to 2026-11-23."
+    "summary": "United Kingdom has 2,117 reported tech layoffs across 23 public events from 2025-01-21 to 2026-11-30."
   },
   {
     "type": "country",

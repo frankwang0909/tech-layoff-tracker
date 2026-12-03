@@ -292,11 +292,11 @@
     "canonical_url": "/industries/retail.html",
     "date_range": {
       "start": "2025-01-10",
-      "end": "2026-10-28"
+      "end": "2026-12-01"
     },
     "kpis": {
       "total_laid_off": 38179,
-      "event_count": 53,
+      "event_count": 54,
       "headcount_event_count": 35,
       "company_count": 32,
       "country_count": 11,
@@ -419,6 +419,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-01",
+          "company": "Amazon",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Retail",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
+        },
         {
           "date": "2026-10-28",
           "company": "Amazon",
@@ -558,20 +568,10 @@
           "country": "Indonesia",
           "stage": "Acquired",
           "source": "https://www.techinasia.com/tiktok-confirms-layoffs-in-indonesia"
-        },
-        {
-          "date": "2026-06-23",
-          "company": "Lazada Group",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.05,
-          "industry": "Retail",
-          "country": "Singapore",
-          "stage": "Acquired",
-          "source": "https://www.techinasia.com/lazada-cuts-5-workforce-sea-market-review"
         }
       ]
     },
-    "summary": "Retail has 38,179 reported tech layoffs across 53 public events from 2025-01-10 to 2026-10-28."
+    "summary": "Retail has 38,179 reported tech layoffs across 54 public events from 2025-01-10 to 2026-12-01."
   },
   {
     "type": "industry",
@@ -581,12 +581,12 @@
     "canonical_url": "/industries/consumer.html",
     "date_range": {
       "start": "2025-01-27",
-      "end": "2026-11-23"
+      "end": "2026-12-02"
     },
     "kpis": {
-      "total_laid_off": 29509,
-      "event_count": 96,
-      "headcount_event_count": 64,
+      "total_laid_off": 29884,
+      "event_count": 97,
+      "headcount_event_count": 65,
       "company_count": 62,
       "country_count": 10,
       "industry_count": 1,
@@ -681,6 +681,10 @@
         {
           "month": "2026-11",
           "total_laid_off": 1601
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 375
         }
       ],
       "company_top": [
@@ -690,7 +694,7 @@
         },
         {
           "company": "Playtika",
-          "total_laid_off": 1290
+          "total_laid_off": 1665
         },
         {
           "company": "Canva",
@@ -728,6 +732,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-02",
+          "company": "Playtika",
+          "num_laid_off": 375,
+          "percentage_laid_off": 0.15,
+          "industry": "Consumer",
+          "country": "Israel",
+          "stage": "Post-IPO",
+          "source": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
+        },
         {
           "date": "2026-11-23",
           "company": "Google",
@@ -867,20 +881,10 @@
           "country": "Israel",
           "stage": "Unknown",
           "source": "https://www.calcalistech.com/ctechnews/article/hyrsiu7hfg"
-        },
-        {
-          "date": "2026-07-20",
-          "company": "Magic Leap",
-          "num_laid_off": 193,
-          "percentage_laid_off": null,
-          "industry": "Consumer",
-          "country": "United States",
-          "stage": "Series E",
-          "source": "https://roadtovr.com/magic-leap-lay-off-2026-waveguide-pivot/"
         }
       ]
     },
-    "summary": "Consumer has 29,509 reported tech layoffs across 96 public events from 2025-01-27 to 2026-11-23."
+    "summary": "Consumer has 29,884 reported tech layoffs across 97 public events from 2025-01-27 to 2026-12-02."
   },
   {
     "type": "industry",
@@ -1480,13 +1484,13 @@
     "canonical_url": "/industries/sales.html",
     "date_range": {
       "start": "2025-02-03",
-      "end": "2026-11-19"
+      "end": "2026-12-01"
     },
     "kpis": {
-      "total_laid_off": 7188,
-      "event_count": 22,
-      "headcount_event_count": 18,
-      "company_count": 13,
+      "total_laid_off": 7207,
+      "event_count": 23,
+      "headcount_event_count": 19,
+      "company_count": 14,
       "country_count": 5,
       "industry_count": 1,
       "high_intensity_event_count": 3
@@ -1544,6 +1548,10 @@
         {
           "month": "2026-11",
           "total_laid_off": 67
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 19
         }
       ],
       "company_top": [
@@ -1591,6 +1599,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-01",
+          "company": "Proposify",
+          "num_laid_off": 19,
+          "percentage_laid_off": null,
+          "industry": "Sales",
+          "country": "Canada",
+          "stage": "Unknown",
+          "source": "https://www.linkedin.com/posts/kyleracki_today-is-a-sad-day-at-proposify-we-said-share-7533284856445886464-uLR3/"
+        },
         {
           "date": "2026-11-19",
           "company": "Crunchbase",
@@ -1730,20 +1748,10 @@
           "country": "United States",
           "stage": "Post-IPO",
           "source": "https://www.seattletimes.com/business/seattle-area-tech-layoffs-mount-with-salesforce-and-oracle-job-cuts/"
-        },
-        {
-          "date": "2025-09-03",
-          "company": "Salesforce",
-          "num_laid_off": 30,
-          "percentage_laid_off": null,
-          "industry": "Sales",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.thejournal.ie/salesforce-ireland-redundancies-6806486-Sep2025/"
         }
       ]
     },
-    "summary": "Sales has 7,188 reported tech layoffs across 22 public events from 2025-02-03 to 2026-11-19."
+    "summary": "Sales has 7,207 reported tech layoffs across 23 public events from 2025-02-03 to 2026-12-01."
   },
   {
     "type": "industry",
@@ -2006,16 +2014,16 @@
     "canonical_url": "/industries/security.html",
     "date_range": {
       "start": "2025-01-07",
-      "end": "2026-11-25"
+      "end": "2026-12-02"
     },
     "kpis": {
-      "total_laid_off": 5702,
-      "event_count": 43,
-      "headcount_event_count": 34,
-      "company_count": 36,
+      "total_laid_off": 6097,
+      "event_count": 45,
+      "headcount_event_count": 36,
+      "company_count": 37,
       "country_count": 6,
       "industry_count": 1,
-      "high_intensity_event_count": 7
+      "high_intensity_event_count": 9
     },
     "charts": {
       "monthly_trend": [
@@ -2089,13 +2097,21 @@
         },
         {
           "month": "2026-11",
-          "total_laid_off": 263
+          "total_laid_off": 308
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 350
         }
       ],
       "company_top": [
         {
           "company": "Cloudflare",
           "total_laid_off": 1100
+        },
+        {
+          "company": "Flock Safety",
+          "total_laid_off": 620
         },
         {
           "company": "CrowdStrike",
@@ -2118,15 +2134,11 @@
           "total_laid_off": 300
         },
         {
-          "company": "Flock Safety",
-          "total_laid_off": 270
-        },
-        {
-          "company": "XM Cyber",
+          "company": "Arctic Wolf",
           "total_laid_off": 250
         },
         {
-          "company": "Arctic Wolf",
+          "company": "XM Cyber",
           "total_laid_off": 250
         },
         {
@@ -2137,6 +2149,26 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-02",
+          "company": "Flock Safety",
+          "num_laid_off": 350,
+          "percentage_laid_off": 0.28,
+          "industry": "Security",
+          "country": "United States",
+          "stage": "Series I",
+          "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+        },
+        {
+          "date": "2026-11-30",
+          "company": "PortSwigger",
+          "num_laid_off": 45,
+          "percentage_laid_off": 0.25,
+          "industry": "Security",
+          "country": "United Kingdom",
+          "stage": "Unknown",
+          "source": "https://x.com/DafyddStuttard/status/2127797850570432868"
+        },
         {
           "date": "2026-11-25",
           "company": "ECAM",
@@ -2266,30 +2298,10 @@
           "country": "United States",
           "stage": "Series F",
           "source": "https://www.calcalistech.com/ctechnews/article/c48f8h988"
-        },
-        {
-          "date": "2026-06-24",
-          "company": "Cyberbit",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Security",
-          "country": "Israel",
-          "stage": "Unknown",
-          "source": "https://www.calcalistech.com/ctechnews/article/r1wrssfffg"
-        },
-        {
-          "date": "2026-05-29",
-          "company": "SentinelOne",
-          "num_laid_off": 230,
-          "percentage_laid_off": 0.08,
-          "industry": "Security",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.calcalistech.com/ctechnews/article/r1goyeuxgx"
         }
       ]
     },
-    "summary": "Security has 5,702 reported tech layoffs across 43 public events from 2025-01-07 to 2026-11-25."
+    "summary": "Security has 6,097 reported tech layoffs across 45 public events from 2025-01-07 to 2026-12-02."
   },
   {
     "type": "industry",
@@ -3106,12 +3118,12 @@
     "canonical_url": "/industries/infrastructure.html",
     "date_range": {
       "start": "2025-04-09",
-      "end": "2026-11-19"
+      "end": "2026-12-01"
     },
     "kpis": {
-      "total_laid_off": 4411,
-      "event_count": 6,
-      "headcount_event_count": 3,
+      "total_laid_off": 4593,
+      "event_count": 7,
+      "headcount_event_count": 4,
       "company_count": 4,
       "country_count": 3,
       "industry_count": 1,
@@ -3130,12 +3142,16 @@
         {
           "month": "2026-11",
           "total_laid_off": 190
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 182
         }
       ],
       "company_top": [
         {
           "company": "Cisco",
-          "total_laid_off": 4221
+          "total_laid_off": 4403
         },
         {
           "company": "SUSE",
@@ -3145,6 +3161,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-01",
+          "company": "Cisco",
+          "num_laid_off": 182,
+          "percentage_laid_off": null,
+          "industry": "Infrastructure",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
+        },
         {
           "date": "2026-11-19",
           "company": "Cisco",
@@ -3207,7 +3233,7 @@
         }
       ]
     },
-    "summary": "Infrastructure has 4,411 reported tech layoffs across 6 public events from 2025-04-09 to 2026-11-19."
+    "summary": "Infrastructure has 4,593 reported tech layoffs across 7 public events from 2025-04-09 to 2026-12-01."
   },
   {
     "type": "industry",
@@ -5587,6 +5613,161 @@
   },
   {
     "type": "industry",
+    "name": "Recruiting",
+    "slug": "recruiting",
+    "title": "Tech Layoffs by Industry: Recruiting",
+    "canonical_url": "/industries/recruiting.html",
+    "date_range": {
+      "start": "2025-01-15",
+      "end": "2026-12-01"
+    },
+    "kpis": {
+      "total_laid_off": 1280,
+      "event_count": 8,
+      "headcount_event_count": 7,
+      "company_count": 6,
+      "country_count": 3,
+      "industry_count": 1,
+      "high_intensity_event_count": 0
+    },
+    "charts": {
+      "monthly_trend": [
+        {
+          "month": "2025-01",
+          "total_laid_off": 105
+        },
+        {
+          "month": "2025-09",
+          "total_laid_off": 80
+        },
+        {
+          "month": "2025-10",
+          "total_laid_off": 100
+        },
+        {
+          "month": "2026-05",
+          "total_laid_off": 875
+        },
+        {
+          "month": "2026-08",
+          "total_laid_off": 50
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 70
+        }
+      ],
+      "company_top": [
+        {
+          "company": "LinkedIn",
+          "total_laid_off": 995
+        },
+        {
+          "company": "Handshake",
+          "total_laid_off": 100
+        },
+        {
+          "company": "HeyJobs",
+          "total_laid_off": 90
+        },
+        {
+          "company": "ZipRecruiter",
+          "total_laid_off": 80
+        },
+        {
+          "company": "Textio",
+          "total_laid_off": 15
+        }
+      ]
+    },
+    "tables": {
+      "recent_events": [
+        {
+          "date": "2026-12-01",
+          "company": "LinkedIn",
+          "num_laid_off": 70,
+          "percentage_laid_off": null,
+          "industry": "Recruiting",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
+        },
+        {
+          "date": "2026-08-11",
+          "company": "LinkedIn",
+          "num_laid_off": 50,
+          "percentage_laid_off": null,
+          "industry": "Recruiting",
+          "country": "Israel",
+          "stage": "Acquired",
+          "source": "https://www.calcalistech.com/ctechnews/article/rjrwxydizg"
+        },
+        {
+          "date": "2026-06-26",
+          "company": "CompanyCam",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Recruiting",
+          "country": "United States",
+          "stage": "Series C",
+          "source": "https://journalstar.com/news/local/business/article_8361d6df-899e-4843-a5ed-634232e5c917.html"
+        },
+        {
+          "date": "2026-05-13",
+          "company": "LinkedIn",
+          "num_laid_off": 875,
+          "percentage_laid_off": 0.05,
+          "industry": "Recruiting",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://www.reuters.com/business/world-at-work/linkedin-is-planning-lay-off-5-staff-latest-tech-sector-cuts-source-says-2026-05-13/"
+        },
+        {
+          "date": "2025-10-14",
+          "company": "Handshake",
+          "num_laid_off": 100,
+          "percentage_laid_off": 0.15,
+          "industry": "Recruiting",
+          "country": "United States",
+          "stage": "Series F",
+          "source": "https://www.upstartsmedia.com/p/handshake-refounding-layoff-ai"
+        },
+        {
+          "date": "2025-09-16",
+          "company": "ZipRecruiter",
+          "num_laid_off": 80,
+          "percentage_laid_off": null,
+          "industry": "Recruiting",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.calcalistech.com/ctechnews/article/pwjukv20s"
+        },
+        {
+          "date": "2025-01-15",
+          "company": "HeyJobs",
+          "num_laid_off": 90,
+          "percentage_laid_off": null,
+          "industry": "Recruiting",
+          "country": "Germany",
+          "stage": "Series B",
+          "source": "https://aimgroup.com/2025/01/15/heyjobs-axes-90-workers-shuts-two-locations-anonymous-sources/"
+        },
+        {
+          "date": "2025-01-15",
+          "company": "Textio",
+          "num_laid_off": 15,
+          "percentage_laid_off": null,
+          "industry": "Recruiting",
+          "country": "United States",
+          "stage": "Unknown",
+          "source": "https://www.geekwire.com/2025/augmented-writing-startup-textio-lays-off-more-employees-will-invest-in-different-mix-of-roles/"
+        }
+      ]
+    },
+    "summary": "Recruiting has 1,280 reported tech layoffs across 8 public events from 2025-01-15 to 2026-12-01."
+  },
+  {
+    "type": "industry",
     "name": "Travel",
     "slug": "travel",
     "title": "Tech Layoffs by Industry: Travel",
@@ -5825,147 +6006,6 @@
       ]
     },
     "summary": "Travel has 1,253 reported tech layoffs across 15 public events from 2025-02-04 to 2026-11-23."
-  },
-  {
-    "type": "industry",
-    "name": "Recruiting",
-    "slug": "recruiting",
-    "title": "Tech Layoffs by Industry: Recruiting",
-    "canonical_url": "/industries/recruiting.html",
-    "date_range": {
-      "start": "2025-01-15",
-      "end": "2026-08-11"
-    },
-    "kpis": {
-      "total_laid_off": 1210,
-      "event_count": 7,
-      "headcount_event_count": 6,
-      "company_count": 6,
-      "country_count": 3,
-      "industry_count": 1,
-      "high_intensity_event_count": 0
-    },
-    "charts": {
-      "monthly_trend": [
-        {
-          "month": "2025-01",
-          "total_laid_off": 105
-        },
-        {
-          "month": "2025-09",
-          "total_laid_off": 80
-        },
-        {
-          "month": "2025-10",
-          "total_laid_off": 100
-        },
-        {
-          "month": "2026-05",
-          "total_laid_off": 875
-        },
-        {
-          "month": "2026-08",
-          "total_laid_off": 50
-        }
-      ],
-      "company_top": [
-        {
-          "company": "LinkedIn",
-          "total_laid_off": 925
-        },
-        {
-          "company": "Handshake",
-          "total_laid_off": 100
-        },
-        {
-          "company": "HeyJobs",
-          "total_laid_off": 90
-        },
-        {
-          "company": "ZipRecruiter",
-          "total_laid_off": 80
-        },
-        {
-          "company": "Textio",
-          "total_laid_off": 15
-        }
-      ]
-    },
-    "tables": {
-      "recent_events": [
-        {
-          "date": "2026-08-11",
-          "company": "LinkedIn",
-          "num_laid_off": 50,
-          "percentage_laid_off": null,
-          "industry": "Recruiting",
-          "country": "Israel",
-          "stage": "Acquired",
-          "source": "https://www.calcalistech.com/ctechnews/article/rjrwxydizg"
-        },
-        {
-          "date": "2026-06-26",
-          "company": "CompanyCam",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Recruiting",
-          "country": "United States",
-          "stage": "Series C",
-          "source": "https://journalstar.com/news/local/business/article_8361d6df-899e-4843-a5ed-634232e5c917.html"
-        },
-        {
-          "date": "2026-05-13",
-          "company": "LinkedIn",
-          "num_laid_off": 875,
-          "percentage_laid_off": 0.05,
-          "industry": "Recruiting",
-          "country": "United States",
-          "stage": "Acquired",
-          "source": "https://www.reuters.com/business/world-at-work/linkedin-is-planning-lay-off-5-staff-latest-tech-sector-cuts-source-says-2026-05-13/"
-        },
-        {
-          "date": "2025-10-14",
-          "company": "Handshake",
-          "num_laid_off": 100,
-          "percentage_laid_off": 0.15,
-          "industry": "Recruiting",
-          "country": "United States",
-          "stage": "Series F",
-          "source": "https://www.upstartsmedia.com/p/handshake-refounding-layoff-ai"
-        },
-        {
-          "date": "2025-09-16",
-          "company": "ZipRecruiter",
-          "num_laid_off": 80,
-          "percentage_laid_off": null,
-          "industry": "Recruiting",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.calcalistech.com/ctechnews/article/pwjukv20s"
-        },
-        {
-          "date": "2025-01-15",
-          "company": "HeyJobs",
-          "num_laid_off": 90,
-          "percentage_laid_off": null,
-          "industry": "Recruiting",
-          "country": "Germany",
-          "stage": "Series B",
-          "source": "https://aimgroup.com/2025/01/15/heyjobs-axes-90-workers-shuts-two-locations-anonymous-sources/"
-        },
-        {
-          "date": "2025-01-15",
-          "company": "Textio",
-          "num_laid_off": 15,
-          "percentage_laid_off": null,
-          "industry": "Recruiting",
-          "country": "United States",
-          "stage": "Unknown",
-          "source": "https://www.geekwire.com/2025/augmented-writing-startup-textio-lays-off-more-employees-will-invest-in-different-mix-of-roles/"
-        }
-      ]
-    },
-    "summary": "Recruiting has 1,210 reported tech layoffs across 7 public events from 2025-01-15 to 2026-08-11."
   },
   {
     "type": "industry",

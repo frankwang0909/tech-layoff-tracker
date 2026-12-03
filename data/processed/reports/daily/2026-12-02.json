@@ -1,0 +1,177 @@
+{
+  "report_type": "daily",
+  "period": "2026-12-02",
+  "status": "final",
+  "date_range": {
+    "start": "2026-12-02",
+    "end": "2026-12-02"
+  },
+  "updated_at": "2026-12-02",
+  "canonical_url": "/reports/daily/2026-12-02.html",
+  "kpis": {
+    "total_laid_off": 725,
+    "event_count": 2,
+    "headcount_event_count": 2,
+    "company_count": 2,
+    "country_count": 2,
+    "industry_count": 2,
+    "average_layoffs_per_headcount_event": 362.5,
+    "median_layoffs_per_headcount_event": 362.5,
+    "high_intensity_event_count": 1
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-12-01",
+      "total_laid_off": 271,
+      "event_count": 4,
+      "total_laid_off_delta": 454,
+      "total_laid_off_pct_change": 1.6753,
+      "event_count_delta": -2,
+      "event_count_pct_change": -0.5,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-12-02",
+      "total_laid_off": null,
+      "event_count": null,
+      "total_laid_off_delta": null,
+      "total_laid_off_pct_change": null,
+      "event_count_delta": null,
+      "event_count_pct_change": null,
+      "note": "No comparison data is available for this period."
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Playtika",
+        "total_laid_off": 375
+      },
+      {
+        "company": "Flock Safety",
+        "total_laid_off": 350
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Consumer",
+        "total_laid_off": 375
+      },
+      {
+        "industry": "Security",
+        "total_laid_off": 350
+      }
+    ],
+    "country_top": [
+      {
+        "country": "Israel",
+        "total_laid_off": 375
+      },
+      {
+        "country": "United States",
+        "total_laid_off": 350
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 375
+      },
+      {
+        "stage": "Series I",
+        "total_laid_off": 350
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 0
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 1
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 1
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-12-02",
+        "company": "Playtika",
+        "num_laid_off": 375,
+        "percentage_laid_off": 0.15,
+        "industry": "Consumer",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "Flock Safety",
+        "num_laid_off": 350,
+        "percentage_laid_off": 0.28,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Series I",
+        "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-12-02",
+        "company": "Playtika",
+        "num_laid_off": 375,
+        "percentage_laid_off": 0.15,
+        "industry": "Consumer",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "Flock Safety",
+        "num_laid_off": 350,
+        "percentage_laid_off": 0.28,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Series I",
+        "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+      }
+    ],
+    "high_intensity_events": [
+      {
+        "date": "2026-12-02",
+        "company": "Flock Safety",
+        "num_laid_off": 350,
+        "percentage_laid_off": 0.28,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Series I",
+        "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+      }
+    ]
+  },
+  "insights": [
+    "2026-12-02 includes 2 public layoff events and 725 reported layoffs.",
+    "The largest company contributor is Playtika with 375 reported layoffs.",
+    "The leading named industry is Consumer with 375 reported layoffs.",
+    "1 events report a layoff percentage of 25% or higher."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

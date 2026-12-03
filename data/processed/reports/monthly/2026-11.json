@@ -1,43 +1,43 @@
 {
   "report_type": "monthly",
   "period": "2026-11",
-  "status": "rolling",
+  "status": "final",
   "date_range": {
     "start": "2026-11-02",
     "end": "2026-11-30"
   },
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "canonical_url": "/reports/monthly/2026-11.html",
   "kpis": {
-    "total_laid_off": 23524,
-    "event_count": 58,
-    "headcount_event_count": 33,
-    "company_count": 57,
+    "total_laid_off": 23569,
+    "event_count": 59,
+    "headcount_event_count": 34,
+    "company_count": 58,
     "country_count": 8,
     "industry_count": 22,
-    "average_layoffs_per_headcount_event": 712.85,
-    "median_layoffs_per_headcount_event": 103.0,
-    "high_intensity_event_count": 8
+    "average_layoffs_per_headcount_event": 693.21,
+    "median_layoffs_per_headcount_event": 101.5,
+    "high_intensity_event_count": 9
   },
   "comparisons": {
     "previous_period": {
       "period": "2026-10",
       "total_laid_off": 6150,
       "event_count": 33,
-      "total_laid_off_delta": 17374,
-      "total_laid_off_pct_change": 2.825,
-      "event_count_delta": 25,
-      "event_count_pct_change": 0.7576,
+      "total_laid_off_delta": 17419,
+      "total_laid_off_pct_change": 2.8324,
+      "event_count_delta": 26,
+      "event_count_pct_change": 0.7879,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-11",
       "total_laid_off": 8932,
       "event_count": 25,
-      "total_laid_off_delta": 14592,
-      "total_laid_off_pct_change": 1.6337,
-      "event_count_delta": 33,
-      "event_count_pct_change": 1.32,
+      "total_laid_off_delta": 14637,
+      "total_laid_off_pct_change": 1.6387,
+      "event_count_delta": 34,
+      "event_count_pct_change": 1.36,
       "note": null
     }
   },
@@ -114,12 +114,12 @@
         "total_laid_off": 320
       },
       {
-        "industry": "Product",
-        "total_laid_off": 300
+        "industry": "Security",
+        "total_laid_off": 308
       },
       {
-        "industry": "Security",
-        "total_laid_off": 263
+        "industry": "Product",
+        "total_laid_off": 300
       },
       {
         "industry": "Healthcare",
@@ -149,7 +149,7 @@
       },
       {
         "country": "United Kingdom",
-        "total_laid_off": 150
+        "total_laid_off": 195
       },
       {
         "country": "Finland",
@@ -167,7 +167,7 @@
       },
       {
         "stage": "Unknown",
-        "total_laid_off": 2200
+        "total_laid_off": 2245
       },
       {
         "stage": "Acquired",
@@ -205,7 +205,7 @@
       },
       {
         "bucket": "25-49%",
-        "event_count": 2
+        "event_count": 3
       },
       {
         "bucket": "50-99%",
@@ -230,16 +230,6 @@
         "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
       },
       {
-        "date": "2026-11-03",
-        "company": "Fiserv",
-        "num_laid_off": 3000,
-        "percentage_laid_off": null,
-        "industry": "Finance",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.reuters.com/business/world-at-work/fiserv-cuts-3000-employees-contractor-jobs-under-new-ceo-2026-11-03/"
-      },
-      {
         "date": "2026-11-12",
         "company": "Amdocs",
         "num_laid_off": 3000,
@@ -248,6 +238,16 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.calcalistech.com/ctechnews/article/dp8busmx8"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Fiserv",
+        "num_laid_off": 3000,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.reuters.com/business/world-at-work/fiserv-cuts-3000-employees-contractor-jobs-under-new-ceo-2026-11-03/"
       },
       {
         "date": "2026-11-11",
@@ -310,17 +310,27 @@
         "source": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825"
       },
       {
-        "date": "2026-11-02",
-        "company": "Squarespace",
+        "date": "2026-11-03",
+        "company": "Angi",
         "num_laid_off": 300,
-        "percentage_laid_off": 0.19,
-        "industry": "Product",
+        "percentage_laid_off": null,
+        "industry": "Consumer",
         "country": "United States",
-        "stage": "Acquired",
-        "source": "https://www.theverge.com/tech/1024447/squarespace-layoffs-19-percent"
+        "stage": "Post-IPO",
+        "source": "https://ir.angi.com/node/13486/html"
       }
     ],
     "recent_events": [
+      {
+        "date": "2026-11-30",
+        "company": "PortSwigger",
+        "num_laid_off": 45,
+        "percentage_laid_off": 0.25,
+        "industry": "Security",
+        "country": "United Kingdom",
+        "stage": "Unknown",
+        "source": "https://x.com/DafyddStuttard/status/2127797850570432868"
+      },
       {
         "date": "2026-11-30",
         "company": "Automattic",
@@ -453,16 +463,6 @@
       },
       {
         "date": "2026-11-18",
-        "company": "Tipalti",
-        "num_laid_off": null,
-        "percentage_laid_off": null,
-        "industry": "Finance",
-        "country": "United States",
-        "stage": "Series F",
-        "source": "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7"
-      },
-      {
-        "date": "2026-11-18",
         "company": "Yelp",
         "num_laid_off": null,
         "percentage_laid_off": 0.05,
@@ -472,14 +472,24 @@
         "source": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm"
       },
       {
-        "date": "2026-11-17",
-        "company": "Salesforce",
+        "date": "2026-11-18",
+        "company": "Tipalti",
         "num_laid_off": null,
         "percentage_laid_off": null,
-        "industry": "Sales",
+        "industry": "Finance",
         "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.businessinsider.com/salesforce-starts-cutting-more-jobs-internal-messages-show-2026-11"
+        "stage": "Series F",
+        "source": "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7"
+      },
+      {
+        "date": "2026-11-17",
+        "company": "Bubble",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Product",
+        "country": "United States",
+        "stage": "Series A",
+        "source": "https://www.linkedin.com/feed/update/urn:li:share:7528533406423613440/"
       },
       {
         "date": "2026-11-17",
@@ -493,13 +503,13 @@
       },
       {
         "date": "2026-11-17",
-        "company": "Bubble",
+        "company": "Salesforce",
         "num_laid_off": null,
         "percentage_laid_off": null,
-        "industry": "Product",
+        "industry": "Sales",
         "country": "United States",
-        "stage": "Series A",
-        "source": "https://www.linkedin.com/feed/update/urn:li:share:7528533406423613440/"
+        "stage": "Post-IPO",
+        "source": "https://www.businessinsider.com/salesforce-starts-cutting-more-jobs-internal-messages-show-2026-11"
       },
       {
         "date": "2026-11-16",
@@ -510,16 +520,6 @@
         "country": "Israel",
         "stage": "Post-IPO",
         "source": "https://www.calcalistech.com/ctechnews/article/c7953589s"
-      },
-      {
-        "date": "2026-11-16",
-        "company": "F-Secure",
-        "num_laid_off": 108,
-        "percentage_laid_off": 0.18,
-        "industry": "Security",
-        "country": "Finland",
-        "stage": "Post-IPO",
-        "source": "https://investors.f-secure.com/en/releases?publicationId=50202938-34b2-46f9-925b-a3ed8cc1ca8a"
       }
     ],
     "high_intensity_events": [
@@ -532,6 +532,16 @@
         "country": "India",
         "stage": "Seed",
         "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      },
+      {
+        "date": "2026-11-04",
+        "company": "Explorium",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Data",
+        "country": "Israel",
+        "stage": "Series C",
+        "source": "https://www.calcalistech.com/ctechnews/article/skvs9uupme"
       },
       {
         "date": "2026-11-16",
@@ -564,16 +574,6 @@
         "source": "https://blog.val.town/winding-down"
       },
       {
-        "date": "2026-11-04",
-        "company": "Explorium",
-        "num_laid_off": null,
-        "percentage_laid_off": 1.0,
-        "industry": "Data",
-        "country": "Israel",
-        "stage": "Series C",
-        "source": "https://www.calcalistech.com/ctechnews/article/skvs9uupme"
-      },
-      {
         "date": "2026-11-05",
         "company": "Bria",
         "num_laid_off": 20,
@@ -602,14 +602,24 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526455414/phun-20261104.htm"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "PortSwigger",
+        "num_laid_off": 45,
+        "percentage_laid_off": 0.25,
+        "industry": "Security",
+        "country": "United Kingdom",
+        "stage": "Unknown",
+        "source": "https://x.com/DafyddStuttard/status/2127797850570432868"
       }
     ]
   },
   "insights": [
-    "2026-11 includes 58 public layoff events and 23,524 reported layoffs.",
+    "2026-11 includes 59 public layoff events and 23,569 reported layoffs.",
     "The largest company contributor is SAP with 10,000 reported layoffs.",
     "The leading named industry is Support with 3,770 reported layoffs.",
-    "8 events report a layoff percentage of 25% or higher."
+    "9 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

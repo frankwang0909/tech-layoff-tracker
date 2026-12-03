@@ -1,0 +1,283 @@
+{
+  "report_type": "monthly",
+  "period": "2026-12",
+  "status": "rolling",
+  "date_range": {
+    "start": "2026-12-01",
+    "end": "2026-12-02"
+  },
+  "updated_at": "2026-12-02",
+  "canonical_url": "/reports/monthly/2026-12.html",
+  "kpis": {
+    "total_laid_off": 996,
+    "event_count": 6,
+    "headcount_event_count": 5,
+    "company_count": 6,
+    "country_count": 3,
+    "industry_count": 6,
+    "average_layoffs_per_headcount_event": 199.2,
+    "median_layoffs_per_headcount_event": 182.0,
+    "high_intensity_event_count": 1
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-11",
+      "total_laid_off": 23569,
+      "event_count": 59,
+      "total_laid_off_delta": -22573,
+      "total_laid_off_pct_change": -0.9577,
+      "event_count_delta": -53,
+      "event_count_pct_change": -0.8983,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-12",
+      "total_laid_off": 1552,
+      "event_count": 21,
+      "total_laid_off_delta": -556,
+      "total_laid_off_pct_change": -0.3582,
+      "event_count_delta": -15,
+      "event_count_pct_change": -0.7143,
+      "note": null
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Playtika",
+        "total_laid_off": 375
+      },
+      {
+        "company": "Flock Safety",
+        "total_laid_off": 350
+      },
+      {
+        "company": "Cisco",
+        "total_laid_off": 182
+      },
+      {
+        "company": "LinkedIn",
+        "total_laid_off": 70
+      },
+      {
+        "company": "Proposify",
+        "total_laid_off": 19
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Consumer",
+        "total_laid_off": 375
+      },
+      {
+        "industry": "Security",
+        "total_laid_off": 350
+      },
+      {
+        "industry": "Infrastructure",
+        "total_laid_off": 182
+      },
+      {
+        "industry": "Recruiting",
+        "total_laid_off": 70
+      },
+      {
+        "industry": "Sales",
+        "total_laid_off": 19
+      }
+    ],
+    "country_top": [
+      {
+        "country": "United States",
+        "total_laid_off": 602
+      },
+      {
+        "country": "Israel",
+        "total_laid_off": 375
+      },
+      {
+        "country": "Canada",
+        "total_laid_off": 19
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 557
+      },
+      {
+        "stage": "Series I",
+        "total_laid_off": 350
+      },
+      {
+        "stage": "Acquired",
+        "total_laid_off": 70
+      },
+      {
+        "stage": "Unknown",
+        "total_laid_off": 19
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 0
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 1
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 1
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-12-02",
+        "company": "Playtika",
+        "num_laid_off": 375,
+        "percentage_laid_off": 0.15,
+        "industry": "Consumer",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "Flock Safety",
+        "num_laid_off": 350,
+        "percentage_laid_off": 0.28,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Series I",
+        "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Cisco",
+        "num_laid_off": 182,
+        "percentage_laid_off": null,
+        "industry": "Infrastructure",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "LinkedIn",
+        "num_laid_off": 70,
+        "percentage_laid_off": null,
+        "industry": "Recruiting",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Proposify",
+        "num_laid_off": 19,
+        "percentage_laid_off": null,
+        "industry": "Sales",
+        "country": "Canada",
+        "stage": "Unknown",
+        "source": "https://www.linkedin.com/posts/kyleracki_today-is-a-sad-day-at-proposify-we-said-share-7533284856445886464-uLR3/"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-12-02",
+        "company": "Playtika",
+        "num_laid_off": 375,
+        "percentage_laid_off": 0.15,
+        "industry": "Consumer",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "Flock Safety",
+        "num_laid_off": 350,
+        "percentage_laid_off": 0.28,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Series I",
+        "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Cisco",
+        "num_laid_off": 182,
+        "percentage_laid_off": null,
+        "industry": "Infrastructure",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "LinkedIn",
+        "num_laid_off": 70,
+        "percentage_laid_off": null,
+        "industry": "Recruiting",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Proposify",
+        "num_laid_off": 19,
+        "percentage_laid_off": null,
+        "industry": "Sales",
+        "country": "Canada",
+        "stage": "Unknown",
+        "source": "https://www.linkedin.com/posts/kyleracki_today-is-a-sad-day-at-proposify-we-said-share-7533284856445886464-uLR3/"
+      },
+      {
+        "date": "2026-12-01",
+        "company": "Amazon",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Retail",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
+      }
+    ],
+    "high_intensity_events": [
+      {
+        "date": "2026-12-02",
+        "company": "Flock Safety",
+        "num_laid_off": 350,
+        "percentage_laid_off": 0.28,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Series I",
+        "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+      }
+    ]
+  },
+  "insights": [
+    "2026-12 includes 6 public layoff events and 996 reported layoffs.",
+    "The largest company contributor is Playtika with 375 reported layoffs.",
+    "The leading named industry is Consumer with 375 reported layoffs.",
+    "1 events report a layoff percentage of 25% or higher."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

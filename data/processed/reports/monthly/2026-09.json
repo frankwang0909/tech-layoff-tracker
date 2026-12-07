@@ -6,14 +6,14 @@
     "start": "2026-09-01",
     "end": "2026-09-30"
   },
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "canonical_url": "/reports/monthly/2026-09.html",
   "kpis": {
     "total_laid_off": 6947,
-    "event_count": 33,
+    "event_count": 34,
     "headcount_event_count": 21,
-    "company_count": 31,
-    "country_count": 11,
+    "company_count": 32,
+    "country_count": 12,
     "industry_count": 16,
     "average_layoffs_per_headcount_event": 330.81,
     "median_layoffs_per_headcount_event": 135.0,
@@ -23,11 +23,11 @@
     "previous_period": {
       "period": "2026-08",
       "total_laid_off": 3555,
-      "event_count": 43,
+      "event_count": 44,
       "total_laid_off_delta": 3392,
       "total_laid_off_pct_change": 0.9541,
       "event_count_delta": -10,
-      "event_count_pct_change": -0.2326,
+      "event_count_pct_change": -0.2273,
       "note": null
     },
     "same_period_last_year": {
@@ -36,8 +36,8 @@
       "event_count": 29,
       "total_laid_off_delta": 2493,
       "total_laid_off_pct_change": 0.5597,
-      "event_count_delta": 4,
-      "event_count_pct_change": 0.1379,
+      "event_count_delta": 5,
+      "event_count_pct_change": 0.1724,
       "note": null
     }
   },
@@ -405,16 +405,6 @@
       },
       {
         "date": "2026-09-17",
-        "company": "Trustly",
-        "num_laid_off": 200,
-        "percentage_laid_off": null,
-        "industry": "Finance",
-        "country": "Sweden",
-        "stage": "Acquired",
-        "source": "https://tech.eu/2026/09/17/swedish-fintech-trustly-to-cut-around-200-jobs/"
-      },
-      {
-        "date": "2026-09-17",
         "company": "Bluevine",
         "num_laid_off": 80,
         "percentage_laid_off": null,
@@ -422,6 +412,16 @@
         "country": "India",
         "stage": "Unknown",
         "source": "https://www.ndtv.com/offbeat/team-of-80-indian-employees-laid-off-in-brutal-5-minute-google-meet-call-by-us-firm-12059279"
+      },
+      {
+        "date": "2026-09-17",
+        "company": "Trustly",
+        "num_laid_off": 200,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "Sweden",
+        "stage": "Acquired",
+        "source": "https://tech.eu/2026/09/17/swedish-fintech-trustly-to-cut-around-200-jobs/"
       },
       {
         "date": "2026-09-15",
@@ -465,16 +465,6 @@
       },
       {
         "date": "2026-09-10",
-        "company": "PhonePe",
-        "num_laid_off": 7,
-        "percentage_laid_off": null,
-        "industry": "Finance",
-        "country": "United States",
-        "stage": "Acquired",
-        "source": "https://timesofindia.indiatimes.com/business/india-business/ipo-bound-phonepe-shuts-us-engineering-office-after-four-years/articleshow/134012160.cms"
-      },
-      {
-        "date": "2026-09-10",
         "company": "Booksy",
         "num_laid_off": 200,
         "percentage_laid_off": 0.2,
@@ -482,6 +472,16 @@
         "country": "Poland",
         "stage": "Series B",
         "source": "https://www.linkedin.com/posts/sbatory_today-i-shared-the-difficult-news-with-the-share-7503823245129916416-PA2N/"
+      },
+      {
+        "date": "2026-09-10",
+        "company": "PhonePe",
+        "num_laid_off": 7,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://timesofindia.indiatimes.com/business/india-business/ipo-bound-phonepe-shuts-us-engineering-office-after-four-years/articleshow/134012160.cms"
       },
       {
         "date": "2026-09-08",
@@ -578,7 +578,7 @@
     ]
   },
   "insights": [
-    "2026-09 includes 33 public layoff events and 6,947 reported layoffs.",
+    "2026-09 includes 34 public layoff events and 6,947 reported layoffs.",
     "The largest company contributor is Uber with 3,300 reported layoffs.",
     "The leading named industry is Transportation with 3,300 reported layoffs.",
     "6 events report a layoff percentage of 25% or higher."

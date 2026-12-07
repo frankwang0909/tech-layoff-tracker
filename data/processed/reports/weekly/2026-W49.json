@@ -4,45 +4,49 @@
   "status": "rolling",
   "date_range": {
     "start": "2026-11-30",
-    "end": "2026-12-02"
+    "end": "2026-12-04"
   },
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "canonical_url": "/reports/weekly/2026-W49.html",
   "kpis": {
-    "total_laid_off": 1071,
-    "event_count": 8,
-    "headcount_event_count": 7,
-    "company_count": 8,
-    "country_count": 4,
-    "industry_count": 7,
-    "average_layoffs_per_headcount_event": 153.0,
+    "total_laid_off": 1562,
+    "event_count": 16,
+    "headcount_event_count": 9,
+    "company_count": 16,
+    "country_count": 6,
+    "industry_count": 12,
+    "average_layoffs_per_headcount_event": 173.56,
     "median_layoffs_per_headcount_event": 70.0,
-    "high_intensity_event_count": 2
+    "high_intensity_event_count": 4
   },
   "comparisons": {
     "previous_period": {
       "period": "2026-W48",
       "total_laid_off": 10609,
       "event_count": 7,
-      "total_laid_off_delta": -9538,
-      "total_laid_off_pct_change": -0.899,
-      "event_count_delta": 1,
-      "event_count_pct_change": 0.1429,
+      "total_laid_off_delta": -9047,
+      "total_laid_off_pct_change": -0.8528,
+      "event_count_delta": 9,
+      "event_count_pct_change": 1.2857,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-W49",
       "total_laid_off": 220,
       "event_count": 6,
-      "total_laid_off_delta": 851,
-      "total_laid_off_pct_change": 3.8682,
-      "event_count_delta": 2,
-      "event_count_pct_change": 0.3333,
+      "total_laid_off_delta": 1342,
+      "total_laid_off_pct_change": 6.1,
+      "event_count_delta": 10,
+      "event_count_pct_change": 1.6667,
       "note": null
     }
   },
   "charts": {
     "company_top": [
+      {
+        "company": "ASML",
+        "total_laid_off": 441
+      },
       {
         "company": "Playtika",
         "total_laid_off": 375
@@ -60,6 +64,10 @@
         "total_laid_off": 70
       },
       {
+        "company": "Spinny",
+        "total_laid_off": 50
+      },
+      {
         "company": "PortSwigger",
         "total_laid_off": 45
       },
@@ -73,6 +81,10 @@
       }
     ],
     "industry_top": [
+      {
+        "industry": "Hardware",
+        "total_laid_off": 441
+      },
       {
         "industry": "Security",
         "total_laid_off": 395
@@ -90,6 +102,10 @@
         "total_laid_off": 70
       },
       {
+        "industry": "Transportation",
+        "total_laid_off": 50
+      },
+      {
         "industry": "Other",
         "total_laid_off": 30
       },
@@ -104,8 +120,16 @@
         "total_laid_off": 632
       },
       {
+        "country": "Netherlands",
+        "total_laid_off": 441
+      },
+      {
         "country": "Israel",
         "total_laid_off": 375
+      },
+      {
+        "country": "India",
+        "total_laid_off": 50
       },
       {
         "country": "United Kingdom",
@@ -119,11 +143,15 @@
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 557
+        "total_laid_off": 998
       },
       {
         "stage": "Series I",
         "total_laid_off": 350
+      },
+      {
+        "stage": "Series E",
+        "total_laid_off": 80
       },
       {
         "stage": "Acquired",
@@ -132,10 +160,6 @@
       {
         "stage": "Unknown",
         "total_laid_off": 64
-      },
-      {
-        "stage": "Series E",
-        "total_laid_off": 30
       }
     ],
     "layoff_pct_distribution": [
@@ -145,7 +169,7 @@
       },
       {
         "bucket": "10-24%",
-        "event_count": 1
+        "event_count": 2
       },
       {
         "bucket": "25-49%",
@@ -163,6 +187,16 @@
   },
   "tables": {
     "largest_events": [
+      {
+        "date": "2026-12-03",
+        "company": "ASML",
+        "num_laid_off": 441,
+        "percentage_laid_off": null,
+        "industry": "Hardware",
+        "country": "Netherlands",
+        "stage": "Post-IPO",
+        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced"
+      },
       {
         "date": "2026-12-02",
         "company": "Playtika",
@@ -204,6 +238,16 @@
         "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
       },
       {
+        "date": "2026-12-02",
+        "company": "Spinny",
+        "num_laid_off": 50,
+        "percentage_laid_off": 0.22,
+        "industry": "Transportation",
+        "country": "India",
+        "stage": "Series E",
+        "source": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/"
+      },
+      {
         "date": "2026-11-30",
         "company": "PortSwigger",
         "num_laid_off": 45,
@@ -236,6 +280,36 @@
     ],
     "recent_events": [
       {
+        "date": "2026-12-04",
+        "company": "Scale AI",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Data",
+        "country": "United States",
+        "stage": "Series E",
+        "source": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "ASML",
+        "num_laid_off": 441,
+        "percentage_laid_off": null,
+        "industry": "Hardware",
+        "country": "Netherlands",
+        "stage": "Post-IPO",
+        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced"
+      },
+      {
+        "date": "2026-12-03",
+        "company": "TechCrunch",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Media",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/"
+      },
+      {
         "date": "2026-12-02",
         "company": "Playtika",
         "num_laid_off": 375,
@@ -254,6 +328,46 @@
         "country": "United States",
         "stage": "Series I",
         "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "Spinny",
+        "num_laid_off": 50,
+        "percentage_laid_off": 0.22,
+        "industry": "Transportation",
+        "country": "India",
+        "stage": "Series E",
+        "source": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "Business Insider",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.25,
+        "industry": "Media",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "FiscalNote",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.17,
+        "industry": "Media",
+        "country": "United States",
+        "stage": "Series D",
+        "source": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "Knightscope",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.35,
+        "industry": "Hardware",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm"
       },
       {
         "date": "2026-12-01",
@@ -314,9 +428,29 @@
         "country": "United States",
         "stage": "Series E",
         "source": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "Teads",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.17,
+        "industry": "Marketing",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm"
       }
     ],
     "high_intensity_events": [
+      {
+        "date": "2026-12-02",
+        "company": "Knightscope",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.35,
+        "industry": "Hardware",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm"
+      },
       {
         "date": "2026-12-02",
         "company": "Flock Safety",
@@ -326,6 +460,16 @@
         "country": "United States",
         "stage": "Series I",
         "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "Business Insider",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.25,
+        "industry": "Media",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/"
       },
       {
         "date": "2026-11-30",
@@ -340,10 +484,10 @@
     ]
   },
   "insights": [
-    "2026-W49 includes 8 public layoff events and 1,071 reported layoffs.",
-    "The largest company contributor is Playtika with 375 reported layoffs.",
-    "The leading named industry is Security with 395 reported layoffs.",
-    "2 events report a layoff percentage of 25% or higher."
+    "2026-W49 includes 16 public layoff events and 1,562 reported layoffs.",
+    "The largest company contributor is ASML with 441 reported layoffs.",
+    "The leading named industry is Hardware with 441 reported layoffs.",
+    "4 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

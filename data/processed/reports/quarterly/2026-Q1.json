@@ -6,38 +6,38 @@
     "start": "2026-01-05",
     "end": "2026-03-31"
   },
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "canonical_url": "/reports/quarterly/2026-Q1.html",
   "kpis": {
-    "total_laid_off": 54190,
-    "event_count": 99,
-    "headcount_event_count": 68,
-    "company_count": 96,
+    "total_laid_off": 54300,
+    "event_count": 100,
+    "headcount_event_count": 69,
+    "company_count": 97,
     "country_count": 17,
     "industry_count": 24,
-    "average_layoffs_per_headcount_event": 796.91,
-    "median_layoffs_per_headcount_event": 173.5,
-    "high_intensity_event_count": 22
+    "average_layoffs_per_headcount_event": 786.96,
+    "median_layoffs_per_headcount_event": 160.0,
+    "high_intensity_event_count": 23
   },
   "comparisons": {
     "previous_period": {
       "period": "2025-Q4",
       "total_laid_off": 29724,
       "event_count": 71,
-      "total_laid_off_delta": 24466,
-      "total_laid_off_pct_change": 0.8231,
-      "event_count_delta": 28,
-      "event_count_pct_change": 0.3944,
+      "total_laid_off_delta": 24576,
+      "total_laid_off_pct_change": 0.8268,
+      "event_count_delta": 29,
+      "event_count_pct_change": 0.4085,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-Q1",
       "total_laid_off": 27925,
       "event_count": 105,
-      "total_laid_off_delta": 26265,
-      "total_laid_off_pct_change": 0.9406,
-      "event_count_delta": -6,
-      "event_count_pct_change": -0.0571,
+      "total_laid_off_delta": 26375,
+      "total_laid_off_pct_change": 0.9445,
+      "event_count_delta": -5,
+      "event_count_pct_change": -0.0476,
       "note": null
     }
   },
@@ -68,19 +68,19 @@
         "total_laid_off": 1700
       },
       {
-        "company": "Ericsson",
-        "total_laid_off": 1600
-      },
-      {
         "company": "Atlassian",
         "total_laid_off": 1600
       },
       {
-        "company": "Epic Games",
+        "company": "Ericsson",
+        "total_laid_off": 1600
+      },
+      {
+        "company": "Livspace",
         "total_laid_off": 1000
       },
       {
-        "company": "Autodesk",
+        "company": "Epic Games",
         "total_laid_off": 1000
       }
     ],
@@ -129,7 +129,7 @@
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 40652
+        "total_laid_off": 40762
       },
       {
         "country": "Australia",
@@ -206,8 +206,8 @@
         "total_laid_off": 190
       },
       {
-        "stage": "Series C",
-        "total_laid_off": 59
+        "stage": "Series D",
+        "total_laid_off": 165
       }
     ],
     "layoff_pct_distribution": [
@@ -221,7 +221,7 @@
       },
       {
         "bucket": "25-49%",
-        "event_count": 7
+        "event_count": 8
       },
       {
         "bucket": "50-99%",
@@ -286,16 +286,6 @@
         "source": "https://www.asml.com/en/news/press-releases/2026/strengthening-focus-on-engineering-and-innovation"
       },
       {
-        "date": "2026-01-15",
-        "company": "Ericsson",
-        "num_laid_off": 1600,
-        "percentage_laid_off": null,
-        "industry": "Other",
-        "country": "Sweden",
-        "stage": "Post-IPO",
-        "source": "https://www.reuters.com/business/world-at-work/ericsson-shed-1600-jobs-sweden-2026-01-15/"
-      },
-      {
         "date": "2026-03-11",
         "company": "Atlassian",
         "num_laid_off": 1600,
@@ -304,6 +294,16 @@
         "country": "Australia",
         "stage": "Post-IPO",
         "source": "https://au.finance.yahoo.com/news/atlassian-lay-off-1-600-212610757.html?guccounter=1"
+      },
+      {
+        "date": "2026-01-15",
+        "company": "Ericsson",
+        "num_laid_off": 1600,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Sweden",
+        "stage": "Post-IPO",
+        "source": "https://www.reuters.com/business/world-at-work/ericsson-shed-1600-jobs-sweden-2026-01-15/"
       },
       {
         "date": "2026-01-13",
@@ -326,14 +326,14 @@
         "source": "https://www.theguardian.com/business/2026/feb/26/ocado-to-cut-1000-jobs-in-150m-cost-cutting-drive"
       },
       {
-        "date": "2026-02-20",
-        "company": "Livspace",
+        "date": "2026-03-24",
+        "company": "Epic Games",
         "num_laid_off": 1000,
-        "percentage_laid_off": 0.12,
+        "percentage_laid_off": null,
         "industry": "Consumer",
-        "country": "India",
-        "stage": "Series F",
-        "source": "https://inc42.com/buzz/livspace-fires-1000-employees-cofounder-quits/"
+        "country": "United States",
+        "stage": "Unknown",
+        "source": "https://www.epicgames.com/site/en-US/news/todays-layoffs"
       }
     ],
     "recent_events": [
@@ -346,6 +346,16 @@
         "country": "United Kingdom",
         "stage": "Series F",
         "source": "https://www.bloomberg.com/news/articles/2026-03-31/fintech-monzo-shutting-down-us-operations-to-focus-on-uk-europe"
+      },
+      {
+        "date": "2026-03-31",
+        "company": "Covrzy",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Finance",
+        "country": "India",
+        "stage": "Seed",
+        "source": "https://inc42.com/buzz/antler-backed-covrzy-shuts-down-due-to-cash-crunch/"
       },
       {
         "date": "2026-03-31",
@@ -376,16 +386,6 @@
         "country": "United States",
         "stage": "Unknown",
         "source": "https://ir.soundthinking.com/sec-filings/all-sec-filings/content/0001351636-26-000006/0001351636-26-000006.pdf"
-      },
-      {
-        "date": "2026-03-31",
-        "company": "Covrzy",
-        "num_laid_off": null,
-        "percentage_laid_off": 1.0,
-        "industry": "Finance",
-        "country": "India",
-        "stage": "Seed",
-        "source": "https://inc42.com/buzz/antler-backed-covrzy-shuts-down-due-to-cash-crunch/"
       },
       {
         "date": "2026-03-27",
@@ -429,13 +429,13 @@
       },
       {
         "date": "2026-03-24",
-        "company": "Flex AI",
+        "company": "Balancer Labs",
         "num_laid_off": null,
         "percentage_laid_off": 1.0,
-        "industry": "Fitness",
-        "country": "Canada",
-        "stage": "Unknown",
-        "source": "https://betakit.com/personal-training-app-flex-ai-is-shutting-down/"
+        "industry": "Crypto",
+        "country": "Portugal",
+        "stage": "Series A",
+        "source": "https://www.coindesk.com/tech/2026/03/24/balancer-labs-will-shut-down-as-corporate-entity-became-a-liability-after-usd110-million-exploit"
       },
       {
         "date": "2026-03-24",
@@ -446,6 +446,16 @@
         "country": "Canada",
         "stage": "Post-IPO",
         "source": "https://betakit.com/opentext-employees-report-job-cuts-tied-to-apparent-restructuring/"
+      },
+      {
+        "date": "2026-03-24",
+        "company": "Flex AI",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Fitness",
+        "country": "Canada",
+        "stage": "Unknown",
+        "source": "https://betakit.com/personal-training-app-flex-ai-is-shutting-down/"
       },
       {
         "date": "2026-03-24",
@@ -466,16 +476,6 @@
         "country": "United States",
         "stage": "Unknown",
         "source": "https://www.epicgames.com/site/en-US/news/todays-layoffs"
-      },
-      {
-        "date": "2026-03-24",
-        "company": "Balancer Labs",
-        "num_laid_off": null,
-        "percentage_laid_off": 1.0,
-        "industry": "Crypto",
-        "country": "Portugal",
-        "stage": "Series A",
-        "source": "https://www.coindesk.com/tech/2026/03/24/balancer-labs-will-shut-down-as-corporate-entity-became-a-liability-after-usd110-million-exploit"
       },
       {
         "date": "2026-03-23",
@@ -600,16 +600,6 @@
         "source": "https://betakit.com/personal-training-app-flex-ai-is-shutting-down/"
       },
       {
-        "date": "2026-01-13",
-        "company": "Alle",
-        "num_laid_off": null,
-        "percentage_laid_off": 1.0,
-        "industry": "Retail",
-        "country": "India",
-        "stage": "Seed",
-        "source": "https://yourstory.com/2026/01/elevation-capital-backed-ai-stylist-alle-shuts-shop"
-      },
-      {
         "date": "2026-03-17",
         "company": "FranShares",
         "num_laid_off": null,
@@ -618,6 +608,16 @@
         "country": "United States",
         "stage": "Seed",
         "source": "https://www.bizjournals.com/chicago/news/2026/03/17/franshares-chicago-startup-shuts-down.html"
+      },
+      {
+        "date": "2026-01-13",
+        "company": "Alle",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Retail",
+        "country": "India",
+        "stage": "Seed",
+        "source": "https://yourstory.com/2026/01/elevation-capital-backed-ai-stylist-alle-shuts-shop"
       },
       {
         "date": "2026-01-25",
@@ -642,10 +642,10 @@
     ]
   },
   "insights": [
-    "2026-Q1 includes 99 public layoff events and 54,190 reported layoffs.",
+    "2026-Q1 includes 100 public layoff events and 54,300 reported layoffs.",
     "The largest company contributor is Amazon with 16,100 reported layoffs.",
     "The leading named industry is Retail with 17,781 reported layoffs.",
-    "22 events report a layoff percentage of 25% or higher."
+    "23 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

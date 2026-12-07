@@ -6,15 +6,15 @@
     "start": "2026-11-30",
     "end": "2026-11-30"
   },
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "canonical_url": "/reports/daily/2026-11-30.html",
   "kpis": {
     "total_laid_off": 75,
-    "event_count": 2,
+    "event_count": 3,
     "headcount_event_count": 2,
-    "company_count": 2,
+    "company_count": 3,
     "country_count": 2,
-    "industry_count": 2,
+    "industry_count": 3,
     "average_layoffs_per_headcount_event": 37.5,
     "median_layoffs_per_headcount_event": 37.5,
     "high_intensity_event_count": 1
@@ -26,8 +26,8 @@
       "event_count": 1,
       "total_laid_off_delta": 75,
       "total_laid_off_pct_change": null,
-      "event_count_delta": 1,
-      "event_count_pct_change": 1.0,
+      "event_count_delta": 2,
+      "event_count_pct_change": 2.0,
       "note": null
     },
     "same_period_last_year": {
@@ -148,6 +148,16 @@
         "country": "United States",
         "stage": "Series E",
         "source": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
+      },
+      {
+        "date": "2026-11-30",
+        "company": "Teads",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.17,
+        "industry": "Marketing",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm"
       }
     ],
     "high_intensity_events": [
@@ -164,7 +174,7 @@
     ]
   },
   "insights": [
-    "2026-11-30 includes 2 public layoff events and 75 reported layoffs.",
+    "2026-11-30 includes 3 public layoff events and 75 reported layoffs.",
     "The largest company contributor is PortSwigger with 45 reported layoffs.",
     "The leading named industry is Security with 45 reported layoffs.",
     "1 events report a layoff percentage of 25% or higher."

@@ -7,16 +7,16 @@
     "canonical_url": "/industries/hardware.html",
     "date_range": {
       "start": "2025-02-04",
-      "end": "2026-11-17"
+      "end": "2026-12-03"
     },
     "kpis": {
-      "total_laid_off": 52219,
-      "event_count": 33,
-      "headcount_event_count": 24,
-      "company_count": 18,
+      "total_laid_off": 52660,
+      "event_count": 35,
+      "headcount_event_count": 25,
+      "company_count": 19,
       "country_count": 8,
       "industry_count": 1,
-      "high_intensity_event_count": 1
+      "high_intensity_event_count": 2
     },
     "charts": {
       "monthly_trend": [
@@ -83,6 +83,10 @@
         {
           "month": "2026-11",
           "total_laid_off": 1557
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 441
         }
       ],
       "company_top": [
@@ -104,7 +108,7 @@
         },
         {
           "company": "ASML",
-          "total_laid_off": 1700
+          "total_laid_off": 2141
         },
         {
           "company": "Qualcomm",
@@ -130,6 +134,26 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-03",
+          "company": "ASML",
+          "num_laid_off": 441,
+          "percentage_laid_off": null,
+          "industry": "Hardware",
+          "country": "Netherlands",
+          "stage": "Post-IPO",
+          "source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "Knightscope",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.35,
+          "industry": "Hardware",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm"
+        },
         {
           "date": "2026-11-17",
           "company": "Intel",
@@ -259,30 +283,10 @@
           "country": "United States",
           "stage": "Post-IPO",
           "source": "https://www.cnbc.com/2026/07/19/samsung-cuts-us-jobs-offers-relocations-ahead-of-hq-move-reuters.html"
-        },
-        {
-          "date": "2026-06-22",
-          "company": "Tractive",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Hardware",
-          "country": "Austria",
-          "stage": "Acquired",
-          "source": "https://ooe.orf.at/stories/3359562/"
-        },
-        {
-          "date": "2026-04-22",
-          "company": "Remarkable",
-          "num_laid_off": 200,
-          "percentage_laid_off": null,
-          "industry": "Hardware",
-          "country": "Norway",
-          "stage": "Unknown",
-          "source": "https://goodereader.com/blog/remarkable-news/remarkable-is-firing-hundreds-of-staff"
         }
       ]
     },
-    "summary": "Hardware has 52,219 reported tech layoffs across 33 public events from 2025-02-04 to 2026-11-17."
+    "summary": "Hardware has 52,660 reported tech layoffs across 35 public events from 2025-02-04 to 2026-12-03."
   },
   {
     "type": "industry",
@@ -1199,13 +1203,13 @@
     "canonical_url": "/industries/transportation.html",
     "date_range": {
       "start": "2025-01-27",
-      "end": "2026-11-13"
+      "end": "2026-12-02"
     },
     "kpis": {
-      "total_laid_off": 9745,
-      "event_count": 35,
-      "headcount_event_count": 23,
-      "company_count": 27,
+      "total_laid_off": 9795,
+      "event_count": 36,
+      "headcount_event_count": 24,
+      "company_count": 28,
       "country_count": 7,
       "industry_count": 1,
       "high_intensity_event_count": 9
@@ -1275,6 +1279,10 @@
         {
           "month": "2026-11",
           "total_laid_off": 140
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 50
         }
       ],
       "company_top": [
@@ -1287,11 +1295,11 @@
           "total_laid_off": 1500
         },
         {
-          "company": "Ola Electric",
+          "company": "Cruise",
           "total_laid_off": 1000
         },
         {
-          "company": "Cruise",
+          "company": "Ola Electric",
           "total_laid_off": 1000
         },
         {
@@ -1322,6 +1330,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-02",
+          "company": "Spinny",
+          "num_laid_off": 50,
+          "percentage_laid_off": 0.22,
+          "industry": "Transportation",
+          "country": "India",
+          "stage": "Series E",
+          "source": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/"
+        },
         {
           "date": "2026-11-13",
           "company": "SpaceX",
@@ -1461,20 +1479,10 @@
           "country": "United States",
           "stage": "Post-IPO",
           "source": "https://aimgroup.com/2026/02/24/truecar-cuts-30-of-staff/"
-        },
-        {
-          "date": "2026-02-20",
-          "company": "Lucid Motors",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.12,
-          "industry": "Transportation",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://techcrunch.com/2026/02/20/lucid-motors-slashes-12-of-its-workforce-as-it-seeks-profitability/"
         }
       ]
     },
-    "summary": "Transportation has 9,745 reported tech layoffs across 35 public events from 2025-01-27 to 2026-11-13."
+    "summary": "Transportation has 9,795 reported tech layoffs across 36 public events from 2025-01-27 to 2026-12-02."
   },
   {
     "type": "industry",
@@ -2568,11 +2576,11 @@
     "canonical_url": "/industries/data.html",
     "date_range": {
       "start": "2025-01-29",
-      "end": "2026-11-04"
+      "end": "2026-12-04"
     },
     "kpis": {
       "total_laid_off": 5384,
-      "event_count": 26,
+      "event_count": 27,
       "headcount_event_count": 17,
       "company_count": 23,
       "country_count": 5,
@@ -2679,6 +2687,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-04",
+          "company": "Scale AI",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Data",
+          "country": "United States",
+          "stage": "Series E",
+          "source": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
+        },
         {
           "date": "2026-11-04",
           "company": "Explorium",
@@ -2818,20 +2836,10 @@
           "country": "United States",
           "stage": "Post-IPO",
           "source": "https://saasocalypse.com/analysis/ibm-confluent-acquisition-real-time-ai-layoffs"
-        },
-        {
-          "date": "2026-03-19",
-          "company": "Snowflake",
-          "num_laid_off": 70,
-          "percentage_laid_off": null,
-          "industry": "Data",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.businessinsider.com/snowflake-layoffs-strategy-ai-growth-2026-3"
         }
       ]
     },
-    "summary": "Data has 5,384 reported tech layoffs across 26 public events from 2025-01-29 to 2026-11-04."
+    "summary": "Data has 5,384 reported tech layoffs across 27 public events from 2025-01-29 to 2026-12-04."
   },
   {
     "type": "industry",
@@ -2845,10 +2853,10 @@
     },
     "kpis": {
       "total_laid_off": 4616,
-      "event_count": 30,
+      "event_count": 31,
       "headcount_event_count": 19,
-      "company_count": 29,
-      "country_count": 12,
+      "company_count": 30,
+      "country_count": 13,
       "industry_count": 1,
       "high_intensity_event_count": 10
     },
@@ -3057,6 +3065,16 @@
           "source": "https://inc42.com/buzz/online-grocery-startup-satvacart-shuts-down-after-12-year-run/"
         },
         {
+          "date": "2026-08-06",
+          "company": "Dinii",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Food",
+          "country": "Japan",
+          "stage": "Series B",
+          "source": "https://note.com/maochil/n/n82d307fe2264"
+        },
+        {
           "date": "2026-08-04",
           "company": "80 Acres Farms",
           "num_laid_off": null,
@@ -3095,20 +3113,10 @@
           "country": "Israel",
           "stage": "Unknown",
           "source": "https://www.calcalistech.com/ctechnews/article/ppgzisqav"
-        },
-        {
-          "date": "2026-05-26",
-          "company": "Picnic",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Food",
-          "country": "United States",
-          "stage": "Unknown",
-          "source": "https://www.bizjournals.com/seattle/news/2026/05/26/picnic-works-cmbg-advisors-abc-baer-inting-bridges.html"
         }
       ]
     },
-    "summary": "Food has 4,616 reported tech layoffs across 30 public events from 2025-02-19 to 2026-11-27."
+    "summary": "Food has 4,616 reported tech layoffs across 31 public events from 2025-02-19 to 2026-11-27."
   },
   {
     "type": "industry",
@@ -3484,11 +3492,11 @@
     "canonical_url": "/industries/marketing.html",
     "date_range": {
       "start": "2025-01-15",
-      "end": "2026-11-16"
+      "end": "2026-11-30"
     },
     "kpis": {
       "total_laid_off": 4250,
-      "event_count": 31,
+      "event_count": 32,
       "headcount_event_count": 19,
       "company_count": 28,
       "country_count": 7,
@@ -3603,6 +3611,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-11-30",
+          "company": "Teads",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.17,
+          "industry": "Marketing",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm"
+        },
         {
           "date": "2026-11-16",
           "company": "Cardlytics",
@@ -3742,20 +3760,10 @@
           "country": "United States",
           "stage": "Series C",
           "source": "https://webflow.com/blog/evolving-webflow-for-the-agentic-web"
-        },
-        {
-          "date": "2026-05-25",
-          "company": "Wix",
-          "num_laid_off": 1000,
-          "percentage_laid_off": 0.2,
-          "industry": "Marketing",
-          "country": "Israel",
-          "stage": "Post-IPO",
-          "source": "https://www.calcalistech.com/ctechnews/article/b1oebi11xge"
         }
       ]
     },
-    "summary": "Marketing has 4,250 reported tech layoffs across 31 public events from 2025-01-15 to 2026-11-16."
+    "summary": "Marketing has 4,250 reported tech layoffs across 32 public events from 2025-01-15 to 2026-11-30."
   },
   {
     "type": "industry",
@@ -4233,16 +4241,16 @@
     "canonical_url": "/industries/media.html",
     "date_range": {
       "start": "2025-01-14",
-      "end": "2026-11-02"
+      "end": "2026-12-03"
     },
     "kpis": {
-      "total_laid_off": 2503,
-      "event_count": 18,
-      "headcount_event_count": 13,
-      "company_count": 15,
+      "total_laid_off": 2613,
+      "event_count": 22,
+      "headcount_event_count": 14,
+      "company_count": 16,
       "country_count": 6,
       "industry_count": 1,
-      "high_intensity_event_count": 4
+      "high_intensity_event_count": 6
     },
     "charts": {
       "monthly_trend": [
@@ -4260,7 +4268,7 @@
         },
         {
           "month": "2026-03",
-          "total_laid_off": 15
+          "total_laid_off": 125
         },
         {
           "month": "2026-04",
@@ -4309,6 +4317,10 @@
           "total_laid_off": 150
         },
         {
+          "company": "FiscalNote",
+          "total_laid_off": 110
+        },
+        {
           "company": "Elementor",
           "total_laid_off": 100
         },
@@ -4319,15 +4331,41 @@
         {
           "company": "Patreon",
           "total_laid_off": 93
-        },
-        {
-          "company": "Kaltura",
-          "total_laid_off": 70
         }
       ]
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-03",
+          "company": "TechCrunch",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "Business Insider",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.25,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "FiscalNote",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.17,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Series D",
+          "source": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm"
+        },
         {
           "date": "2026-11-02",
           "company": "Netflix",
@@ -4439,48 +4477,18 @@
           "source": "https://variety.com/2026/digital/news/spotify-podcast-layoffs-the-ringer-spotify-studios-1236697019/"
         },
         {
-          "date": "2025-08-12",
-          "company": "Crunchyroll",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Media",
-          "country": "Japan",
-          "stage": "Acquired",
-          "source": "https://www.thewrap.com/crunchyroll-restructuring-layoffs/"
-        },
-        {
-          "date": "2025-08-07",
-          "company": "Kaltura",
-          "num_laid_off": 70,
-          "percentage_laid_off": 0.1,
+          "date": "2026-03-06",
+          "company": "FiscalNote",
+          "num_laid_off": 110,
+          "percentage_laid_off": 0.25,
           "industry": "Media",
           "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.calcalistech.com/ctechnews/article/6a8duhohw"
-        },
-        {
-          "date": "2025-08-04",
-          "company": "Wondery",
-          "num_laid_off": 100,
-          "percentage_laid_off": null,
-          "industry": "Media",
-          "country": "United States",
-          "stage": "Acquired",
-          "source": "https://variety.com/2025/biz/news/amazon-reorganizes-audio-wondery-audible-jen-sargent-exit-1236477796/"
-        },
-        {
-          "date": "2025-05-29",
-          "company": "Business Insider",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.2,
-          "industry": "Media",
-          "country": "United States",
-          "stage": "Acquired",
-          "source": "https://www.adweek.com/media/business-insider-layoffs-traffic-sensitivity/"
+          "stage": "Series D",
+          "source": "https://hoodline.com/2026/03/fiscalnote-axes-110-jobs-in-d-c-as-ai-shakeup-hits-home/"
         }
       ]
     },
-    "summary": "Media has 2,503 reported tech layoffs across 18 public events from 2025-01-14 to 2026-11-02."
+    "summary": "Media has 2,613 reported tech layoffs across 22 public events from 2025-01-14 to 2026-12-03."
   },
   {
     "type": "industry",
@@ -5362,10 +5370,10 @@
     },
     "kpis": {
       "total_laid_off": 1547,
-      "event_count": 35,
+      "event_count": 36,
       "headcount_event_count": 14,
-      "company_count": 33,
-      "country_count": 13,
+      "company_count": 34,
+      "country_count": 14,
       "industry_count": 1,
       "high_intensity_event_count": 12
     },
@@ -5508,6 +5516,16 @@
           "source": "https://cryptobriefing.com/orionx-shuts-down-7m-custody-gap/"
         },
         {
+          "date": "2026-09-02",
+          "company": "Bitvavo",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Crypto",
+          "country": "Netherlands",
+          "stage": "Unknown",
+          "source": "https://bitvavo.com/en/news/bitvavo-restructures"
+        },
+        {
           "date": "2026-08-12",
           "company": "Bitwise",
           "num_laid_off": 25,
@@ -5596,20 +5614,10 @@
           "country": "United States",
           "stage": "Unknown",
           "source": "https://cointelegraph.com/news/yield-guild-games-cuts-35-staff-shuts-game-publisher-to-focus-on-ai"
-        },
-        {
-          "date": "2026-06-25",
-          "company": "BitGo",
-          "num_laid_off": 90,
-          "percentage_laid_off": 0.15,
-          "industry": "Crypto",
-          "country": "United States",
-          "stage": "Unknown",
-          "source": "https://x.com/mikebelshe/status/2070240967479996463"
         }
       ]
     },
-    "summary": "Crypto has 1,547 reported tech layoffs across 35 public events from 2025-02-05 to 2026-11-13."
+    "summary": "Crypto has 1,547 reported tech layoffs across 36 public events from 2025-02-05 to 2026-11-13."
   },
   {
     "type": "industry",

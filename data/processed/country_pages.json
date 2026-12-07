@@ -7,16 +7,16 @@
     "canonical_url": "/countries/united-states.html",
     "date_range": {
       "start": "2025-01-02",
-      "end": "2026-12-02"
+      "end": "2026-12-04"
     },
     "kpis": {
-      "total_laid_off": 222110,
-      "event_count": 471,
-      "headcount_event_count": 301,
-      "company_count": 343,
+      "total_laid_off": 222220,
+      "event_count": 478,
+      "headcount_event_count": 302,
+      "company_count": 345,
       "country_count": 1,
       "industry_count": 30,
-      "high_intensity_event_count": 68
+      "high_intensity_event_count": 71
     },
     "charts": {
       "monthly_trend": [
@@ -78,7 +78,7 @@
         },
         {
           "month": "2026-03",
-          "total_laid_off": 14382
+          "total_laid_off": 14492
         },
         {
           "month": "2026-04",
@@ -163,6 +163,26 @@
     "tables": {
       "recent_events": [
         {
+          "date": "2026-12-04",
+          "company": "Scale AI",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Data",
+          "country": "United States",
+          "stage": "Series E",
+          "source": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
+        },
+        {
+          "date": "2026-12-03",
+          "company": "TechCrunch",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/"
+        },
+        {
           "date": "2026-12-02",
           "company": "Flock Safety",
           "num_laid_off": 350,
@@ -171,6 +191,46 @@
           "country": "United States",
           "stage": "Series I",
           "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "Business Insider",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.25,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "FiscalNote",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.17,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Series D",
+          "source": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "Knightscope",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.35,
+          "industry": "Hardware",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm"
+        },
+        {
+          "date": "2026-12-01",
+          "company": "Cisco",
+          "num_laid_off": 182,
+          "percentage_laid_off": null,
+          "industry": "Infrastructure",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
         },
         {
           "date": "2026-12-01",
@@ -193,16 +253,6 @@
           "source": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
         },
         {
-          "date": "2026-12-01",
-          "company": "Cisco",
-          "num_laid_off": 182,
-          "percentage_laid_off": null,
-          "industry": "Infrastructure",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
-        },
-        {
           "date": "2026-11-30",
           "company": "Automattic",
           "num_laid_off": 30,
@@ -211,6 +261,16 @@
           "country": "United States",
           "stage": "Series E",
           "source": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
+        },
+        {
+          "date": "2026-11-30",
+          "company": "Teads",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.17,
+          "industry": "Marketing",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm"
         },
         {
           "date": "2026-11-25",
@@ -234,16 +294,6 @@
         },
         {
           "date": "2026-11-20",
-          "company": "Enphase Energy",
-          "num_laid_off": 320,
-          "percentage_laid_off": 0.1,
-          "industry": "Energy",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825"
-        },
-        {
-          "date": "2026-11-20",
           "company": "Calendly",
           "num_laid_off": 77,
           "percentage_laid_off": 0.23,
@@ -253,68 +303,18 @@
           "source": "Internal memo"
         },
         {
-          "date": "2026-11-19",
-          "company": "Crunchbase",
-          "num_laid_off": 67,
-          "percentage_laid_off": null,
-          "industry": "Sales",
-          "country": "United States",
-          "stage": "Series D",
-          "source": "https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php"
-        },
-        {
-          "date": "2026-11-19",
-          "company": "Cisco",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Infrastructure",
+          "date": "2026-11-20",
+          "company": "Enphase Energy",
+          "num_laid_off": 320,
+          "percentage_laid_off": 0.1,
+          "industry": "Energy",
           "country": "United States",
           "stage": "Post-IPO",
-          "source": "https://www.sdxcentral.com/news/cisco-lays-off-more-employees/"
-        },
-        {
-          "date": "2026-11-18",
-          "company": "Tipalti",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Finance",
-          "country": "United States",
-          "stage": "Series F",
-          "source": "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7"
-        },
-        {
-          "date": "2026-11-18",
-          "company": "Yelp",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.05,
-          "industry": "Consumer",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm"
-        },
-        {
-          "date": "2026-11-17",
-          "company": "Salesforce",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Sales",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.businessinsider.com/salesforce-starts-cutting-more-jobs-internal-messages-show-2026-11"
-        },
-        {
-          "date": "2026-11-17",
-          "company": "Bubble",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Product",
-          "country": "United States",
-          "stage": "Series A",
-          "source": "https://www.linkedin.com/feed/update/urn:li:share:7528533406423613440/"
+          "source": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825"
         }
       ]
     },
-    "summary": "United States has 222,110 reported tech layoffs across 471 public events from 2025-01-02 to 2026-12-02."
+    "summary": "United States has 222,220 reported tech layoffs across 478 public events from 2025-01-02 to 2026-12-04."
   },
   {
     "type": "country",
@@ -324,13 +324,13 @@
     "canonical_url": "/countries/india.html",
     "date_range": {
       "start": "2025-01-15",
-      "end": "2026-11-29"
+      "end": "2026-12-02"
     },
     "kpis": {
-      "total_laid_off": 13780,
-      "event_count": 70,
-      "headcount_event_count": 53,
-      "company_count": 59,
+      "total_laid_off": 13830,
+      "event_count": 71,
+      "headcount_event_count": 54,
+      "company_count": 60,
       "country_count": 1,
       "industry_count": 18,
       "high_intensity_event_count": 26
@@ -420,6 +420,10 @@
         {
           "month": "2026-11",
           "total_laid_off": 1870
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 50
         }
       ],
       "company_top": [
@@ -460,13 +464,23 @@
           "total_laid_off": 500
         },
         {
-          "company": "GamesKraft",
+          "company": "Paytm",
           "total_laid_off": 400
         }
       ]
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-02",
+          "company": "Spinny",
+          "num_laid_off": 50,
+          "percentage_laid_off": 0.22,
+          "industry": "Transportation",
+          "country": "India",
+          "stage": "Series E",
+          "source": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/"
+        },
         {
           "date": "2026-11-29",
           "company": "Rocket",
@@ -606,20 +620,10 @@
           "country": "India",
           "stage": "Unknown",
           "source": "https://inc42.com/buzz/exclusive-gokwik-lays-off-around-120-employees-amid-ai-push/"
-        },
-        {
-          "date": "2026-07-07",
-          "company": "Billion Hearts",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Consumer",
-          "country": "India",
-          "stage": "Seed",
-          "source": "https://inc42.com/buzz/koo-cofounder-mayank-bidawatka-shuts-new-startup-picsee/"
         }
       ]
     },
-    "summary": "India has 13,780 reported tech layoffs across 70 public events from 2025-01-15 to 2026-11-29."
+    "summary": "India has 13,830 reported tech layoffs across 71 public events from 2025-01-15 to 2026-12-02."
   },
   {
     "type": "country",
@@ -1605,6 +1609,193 @@
   },
   {
     "type": "country",
+    "name": "Netherlands",
+    "slug": "netherlands",
+    "title": "Tech Layoffs by Country: Netherlands",
+    "canonical_url": "/countries/netherlands.html",
+    "date_range": {
+      "start": "2025-02-10",
+      "end": "2026-12-03"
+    },
+    "kpis": {
+      "total_laid_off": 3811,
+      "event_count": 10,
+      "headcount_event_count": 8,
+      "company_count": 7,
+      "country_count": 1,
+      "industry_count": 5,
+      "high_intensity_event_count": 2
+    },
+    "charts": {
+      "monthly_trend": [
+        {
+          "month": "2025-02",
+          "total_laid_off": 120
+        },
+        {
+          "month": "2025-06",
+          "total_laid_off": 300
+        },
+        {
+          "month": "2025-09",
+          "total_laid_off": 450
+        },
+        {
+          "month": "2026-01",
+          "total_laid_off": 1700
+        },
+        {
+          "month": "2026-06",
+          "total_laid_off": 400
+        },
+        {
+          "month": "2026-07",
+          "total_laid_off": 200
+        },
+        {
+          "month": "2026-10",
+          "total_laid_off": 200
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 441
+        }
+      ],
+      "company_top": [
+        {
+          "company": "ASML",
+          "total_laid_off": 2141
+        },
+        {
+          "company": "TomTom",
+          "total_laid_off": 500
+        },
+        {
+          "company": "Just Eat",
+          "total_laid_off": 450
+        },
+        {
+          "company": "Lastminute",
+          "total_laid_off": 400
+        },
+        {
+          "company": "Mews",
+          "total_laid_off": 200
+        },
+        {
+          "company": "MessageBird",
+          "total_laid_off": 120
+        }
+      ]
+    },
+    "tables": {
+      "recent_events": [
+        {
+          "date": "2026-12-03",
+          "company": "ASML",
+          "num_laid_off": 441,
+          "percentage_laid_off": null,
+          "industry": "Hardware",
+          "country": "Netherlands",
+          "stage": "Post-IPO",
+          "source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced"
+        },
+        {
+          "date": "2026-10-15",
+          "company": "TomTom",
+          "num_laid_off": 200,
+          "percentage_laid_off": null,
+          "industry": "Other",
+          "country": "Netherlands",
+          "stage": "Post-IPO",
+          "source": "https://www.tomtom.com/newsroom/press-releases/earnings-other/29691/third-quarter-2026-results/"
+        },
+        {
+          "date": "2026-09-02",
+          "company": "Bitvavo",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Crypto",
+          "country": "Netherlands",
+          "stage": "Unknown",
+          "source": "https://bitvavo.com/en/news/bitvavo-restructures"
+        },
+        {
+          "date": "2026-07-07",
+          "company": "Mews",
+          "num_laid_off": 200,
+          "percentage_laid_off": 0.15,
+          "industry": "Travel",
+          "country": "Netherlands",
+          "stage": "Series D",
+          "source": "https://skift.com/2026/07/07/mews-layoffs-restructuring-ai/"
+        },
+        {
+          "date": "2026-06-17",
+          "company": "Lastminute",
+          "num_laid_off": 400,
+          "percentage_laid_off": 0.25,
+          "industry": "Travel",
+          "country": "Netherlands",
+          "stage": "Post-IPO",
+          "source": "https://res.cloudinary.com/lastminute-contenthub/image/upload/v1781669340/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf"
+        },
+        {
+          "date": "2026-05-11",
+          "company": "MessageBird",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.2,
+          "industry": "Other",
+          "country": "Netherlands",
+          "stage": "Series C",
+          "source": "https://www.linkedin.com/posts/robertvis_this-is-a-note-i-sent-earlier-today-to-all-share-7459557337901645826-VIus/"
+        },
+        {
+          "date": "2026-01-28",
+          "company": "ASML",
+          "num_laid_off": 1700,
+          "percentage_laid_off": null,
+          "industry": "Hardware",
+          "country": "Netherlands",
+          "stage": "Post-IPO",
+          "source": "https://www.asml.com/en/news/press-releases/2026/strengthening-focus-on-engineering-and-innovation"
+        },
+        {
+          "date": "2025-09-25",
+          "company": "Just Eat",
+          "num_laid_off": 450,
+          "percentage_laid_off": 0.05,
+          "industry": "Food",
+          "country": "Netherlands",
+          "stage": "Acquired",
+          "source": "https://www.reuters.com/business/world-at-work/just-eat-lay-off-around-450-employees-partly-automating-operations-2025-09-25/"
+        },
+        {
+          "date": "2025-06-30",
+          "company": "TomTom",
+          "num_laid_off": 300,
+          "percentage_laid_off": 0.1,
+          "industry": "Other",
+          "country": "Netherlands",
+          "stage": "Post-IPO",
+          "source": "https://www.tomtom.com/newsroom/press-releases/earnings-other/29121/tomtom-advances-its-product-led-strategy-and-realigns-its-organization/"
+        },
+        {
+          "date": "2025-02-10",
+          "company": "MessageBird",
+          "num_laid_off": 120,
+          "percentage_laid_off": 0.33,
+          "industry": "Other",
+          "country": "Netherlands",
+          "stage": "Series C",
+          "source": "https://techcrunch.com/2025/02/10/bird-cuts-120-jobs-as-part-of-strategic-realignment/"
+        }
+      ]
+    },
+    "summary": "Netherlands has 3,811 reported tech layoffs across 10 public events from 2025-02-10 to 2026-12-03."
+  },
+  {
+    "type": "country",
     "name": "Canada",
     "slug": "canada",
     "title": "Tech Layoffs by Country: Canada",
@@ -1871,169 +2062,6 @@
       ]
     },
     "summary": "Canada has 3,712 reported tech layoffs across 29 public events from 2025-02-05 to 2026-12-01."
-  },
-  {
-    "type": "country",
-    "name": "Netherlands",
-    "slug": "netherlands",
-    "title": "Tech Layoffs by Country: Netherlands",
-    "canonical_url": "/countries/netherlands.html",
-    "date_range": {
-      "start": "2025-02-10",
-      "end": "2026-10-15"
-    },
-    "kpis": {
-      "total_laid_off": 3370,
-      "event_count": 8,
-      "headcount_event_count": 7,
-      "company_count": 6,
-      "country_count": 1,
-      "industry_count": 4,
-      "high_intensity_event_count": 2
-    },
-    "charts": {
-      "monthly_trend": [
-        {
-          "month": "2025-02",
-          "total_laid_off": 120
-        },
-        {
-          "month": "2025-06",
-          "total_laid_off": 300
-        },
-        {
-          "month": "2025-09",
-          "total_laid_off": 450
-        },
-        {
-          "month": "2026-01",
-          "total_laid_off": 1700
-        },
-        {
-          "month": "2026-06",
-          "total_laid_off": 400
-        },
-        {
-          "month": "2026-07",
-          "total_laid_off": 200
-        },
-        {
-          "month": "2026-10",
-          "total_laid_off": 200
-        }
-      ],
-      "company_top": [
-        {
-          "company": "ASML",
-          "total_laid_off": 1700
-        },
-        {
-          "company": "TomTom",
-          "total_laid_off": 500
-        },
-        {
-          "company": "Just Eat",
-          "total_laid_off": 450
-        },
-        {
-          "company": "Lastminute",
-          "total_laid_off": 400
-        },
-        {
-          "company": "Mews",
-          "total_laid_off": 200
-        },
-        {
-          "company": "MessageBird",
-          "total_laid_off": 120
-        }
-      ]
-    },
-    "tables": {
-      "recent_events": [
-        {
-          "date": "2026-10-15",
-          "company": "TomTom",
-          "num_laid_off": 200,
-          "percentage_laid_off": null,
-          "industry": "Other",
-          "country": "Netherlands",
-          "stage": "Post-IPO",
-          "source": "https://www.tomtom.com/newsroom/press-releases/earnings-other/29691/third-quarter-2026-results/"
-        },
-        {
-          "date": "2026-07-07",
-          "company": "Mews",
-          "num_laid_off": 200,
-          "percentage_laid_off": 0.15,
-          "industry": "Travel",
-          "country": "Netherlands",
-          "stage": "Series D",
-          "source": "https://skift.com/2026/07/07/mews-layoffs-restructuring-ai/"
-        },
-        {
-          "date": "2026-06-17",
-          "company": "Lastminute",
-          "num_laid_off": 400,
-          "percentage_laid_off": 0.25,
-          "industry": "Travel",
-          "country": "Netherlands",
-          "stage": "Post-IPO",
-          "source": "https://res.cloudinary.com/lastminute-contenthub/image/upload/v1781669340/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf"
-        },
-        {
-          "date": "2026-05-11",
-          "company": "MessageBird",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.2,
-          "industry": "Other",
-          "country": "Netherlands",
-          "stage": "Series C",
-          "source": "https://www.linkedin.com/posts/robertvis_this-is-a-note-i-sent-earlier-today-to-all-share-7459557337901645826-VIus/"
-        },
-        {
-          "date": "2026-01-28",
-          "company": "ASML",
-          "num_laid_off": 1700,
-          "percentage_laid_off": null,
-          "industry": "Hardware",
-          "country": "Netherlands",
-          "stage": "Post-IPO",
-          "source": "https://www.asml.com/en/news/press-releases/2026/strengthening-focus-on-engineering-and-innovation"
-        },
-        {
-          "date": "2025-09-25",
-          "company": "Just Eat",
-          "num_laid_off": 450,
-          "percentage_laid_off": 0.05,
-          "industry": "Food",
-          "country": "Netherlands",
-          "stage": "Acquired",
-          "source": "https://www.reuters.com/business/world-at-work/just-eat-lay-off-around-450-employees-partly-automating-operations-2025-09-25/"
-        },
-        {
-          "date": "2025-06-30",
-          "company": "TomTom",
-          "num_laid_off": 300,
-          "percentage_laid_off": 0.1,
-          "industry": "Other",
-          "country": "Netherlands",
-          "stage": "Post-IPO",
-          "source": "https://www.tomtom.com/newsroom/press-releases/earnings-other/29121/tomtom-advances-its-product-led-strategy-and-realigns-its-organization/"
-        },
-        {
-          "date": "2025-02-10",
-          "company": "MessageBird",
-          "num_laid_off": 120,
-          "percentage_laid_off": 0.33,
-          "industry": "Other",
-          "country": "Netherlands",
-          "stage": "Series C",
-          "source": "https://techcrunch.com/2025/02/10/bird-cuts-120-jobs-as-part-of-strategic-realignment/"
-        }
-      ]
-    },
-    "summary": "Netherlands has 3,370 reported tech layoffs across 8 public events from 2025-02-10 to 2026-10-15."
   },
   {
     "type": "country",
@@ -2966,6 +2994,65 @@
       ]
     },
     "summary": "Switzerland has 220 reported tech layoffs across 3 public events from 2025-05-21 to 2026-09-11."
+  },
+  {
+    "type": "country",
+    "name": "Japan",
+    "slug": "japan",
+    "title": "Tech Layoffs by Country: Japan",
+    "canonical_url": "/countries/japan.html",
+    "date_range": {
+      "start": "2025-02-22",
+      "end": "2026-08-06"
+    },
+    "kpis": {
+      "total_laid_off": 0,
+      "event_count": 3,
+      "headcount_event_count": 0,
+      "company_count": 3,
+      "country_count": 1,
+      "industry_count": 3,
+      "high_intensity_event_count": 0
+    },
+    "charts": {
+      "monthly_trend": [],
+      "company_top": []
+    },
+    "tables": {
+      "recent_events": [
+        {
+          "date": "2026-08-06",
+          "company": "Dinii",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Food",
+          "country": "Japan",
+          "stage": "Series B",
+          "source": "https://note.com/maochil/n/n82d307fe2264"
+        },
+        {
+          "date": "2025-08-12",
+          "company": "Crunchyroll",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Media",
+          "country": "Japan",
+          "stage": "Acquired",
+          "source": "https://www.thewrap.com/crunchyroll-restructuring-layoffs/"
+        },
+        {
+          "date": "2025-02-22",
+          "company": "NetEase",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Consumer",
+          "country": "Japan",
+          "stage": "Post-IPO",
+          "source": "https://www.techinasia.com/news/netease-cuts-jobs-projects-as-growth-remains-slow"
+        }
+      ]
+    },
+    "summary": "Japan has 0 reported tech layoffs across 3 public events from 2025-02-22 to 2026-08-06."
   },
   {
     "type": "country",

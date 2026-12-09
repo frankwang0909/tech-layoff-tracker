@@ -585,12 +585,12 @@
     "canonical_url": "/industries/consumer.html",
     "date_range": {
       "start": "2025-01-27",
-      "end": "2026-12-02"
+      "end": "2026-12-07"
     },
     "kpis": {
-      "total_laid_off": 29884,
-      "event_count": 97,
-      "headcount_event_count": 65,
+      "total_laid_off": 30234,
+      "event_count": 98,
+      "headcount_event_count": 66,
       "company_count": 62,
       "country_count": 10,
       "industry_count": 1,
@@ -688,7 +688,7 @@
         },
         {
           "month": "2026-12",
-          "total_laid_off": 375
+          "total_laid_off": 725
         }
       ],
       "company_top": [
@@ -736,6 +736,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-07",
+          "company": "Magic Leap",
+          "num_laid_off": 350,
+          "percentage_laid_off": null,
+          "industry": "Consumer",
+          "country": "United States",
+          "stage": "Series E",
+          "source": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters"
+        },
         {
           "date": "2026-12-02",
           "company": "Playtika",
@@ -858,16 +868,6 @@
         },
         {
           "date": "2026-08-05",
-          "company": "Proof of Play",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Consumer",
-          "country": "United States",
-          "stage": "Seed",
-          "source": "https://www.blockchaingamer.biz/amp/news/42740/proof-of-play-shuts-down/"
-        },
-        {
-          "date": "2026-08-05",
           "company": "Google",
           "num_laid_off": 52,
           "percentage_laid_off": null,
@@ -877,18 +877,18 @@
           "source": "https://www.geekwire.com/2026/google-to-cut-52-employees-in-washington-state/"
         },
         {
-          "date": "2026-07-26",
-          "company": "Papaya Gaming",
-          "num_laid_off": 30,
-          "percentage_laid_off": 0.07,
+          "date": "2026-08-05",
+          "company": "Proof of Play",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
           "industry": "Consumer",
-          "country": "Israel",
-          "stage": "Unknown",
-          "source": "https://www.calcalistech.com/ctechnews/article/hyrsiu7hfg"
+          "country": "United States",
+          "stage": "Seed",
+          "source": "https://www.blockchaingamer.biz/amp/news/42740/proof-of-play-shuts-down/"
         }
       ]
     },
-    "summary": "Consumer has 29,884 reported tech layoffs across 97 public events from 2025-01-27 to 2026-12-02."
+    "summary": "Consumer has 30,234 reported tech layoffs across 98 public events from 2025-01-27 to 2026-12-07."
   },
   {
     "type": "industry",
@@ -3767,6 +3767,267 @@
   },
   {
     "type": "industry",
+    "name": "Media",
+    "slug": "media",
+    "title": "Tech Layoffs by Industry: Media",
+    "canonical_url": "/industries/media.html",
+    "date_range": {
+      "start": "2025-01-14",
+      "end": "2026-12-09"
+    },
+    "kpis": {
+      "total_laid_off": 3013,
+      "event_count": 23,
+      "headcount_event_count": 15,
+      "company_count": 16,
+      "country_count": 6,
+      "industry_count": 1,
+      "high_intensity_event_count": 6
+    },
+    "charts": {
+      "monthly_trend": [
+        {
+          "month": "2025-01",
+          "total_laid_off": 75
+        },
+        {
+          "month": "2025-05",
+          "total_laid_off": 350
+        },
+        {
+          "month": "2025-08",
+          "total_laid_off": 170
+        },
+        {
+          "month": "2026-03",
+          "total_laid_off": 125
+        },
+        {
+          "month": "2026-04",
+          "total_laid_off": 150
+        },
+        {
+          "month": "2026-05",
+          "total_laid_off": 100
+        },
+        {
+          "month": "2026-06",
+          "total_laid_off": 300
+        },
+        {
+          "month": "2026-07",
+          "total_laid_off": 343
+        },
+        {
+          "month": "2026-10",
+          "total_laid_off": 1000
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 400
+        }
+      ],
+      "company_top": [
+        {
+          "company": "Netflix",
+          "total_laid_off": 1000
+        },
+        {
+          "company": "Spotify",
+          "total_laid_off": 415
+        },
+        {
+          "company": "VerSe Innovation",
+          "total_laid_off": 350
+        },
+        {
+          "company": "Artlist",
+          "total_laid_off": 200
+        },
+        {
+          "company": "BuzzFeed",
+          "total_laid_off": 180
+        },
+        {
+          "company": "Pocket FM",
+          "total_laid_off": 175
+        },
+        {
+          "company": "Epidemic Sound",
+          "total_laid_off": 150
+        },
+        {
+          "company": "FiscalNote",
+          "total_laid_off": 110
+        },
+        {
+          "company": "Elementor",
+          "total_laid_off": 100
+        },
+        {
+          "company": "Wondery",
+          "total_laid_off": 100
+        }
+      ]
+    },
+    "tables": {
+      "recent_events": [
+        {
+          "date": "2026-12-09",
+          "company": "Spotify",
+          "num_laid_off": 400,
+          "percentage_laid_off": 0.05,
+          "industry": "Media",
+          "country": "Sweden",
+          "stage": "Post-IPO",
+          "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
+        },
+        {
+          "date": "2026-12-03",
+          "company": "TechCrunch",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "Business Insider",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.25,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/"
+        },
+        {
+          "date": "2026-12-02",
+          "company": "FiscalNote",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.17,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Series D",
+          "source": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm"
+        },
+        {
+          "date": "2026-11-02",
+          "company": "Netflix",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Media",
+          "country": "United Kingdom",
+          "stage": "Post-IPO",
+          "source": "https://deadline.com/2026/11/netflix-uk-layoffs-anna-mallett-1000-layoffs-sarandos-1237211138/"
+        },
+        {
+          "date": "2026-10-14",
+          "company": "Netflix",
+          "num_laid_off": 1000,
+          "percentage_laid_off": 0.06,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.cnbc.com/2026/10/14/netflix-layoffs.html"
+        },
+        {
+          "date": "2026-08-13",
+          "company": "Netflix",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.polygon.com/netflix-shutting-down-game-studios/"
+        },
+        {
+          "date": "2026-07-27",
+          "company": "BuzzFeed",
+          "num_laid_off": 180,
+          "percentage_laid_off": 0.35,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.hollywoodreporter.com/business/business-news/buzzfeed-huffpost-layoffs-1236657384/"
+        },
+        {
+          "date": "2026-07-23",
+          "company": "Patreon",
+          "num_laid_off": 93,
+          "percentage_laid_off": 0.2,
+          "industry": "Media",
+          "country": "United States",
+          "stage": "Series F",
+          "source": "https://techcrunch.com/2026/07/23/patreon-lays-off-off-20-of-its-workforce/"
+        },
+        {
+          "date": "2026-07-21",
+          "company": "WSC",
+          "num_laid_off": 70,
+          "percentage_laid_off": 0.1,
+          "industry": "Media",
+          "country": "Israel",
+          "stage": "Series D",
+          "source": "https://www.calcalistech.com/ctechnews/article/skknlch4zl"
+        },
+        {
+          "date": "2026-06-29",
+          "company": "Elementor",
+          "num_laid_off": 100,
+          "percentage_laid_off": 0.3,
+          "industry": "Media",
+          "country": "Israel",
+          "stage": "Series B",
+          "source": "https://www.calcalistech.com/ctechnews/article/sycgn6yxze"
+        },
+        {
+          "date": "2026-06-16",
+          "company": "Artlist",
+          "num_laid_off": 200,
+          "percentage_laid_off": 0.4,
+          "industry": "Media",
+          "country": "Israel",
+          "stage": "Unknown",
+          "source": "https://www.calcalistech.com/ctechnews/article/xrqudqiq6"
+        },
+        {
+          "date": "2026-05-06",
+          "company": "Pocket FM",
+          "num_laid_off": 100,
+          "percentage_laid_off": 0.1,
+          "industry": "Media",
+          "country": "India",
+          "stage": "Series D",
+          "source": "https://entrackr.com/exclusive/exclusive-pocket-fm-lets-go-of-over-100-employees-more-job-cuts-may-follow-11806323"
+        },
+        {
+          "date": "2026-04-21",
+          "company": "Epidemic Sound",
+          "num_laid_off": 150,
+          "percentage_laid_off": 0.33,
+          "industry": "Media",
+          "country": "Sweden",
+          "stage": "Private Equity",
+          "source": "https://www.marketscreener.com/news/eqt-backed-epidemic-sound-to-cut-150-jobs-in-ai-pivot-di-ce7f59dad18efe20"
+        },
+        {
+          "date": "2026-03-23",
+          "company": "Spotify",
+          "num_laid_off": 15,
+          "percentage_laid_off": null,
+          "industry": "Media",
+          "country": "Sweden",
+          "stage": "Post-IPO",
+          "source": "https://variety.com/2026/digital/news/spotify-podcast-layoffs-the-ringer-spotify-studios-1236697019/"
+        }
+      ]
+    },
+    "summary": "Media has 3,013 reported tech layoffs across 23 public events from 2025-01-14 to 2026-12-09."
+  },
+  {
+    "type": "industry",
     "name": "Logistics",
     "slug": "logistics",
     "title": "Tech Layoffs by Industry: Logistics",
@@ -4232,263 +4493,6 @@
       ]
     },
     "summary": "AI has 2,863 reported tech layoffs across 26 public events from 2025-02-05 to 2026-11-05."
-  },
-  {
-    "type": "industry",
-    "name": "Media",
-    "slug": "media",
-    "title": "Tech Layoffs by Industry: Media",
-    "canonical_url": "/industries/media.html",
-    "date_range": {
-      "start": "2025-01-14",
-      "end": "2026-12-03"
-    },
-    "kpis": {
-      "total_laid_off": 2613,
-      "event_count": 22,
-      "headcount_event_count": 14,
-      "company_count": 16,
-      "country_count": 6,
-      "industry_count": 1,
-      "high_intensity_event_count": 6
-    },
-    "charts": {
-      "monthly_trend": [
-        {
-          "month": "2025-01",
-          "total_laid_off": 75
-        },
-        {
-          "month": "2025-05",
-          "total_laid_off": 350
-        },
-        {
-          "month": "2025-08",
-          "total_laid_off": 170
-        },
-        {
-          "month": "2026-03",
-          "total_laid_off": 125
-        },
-        {
-          "month": "2026-04",
-          "total_laid_off": 150
-        },
-        {
-          "month": "2026-05",
-          "total_laid_off": 100
-        },
-        {
-          "month": "2026-06",
-          "total_laid_off": 300
-        },
-        {
-          "month": "2026-07",
-          "total_laid_off": 343
-        },
-        {
-          "month": "2026-10",
-          "total_laid_off": 1000
-        }
-      ],
-      "company_top": [
-        {
-          "company": "Netflix",
-          "total_laid_off": 1000
-        },
-        {
-          "company": "VerSe Innovation",
-          "total_laid_off": 350
-        },
-        {
-          "company": "Artlist",
-          "total_laid_off": 200
-        },
-        {
-          "company": "BuzzFeed",
-          "total_laid_off": 180
-        },
-        {
-          "company": "Pocket FM",
-          "total_laid_off": 175
-        },
-        {
-          "company": "Epidemic Sound",
-          "total_laid_off": 150
-        },
-        {
-          "company": "FiscalNote",
-          "total_laid_off": 110
-        },
-        {
-          "company": "Elementor",
-          "total_laid_off": 100
-        },
-        {
-          "company": "Wondery",
-          "total_laid_off": 100
-        },
-        {
-          "company": "Patreon",
-          "total_laid_off": 93
-        }
-      ]
-    },
-    "tables": {
-      "recent_events": [
-        {
-          "date": "2026-12-03",
-          "company": "TechCrunch",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Media",
-          "country": "United States",
-          "stage": "Acquired",
-          "source": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/"
-        },
-        {
-          "date": "2026-12-02",
-          "company": "Business Insider",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.25,
-          "industry": "Media",
-          "country": "United States",
-          "stage": "Acquired",
-          "source": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/"
-        },
-        {
-          "date": "2026-12-02",
-          "company": "FiscalNote",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.17,
-          "industry": "Media",
-          "country": "United States",
-          "stage": "Series D",
-          "source": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm"
-        },
-        {
-          "date": "2026-11-02",
-          "company": "Netflix",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Media",
-          "country": "United Kingdom",
-          "stage": "Post-IPO",
-          "source": "https://deadline.com/2026/11/netflix-uk-layoffs-anna-mallett-1000-layoffs-sarandos-1237211138/"
-        },
-        {
-          "date": "2026-10-14",
-          "company": "Netflix",
-          "num_laid_off": 1000,
-          "percentage_laid_off": 0.06,
-          "industry": "Media",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.cnbc.com/2026/10/14/netflix-layoffs.html"
-        },
-        {
-          "date": "2026-08-13",
-          "company": "Netflix",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Media",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.polygon.com/netflix-shutting-down-game-studios/"
-        },
-        {
-          "date": "2026-07-27",
-          "company": "BuzzFeed",
-          "num_laid_off": 180,
-          "percentage_laid_off": 0.35,
-          "industry": "Media",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.hollywoodreporter.com/business/business-news/buzzfeed-huffpost-layoffs-1236657384/"
-        },
-        {
-          "date": "2026-07-23",
-          "company": "Patreon",
-          "num_laid_off": 93,
-          "percentage_laid_off": 0.2,
-          "industry": "Media",
-          "country": "United States",
-          "stage": "Series F",
-          "source": "https://techcrunch.com/2026/07/23/patreon-lays-off-off-20-of-its-workforce/"
-        },
-        {
-          "date": "2026-07-21",
-          "company": "WSC",
-          "num_laid_off": 70,
-          "percentage_laid_off": 0.1,
-          "industry": "Media",
-          "country": "Israel",
-          "stage": "Series D",
-          "source": "https://www.calcalistech.com/ctechnews/article/skknlch4zl"
-        },
-        {
-          "date": "2026-06-29",
-          "company": "Elementor",
-          "num_laid_off": 100,
-          "percentage_laid_off": 0.3,
-          "industry": "Media",
-          "country": "Israel",
-          "stage": "Series B",
-          "source": "https://www.calcalistech.com/ctechnews/article/sycgn6yxze"
-        },
-        {
-          "date": "2026-06-16",
-          "company": "Artlist",
-          "num_laid_off": 200,
-          "percentage_laid_off": 0.4,
-          "industry": "Media",
-          "country": "Israel",
-          "stage": "Unknown",
-          "source": "https://www.calcalistech.com/ctechnews/article/xrqudqiq6"
-        },
-        {
-          "date": "2026-05-06",
-          "company": "Pocket FM",
-          "num_laid_off": 100,
-          "percentage_laid_off": 0.1,
-          "industry": "Media",
-          "country": "India",
-          "stage": "Series D",
-          "source": "https://entrackr.com/exclusive/exclusive-pocket-fm-lets-go-of-over-100-employees-more-job-cuts-may-follow-11806323"
-        },
-        {
-          "date": "2026-04-21",
-          "company": "Epidemic Sound",
-          "num_laid_off": 150,
-          "percentage_laid_off": 0.33,
-          "industry": "Media",
-          "country": "Sweden",
-          "stage": "Private Equity",
-          "source": "https://www.marketscreener.com/news/eqt-backed-epidemic-sound-to-cut-150-jobs-in-ai-pivot-di-ce7f59dad18efe20"
-        },
-        {
-          "date": "2026-03-23",
-          "company": "Spotify",
-          "num_laid_off": 15,
-          "percentage_laid_off": null,
-          "industry": "Media",
-          "country": "Sweden",
-          "stage": "Post-IPO",
-          "source": "https://variety.com/2026/digital/news/spotify-podcast-layoffs-the-ringer-spotify-studios-1236697019/"
-        },
-        {
-          "date": "2026-03-06",
-          "company": "FiscalNote",
-          "num_laid_off": 110,
-          "percentage_laid_off": 0.25,
-          "industry": "Media",
-          "country": "United States",
-          "stage": "Series D",
-          "source": "https://hoodline.com/2026/03/fiscalnote-axes-110-jobs-in-d-c-as-ai-shakeup-hits-home/"
-        }
-      ]
-    },
-    "summary": "Media has 2,613 reported tech layoffs across 22 public events from 2025-01-14 to 2026-12-03."
   },
   {
     "type": "industry",
@@ -5151,16 +5155,16 @@
     "canonical_url": "/industries/product.html",
     "date_range": {
       "start": "2025-01-21",
-      "end": "2026-11-29"
+      "end": "2026-12-06"
     },
     "kpis": {
       "total_laid_off": 1573,
-      "event_count": 14,
+      "event_count": 15,
       "headcount_event_count": 6,
-      "company_count": 14,
+      "company_count": 15,
       "country_count": 5,
       "industry_count": 1,
-      "high_intensity_event_count": 4
+      "high_intensity_event_count": 5
     },
     "charts": {
       "monthly_trend": [
@@ -5214,6 +5218,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-06",
+          "company": "Anything",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
+          "industry": "Product",
+          "country": "United States",
+          "stage": "Series A",
+          "source": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        },
         {
           "date": "2026-11-29",
           "company": "Rocket",
@@ -5356,7 +5370,7 @@
         }
       ]
     },
-    "summary": "Product has 1,573 reported tech layoffs across 14 public events from 2025-01-21 to 2026-11-29."
+    "summary": "Product has 1,573 reported tech layoffs across 15 public events from 2025-01-21 to 2026-12-06."
   },
   {
     "type": "industry",

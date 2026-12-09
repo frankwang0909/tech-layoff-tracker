@@ -1,0 +1,175 @@
+{
+  "report_type": "weekly",
+  "period": "2026-W50",
+  "status": "rolling",
+  "date_range": {
+    "start": "2026-12-07",
+    "end": "2026-12-09"
+  },
+  "updated_at": "2026-12-09",
+  "canonical_url": "/reports/weekly/2026-W50.html",
+  "kpis": {
+    "total_laid_off": 750,
+    "event_count": 3,
+    "headcount_event_count": 2,
+    "company_count": 3,
+    "country_count": 2,
+    "industry_count": 3,
+    "average_layoffs_per_headcount_event": 375.0,
+    "median_layoffs_per_headcount_event": 375.0,
+    "high_intensity_event_count": 0
+  },
+  "comparisons": {
+    "previous_period": {
+      "period": "2026-W49",
+      "total_laid_off": 1562,
+      "event_count": 17,
+      "total_laid_off_delta": -812,
+      "total_laid_off_pct_change": -0.5198,
+      "event_count_delta": -14,
+      "event_count_pct_change": -0.8235,
+      "note": null
+    },
+    "same_period_last_year": {
+      "period": "2025-W50",
+      "total_laid_off": 448,
+      "event_count": 11,
+      "total_laid_off_delta": 302,
+      "total_laid_off_pct_change": 0.6741,
+      "event_count_delta": -8,
+      "event_count_pct_change": -0.7273,
+      "note": null
+    }
+  },
+  "charts": {
+    "company_top": [
+      {
+        "company": "Spotify",
+        "total_laid_off": 400
+      },
+      {
+        "company": "Magic Leap",
+        "total_laid_off": 350
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Media",
+        "total_laid_off": 400
+      },
+      {
+        "industry": "Consumer",
+        "total_laid_off": 350
+      }
+    ],
+    "country_top": [
+      {
+        "country": "Sweden",
+        "total_laid_off": 400
+      },
+      {
+        "country": "United States",
+        "total_laid_off": 350
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 400
+      },
+      {
+        "stage": "Series E",
+        "total_laid_off": 350
+      }
+    ],
+    "layoff_pct_distribution": [
+      {
+        "bucket": "<10%",
+        "event_count": 1
+      },
+      {
+        "bucket": "10-24%",
+        "event_count": 0
+      },
+      {
+        "bucket": "25-49%",
+        "event_count": 0
+      },
+      {
+        "bucket": "50-99%",
+        "event_count": 0
+      },
+      {
+        "bucket": "100%+",
+        "event_count": 0
+      }
+    ]
+  },
+  "tables": {
+    "largest_events": [
+      {
+        "date": "2026-12-09",
+        "company": "Spotify",
+        "num_laid_off": 400,
+        "percentage_laid_off": 0.05,
+        "industry": "Media",
+        "country": "Sweden",
+        "stage": "Post-IPO",
+        "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "Magic Leap",
+        "num_laid_off": 350,
+        "percentage_laid_off": null,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Series E",
+        "source": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters"
+      }
+    ],
+    "recent_events": [
+      {
+        "date": "2026-12-09",
+        "company": "Spotify",
+        "num_laid_off": 400,
+        "percentage_laid_off": 0.05,
+        "industry": "Media",
+        "country": "Sweden",
+        "stage": "Post-IPO",
+        "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "Magic Leap",
+        "num_laid_off": 350,
+        "percentage_laid_off": null,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Series E",
+        "source": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "Miro",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://miro.com/blog/important-update-miro-team/"
+      }
+    ],
+    "high_intensity_events": []
+  },
+  "insights": [
+    "2026-W50 includes 3 public layoff events and 750 reported layoffs.",
+    "The largest company contributor is Spotify with 400 reported layoffs.",
+    "The leading named industry is Media with 400 reported layoffs."
+  ],
+  "methodology_notes": [
+    "Rows with invalid dates are excluded from period reports.",
+    "Rows without num_laid_off count as events but are excluded from headcount totals.",
+    "Layoff percentage, funding stage, and funds raised fields are incomplete in source data."
+  ]
+}

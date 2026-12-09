@@ -7,16 +7,16 @@
     "canonical_url": "/countries/united-states.html",
     "date_range": {
       "start": "2025-01-02",
-      "end": "2026-12-04"
+      "end": "2026-12-07"
     },
     "kpis": {
-      "total_laid_off": 222220,
-      "event_count": 478,
-      "headcount_event_count": 302,
-      "company_count": 345,
+      "total_laid_off": 222570,
+      "event_count": 481,
+      "headcount_event_count": 303,
+      "company_count": 347,
       "country_count": 1,
       "industry_count": 30,
-      "high_intensity_event_count": 71
+      "high_intensity_event_count": 72
     },
     "charts": {
       "monthly_trend": [
@@ -114,7 +114,7 @@
         },
         {
           "month": "2026-12",
-          "total_laid_off": 602
+          "total_laid_off": 952
         }
       ],
       "company_top": [
@@ -162,6 +162,36 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-07",
+          "company": "Magic Leap",
+          "num_laid_off": 350,
+          "percentage_laid_off": null,
+          "industry": "Consumer",
+          "country": "United States",
+          "stage": "Series E",
+          "source": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters"
+        },
+        {
+          "date": "2026-12-07",
+          "company": "Miro",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Other",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://miro.com/blog/important-update-miro-team/"
+        },
+        {
+          "date": "2026-12-06",
+          "company": "Anything",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
+          "industry": "Product",
+          "country": "United States",
+          "stage": "Series A",
+          "source": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        },
         {
           "date": "2026-12-04",
           "company": "Scale AI",
@@ -281,40 +311,10 @@
           "country": "United States",
           "stage": "Unknown",
           "source": "https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/"
-        },
-        {
-          "date": "2026-11-23",
-          "company": "Gopuff",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Food",
-          "country": "United States",
-          "stage": "Series H",
-          "source": "https://technical.ly/entrepreneurship/gopuff-lays-off-it-and-people-ops-workers/"
-        },
-        {
-          "date": "2026-11-20",
-          "company": "Calendly",
-          "num_laid_off": 77,
-          "percentage_laid_off": 0.23,
-          "industry": "Other",
-          "country": "United States",
-          "stage": "Series B",
-          "source": "Internal memo"
-        },
-        {
-          "date": "2026-11-20",
-          "company": "Enphase Energy",
-          "num_laid_off": 320,
-          "percentage_laid_off": 0.1,
-          "industry": "Energy",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825"
         }
       ]
     },
-    "summary": "United States has 222,220 reported tech layoffs across 478 public events from 2025-01-02 to 2026-12-04."
+    "summary": "United States has 222,570 reported tech layoffs across 481 public events from 2025-01-02 to 2026-12-07."
   },
   {
     "type": "country",
@@ -1448,12 +1448,12 @@
     "canonical_url": "/countries/sweden.html",
     "date_range": {
       "start": "2025-01-13",
-      "end": "2026-09-17"
+      "end": "2026-12-09"
     },
     "kpis": {
-      "total_laid_off": 5035,
-      "event_count": 8,
-      "headcount_event_count": 7,
+      "total_laid_off": 5435,
+      "event_count": 9,
+      "headcount_event_count": 8,
       "company_count": 8,
       "country_count": 1,
       "industry_count": 6,
@@ -1488,6 +1488,10 @@
         {
           "month": "2026-09",
           "total_laid_off": 200
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 400
         }
       ],
       "company_top": [
@@ -1500,11 +1504,15 @@
           "total_laid_off": 1600
         },
         {
-          "company": "King.com",
-          "total_laid_off": 200
+          "company": "Spotify",
+          "total_laid_off": 415
         },
         {
           "company": "Trustly",
+          "total_laid_off": 200
+        },
+        {
+          "company": "King.com",
           "total_laid_off": 200
         },
         {
@@ -1514,15 +1522,21 @@
         {
           "company": "Truecaller",
           "total_laid_off": 70
-        },
-        {
-          "company": "Spotify",
-          "total_laid_off": 15
         }
       ]
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-09",
+          "company": "Spotify",
+          "num_laid_off": 400,
+          "percentage_laid_off": 0.05,
+          "industry": "Media",
+          "country": "Sweden",
+          "stage": "Post-IPO",
+          "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
+        },
         {
           "date": "2026-09-17",
           "company": "Trustly",
@@ -1605,7 +1619,7 @@
         }
       ]
     },
-    "summary": "Sweden has 5,035 reported tech layoffs across 8 public events from 2025-01-13 to 2026-09-17."
+    "summary": "Sweden has 5,435 reported tech layoffs across 9 public events from 2025-01-13 to 2026-12-09."
   },
   {
     "type": "country",

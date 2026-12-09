@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-09",
+    "company": "Spotify",
+    "num_laid_off": 400,
+    "percentage_laid_off": 0.05,
+    "industry": "Media",
+    "country": "Sweden",
+    "stage": "Post-IPO",
+    "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
+  },
+  {
+    "date": "2026-12-07",
+    "company": "Miro",
+    "num_laid_off": null,
+    "percentage_laid_off": null,
+    "industry": "Other",
+    "country": "United States",
+    "stage": "Acquired",
+    "source": "https://miro.com/blog/important-update-miro-team/"
+  },
+  {
+    "date": "2026-12-07",
+    "company": "Magic Leap",
+    "num_laid_off": 350,
+    "percentage_laid_off": null,
+    "industry": "Consumer",
+    "country": "United States",
+    "stage": "Series E",
+    "source": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters"
+  },
+  {
+    "date": "2026-12-06",
+    "company": "Anything",
+    "num_laid_off": null,
+    "percentage_laid_off": 1.0,
+    "industry": "Product",
+    "country": "United States",
+    "stage": "Series A",
+    "source": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  {
     "date": "2026-12-04",
     "company": "Scale AI",
     "num_laid_off": null,
@@ -8,16 +48,6 @@
     "country": "United States",
     "stage": "Series E",
     "source": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
-  },
-  {
-    "date": "2026-12-03",
-    "company": "TechCrunch",
-    "num_laid_off": null,
-    "percentage_laid_off": null,
-    "industry": "Media",
-    "country": "United States",
-    "stage": "Acquired",
-    "source": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/"
   },
   {
     "date": "2026-12-03",
@@ -30,6 +60,16 @@
     "source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced"
   },
   {
+    "date": "2026-12-03",
+    "company": "TechCrunch",
+    "num_laid_off": null,
+    "percentage_laid_off": null,
+    "industry": "Media",
+    "country": "United States",
+    "stage": "Acquired",
+    "source": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/"
+  },
+  {
     "date": "2026-12-02",
     "company": "Playtika",
     "num_laid_off": 375,
@@ -38,6 +78,16 @@
     "country": "Israel",
     "stage": "Post-IPO",
     "source": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
+  },
+  {
+    "date": "2026-12-02",
+    "company": "Flock Safety",
+    "num_laid_off": 350,
+    "percentage_laid_off": 0.28,
+    "industry": "Security",
+    "country": "United States",
+    "stage": "Series I",
+    "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
   },
   {
     "date": "2026-12-02",
@@ -68,55 +118,5 @@
     "country": "United States",
     "stage": "Series D",
     "source": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm"
-  },
-  {
-    "date": "2026-12-02",
-    "company": "Knightscope",
-    "num_laid_off": null,
-    "percentage_laid_off": 0.35,
-    "industry": "Hardware",
-    "country": "United States",
-    "stage": "Post-IPO",
-    "source": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm"
-  },
-  {
-    "date": "2026-12-02",
-    "company": "Flock Safety",
-    "num_laid_off": 350,
-    "percentage_laid_off": 0.28,
-    "industry": "Security",
-    "country": "United States",
-    "stage": "Series I",
-    "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
-  },
-  {
-    "date": "2026-12-01",
-    "company": "Cisco",
-    "num_laid_off": 182,
-    "percentage_laid_off": null,
-    "industry": "Infrastructure",
-    "country": "United States",
-    "stage": "Post-IPO",
-    "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
-  },
-  {
-    "date": "2026-12-01",
-    "company": "LinkedIn",
-    "num_laid_off": 70,
-    "percentage_laid_off": null,
-    "industry": "Recruiting",
-    "country": "United States",
-    "stage": "Acquired",
-    "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
-  },
-  {
-    "date": "2026-12-01",
-    "company": "Proposify",
-    "num_laid_off": 19,
-    "percentage_laid_off": null,
-    "industry": "Sales",
-    "country": "Canada",
-    "stage": "Unknown",
-    "source": "https://www.linkedin.com/posts/kyleracki_today-is-a-sad-day-at-proposify-we-said-share-7533284856445886464-uLR3/"
   }
 ]

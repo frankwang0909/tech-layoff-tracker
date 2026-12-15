@@ -7,14 +7,14 @@
     "canonical_url": "/industries/hardware.html",
     "date_range": {
       "start": "2025-02-04",
-      "end": "2026-12-03"
+      "end": "2026-12-08"
     },
     "kpis": {
-      "total_laid_off": 52660,
-      "event_count": 35,
-      "headcount_event_count": 25,
-      "company_count": 19,
-      "country_count": 8,
+      "total_laid_off": 52890,
+      "event_count": 36,
+      "headcount_event_count": 26,
+      "company_count": 20,
+      "country_count": 9,
       "industry_count": 1,
       "high_intensity_event_count": 2
     },
@@ -86,7 +86,7 @@
         },
         {
           "month": "2026-12",
-          "total_laid_off": 441
+          "total_laid_off": 671
         }
       ],
       "company_top": [
@@ -127,13 +127,23 @@
           "total_laid_off": 247
         },
         {
-          "company": "Remarkable",
-          "total_laid_off": 200
+          "company": "IBM",
+          "total_laid_off": 230
         }
       ]
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-08",
+          "company": "IBM",
+          "num_laid_off": 230,
+          "percentage_laid_off": null,
+          "industry": "Hardware",
+          "country": "Costa Rica",
+          "stage": "Post-IPO",
+          "source": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/"
+        },
         {
           "date": "2026-12-03",
           "company": "ASML",
@@ -273,20 +283,10 @@
           "country": "United States",
           "stage": "Post-IPO",
           "source": "https://www.cnbc.com/2026/07/19/samsung-cuts-us-jobs-offers-relocations-ahead-of-hq-move-reuters.html"
-        },
-        {
-          "date": "2026-07-19",
-          "company": "Samsung",
-          "num_laid_off": 100,
-          "percentage_laid_off": null,
-          "industry": "Hardware",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.cnbc.com/2026/07/19/samsung-cuts-us-jobs-offers-relocations-ahead-of-hq-move-reuters.html"
         }
       ]
     },
-    "summary": "Hardware has 52,660 reported tech layoffs across 35 public events from 2025-02-04 to 2026-12-03."
+    "summary": "Hardware has 52,890 reported tech layoffs across 36 public events from 2025-02-04 to 2026-12-08."
   },
   {
     "type": "industry",
@@ -585,12 +585,12 @@
     "canonical_url": "/industries/consumer.html",
     "date_range": {
       "start": "2025-01-27",
-      "end": "2026-12-07"
+      "end": "2026-12-09"
     },
     "kpis": {
-      "total_laid_off": 30234,
-      "event_count": 98,
-      "headcount_event_count": 66,
+      "total_laid_off": 30434,
+      "event_count": 99,
+      "headcount_event_count": 67,
       "company_count": 62,
       "country_count": 10,
       "industry_count": 1,
@@ -688,7 +688,7 @@
         },
         {
           "month": "2026-12",
-          "total_laid_off": 725
+          "total_laid_off": 925
         }
       ],
       "company_top": [
@@ -736,6 +736,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-09",
+          "company": "Moon Active",
+          "num_laid_off": 200,
+          "percentage_laid_off": 0.1,
+          "industry": "Consumer",
+          "country": "Israel",
+          "stage": "Unknown",
+          "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
+        },
         {
           "date": "2026-12-07",
           "company": "Magic Leap",
@@ -875,20 +885,10 @@
           "country": "United States",
           "stage": "Post-IPO",
           "source": "https://www.geekwire.com/2026/google-to-cut-52-employees-in-washington-state/"
-        },
-        {
-          "date": "2026-08-05",
-          "company": "Proof of Play",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Consumer",
-          "country": "United States",
-          "stage": "Seed",
-          "source": "https://www.blockchaingamer.biz/amp/news/42740/proof-of-play-shuts-down/"
         }
       ]
     },
-    "summary": "Consumer has 30,234 reported tech layoffs across 98 public events from 2025-01-27 to 2026-12-07."
+    "summary": "Consumer has 30,434 reported tech layoffs across 99 public events from 2025-01-27 to 2026-12-09."
   },
   {
     "type": "industry",
@@ -898,13 +898,13 @@
     "canonical_url": "/industries/finance.html",
     "date_range": {
       "start": "2025-01-02",
-      "end": "2026-11-19"
+      "end": "2026-12-04"
     },
     "kpis": {
-      "total_laid_off": 18221,
-      "event_count": 77,
-      "headcount_event_count": 48,
-      "company_count": 64,
+      "total_laid_off": 18361,
+      "event_count": 78,
+      "headcount_event_count": 49,
+      "company_count": 65,
       "country_count": 12,
       "industry_count": 1,
       "high_intensity_event_count": 19
@@ -994,6 +994,10 @@
         {
           "month": "2026-11",
           "total_laid_off": 3040
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 140
         }
       ],
       "company_top": [
@@ -1041,6 +1045,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-04",
+          "company": "Vertex",
+          "num_laid_off": 140,
+          "percentage_laid_off": 0.08,
+          "industry": "Finance",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm"
+        },
         {
           "date": "2026-11-19",
           "company": "Kuda",
@@ -1113,16 +1127,6 @@
         },
         {
           "date": "2026-09-17",
-          "company": "Trustly",
-          "num_laid_off": 200,
-          "percentage_laid_off": null,
-          "industry": "Finance",
-          "country": "Sweden",
-          "stage": "Acquired",
-          "source": "https://tech.eu/2026/09/17/swedish-fintech-trustly-to-cut-around-200-jobs/"
-        },
-        {
-          "date": "2026-09-17",
           "company": "Bluevine",
           "num_laid_off": 80,
           "percentage_laid_off": null,
@@ -1130,6 +1134,16 @@
           "country": "India",
           "stage": "Unknown",
           "source": "https://www.ndtv.com/offbeat/team-of-80-indian-employees-laid-off-in-brutal-5-minute-google-meet-call-by-us-firm-12059279"
+        },
+        {
+          "date": "2026-09-17",
+          "company": "Trustly",
+          "num_laid_off": 200,
+          "percentage_laid_off": null,
+          "industry": "Finance",
+          "country": "Sweden",
+          "stage": "Acquired",
+          "source": "https://tech.eu/2026/09/17/swedish-fintech-trustly-to-cut-around-200-jobs/"
         },
         {
           "date": "2026-09-15",
@@ -1180,20 +1194,10 @@
           "country": "United States",
           "stage": "Post-IPO",
           "source": "https://www.sfchronicle.com/tech/article/paypal-san-jose-layoffs-tech-jobs-22416617.php"
-        },
-        {
-          "date": "2026-09-02",
-          "company": "PayPal",
-          "num_laid_off": 220,
-          "percentage_laid_off": null,
-          "industry": "Finance",
-          "country": "India",
-          "stage": "Post-IPO",
-          "source": "https://www.reuters.com/world/india/paypal-cuts-220-india-jobs-part-previously-announced-restructuring-plan-source-2026-09-03/"
         }
       ]
     },
-    "summary": "Finance has 18,221 reported tech layoffs across 77 public events from 2025-01-02 to 2026-11-19."
+    "summary": "Finance has 18,361 reported tech layoffs across 78 public events from 2025-01-02 to 2026-12-04."
   },
   {
     "type": "industry",
@@ -3126,13 +3130,13 @@
     "canonical_url": "/industries/infrastructure.html",
     "date_range": {
       "start": "2025-04-09",
-      "end": "2026-12-01"
+      "end": "2026-12-08"
     },
     "kpis": {
       "total_laid_off": 4593,
-      "event_count": 7,
+      "event_count": 8,
       "headcount_event_count": 4,
-      "company_count": 4,
+      "company_count": 5,
       "country_count": 3,
       "industry_count": 1,
       "high_intensity_event_count": 1
@@ -3169,6 +3173,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-08",
+          "company": "VMware",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Infrastructure",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/"
+        },
         {
           "date": "2026-12-01",
           "company": "Cisco",
@@ -3241,7 +3255,7 @@
         }
       ]
     },
-    "summary": "Infrastructure has 4,593 reported tech layoffs across 7 public events from 2025-04-09 to 2026-12-01."
+    "summary": "Infrastructure has 4,593 reported tech layoffs across 8 public events from 2025-04-09 to 2026-12-08."
   },
   {
     "type": "industry",
@@ -6323,16 +6337,16 @@
     "canonical_url": "/industries/fitness.html",
     "date_range": {
       "start": "2025-03-07",
-      "end": "2026-04-03"
+      "end": "2026-12-12"
     },
     "kpis": {
-      "total_laid_off": 305,
-      "event_count": 5,
-      "headcount_event_count": 2,
-      "company_count": 3,
+      "total_laid_off": 341,
+      "event_count": 6,
+      "headcount_event_count": 3,
+      "company_count": 4,
       "country_count": 3,
       "industry_count": 1,
-      "high_intensity_event_count": 2
+      "high_intensity_event_count": 3
     },
     "charts": {
       "monthly_trend": [
@@ -6343,17 +6357,35 @@
         {
           "month": "2026-04",
           "total_laid_off": 225
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 36
         }
       ],
       "company_top": [
         {
           "company": "Welltech",
           "total_laid_off": 305
+        },
+        {
+          "company": "PushPress",
+          "total_laid_off": 36
         }
       ]
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-12",
+          "company": "PushPress",
+          "num_laid_off": 36,
+          "percentage_laid_off": 0.3,
+          "industry": "Fitness",
+          "country": "United States",
+          "stage": "Series B",
+          "source": "https://www.pushpress.com/blog/an-important-update-about-our-team"
+        },
         {
           "date": "2026-04-03",
           "company": "Welltech",
@@ -6406,7 +6438,7 @@
         }
       ]
     },
-    "summary": "Fitness has 305 reported tech layoffs across 5 public events from 2025-03-07 to 2026-04-03."
+    "summary": "Fitness has 341 reported tech layoffs across 6 public events from 2025-03-07 to 2026-12-12."
   },
   {
     "type": "industry",

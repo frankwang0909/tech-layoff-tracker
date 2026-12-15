@@ -4,40 +4,40 @@
   "status": "rolling",
   "date_range": {
     "start": "2026-12-01",
-    "end": "2026-12-09"
+    "end": "2026-12-12"
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-12",
   "canonical_url": "/reports/monthly/2026-12.html",
   "kpis": {
-    "total_laid_off": 2237,
-    "event_count": 17,
-    "headcount_event_count": 9,
-    "company_count": 17,
-    "country_count": 6,
-    "industry_count": 12,
-    "average_layoffs_per_headcount_event": 248.56,
-    "median_layoffs_per_headcount_event": 350.0,
-    "high_intensity_event_count": 4
+    "total_laid_off": 2843,
+    "event_count": 22,
+    "headcount_event_count": 13,
+    "company_count": 22,
+    "country_count": 7,
+    "industry_count": 14,
+    "average_layoffs_per_headcount_event": 218.69,
+    "median_layoffs_per_headcount_event": 200.0,
+    "high_intensity_event_count": 5
   },
   "comparisons": {
     "previous_period": {
       "period": "2026-11",
-      "total_laid_off": 23569,
-      "event_count": 60,
-      "total_laid_off_delta": -21332,
-      "total_laid_off_pct_change": -0.9051,
-      "event_count_delta": -43,
-      "event_count_pct_change": -0.7167,
+      "total_laid_off": 23919,
+      "event_count": 61,
+      "total_laid_off_delta": -21076,
+      "total_laid_off_pct_change": -0.8811,
+      "event_count_delta": -39,
+      "event_count_pct_change": -0.6393,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-12",
       "total_laid_off": 1552,
       "event_count": 21,
-      "total_laid_off_delta": 685,
-      "total_laid_off_pct_change": 0.4414,
-      "event_count_delta": -4,
-      "event_count_pct_change": -0.1905,
+      "total_laid_off_delta": 1291,
+      "total_laid_off_pct_change": 0.8318,
+      "event_count_delta": 1,
+      "event_count_pct_change": 0.0476,
       "note": null
     }
   },
@@ -64,30 +64,34 @@
         "total_laid_off": 350
       },
       {
+        "company": "IBM",
+        "total_laid_off": 230
+      },
+      {
+        "company": "Moon Active",
+        "total_laid_off": 200
+      },
+      {
         "company": "Cisco",
         "total_laid_off": 182
       },
       {
+        "company": "Vertex",
+        "total_laid_off": 140
+      },
+      {
         "company": "LinkedIn",
         "total_laid_off": 70
-      },
-      {
-        "company": "Spinny",
-        "total_laid_off": 50
-      },
-      {
-        "company": "Proposify",
-        "total_laid_off": 19
       }
     ],
     "industry_top": [
       {
         "industry": "Consumer",
-        "total_laid_off": 725
+        "total_laid_off": 925
       },
       {
         "industry": "Hardware",
-        "total_laid_off": 441
+        "total_laid_off": 671
       },
       {
         "industry": "Media",
@@ -102,12 +106,20 @@
         "total_laid_off": 182
       },
       {
+        "industry": "Finance",
+        "total_laid_off": 140
+      },
+      {
         "industry": "Recruiting",
         "total_laid_off": 70
       },
       {
         "industry": "Transportation",
         "total_laid_off": 50
+      },
+      {
+        "industry": "Fitness",
+        "total_laid_off": 36
       },
       {
         "industry": "Sales",
@@ -117,7 +129,11 @@
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 952
+        "total_laid_off": 1128
+      },
+      {
+        "country": "Israel",
+        "total_laid_off": 575
       },
       {
         "country": "Netherlands",
@@ -128,8 +144,8 @@
         "total_laid_off": 400
       },
       {
-        "country": "Israel",
-        "total_laid_off": 375
+        "country": "Costa Rica",
+        "total_laid_off": 230
       },
       {
         "country": "India",
@@ -143,7 +159,7 @@
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 1398
+        "total_laid_off": 1768
       },
       {
         "stage": "Series E",
@@ -154,26 +170,30 @@
         "total_laid_off": 350
       },
       {
+        "stage": "Unknown",
+        "total_laid_off": 219
+      },
+      {
         "stage": "Acquired",
         "total_laid_off": 70
       },
       {
-        "stage": "Unknown",
-        "total_laid_off": 19
+        "stage": "Series B",
+        "total_laid_off": 36
       }
     ],
     "layoff_pct_distribution": [
       {
         "bucket": "<10%",
-        "event_count": 1
-      },
-      {
-        "bucket": "10-24%",
         "event_count": 2
       },
       {
+        "bucket": "10-24%",
+        "event_count": 3
+      },
+      {
         "bucket": "25-49%",
-        "event_count": 1
+        "event_count": 2
       },
       {
         "bucket": "50-99%",
@@ -238,6 +258,26 @@
         "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
       },
       {
+        "date": "2026-12-08",
+        "company": "IBM",
+        "num_laid_off": 230,
+        "percentage_laid_off": null,
+        "industry": "Hardware",
+        "country": "Costa Rica",
+        "stage": "Post-IPO",
+        "source": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/"
+      },
+      {
+        "date": "2026-12-09",
+        "company": "Moon Active",
+        "num_laid_off": 200,
+        "percentage_laid_off": 0.1,
+        "industry": "Consumer",
+        "country": "Israel",
+        "stage": "Unknown",
+        "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
+      },
+      {
         "date": "2026-12-01",
         "company": "Cisco",
         "num_laid_off": 182,
@@ -248,6 +288,16 @@
         "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
       },
       {
+        "date": "2026-12-04",
+        "company": "Vertex",
+        "num_laid_off": 140,
+        "percentage_laid_off": 0.08,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm"
+      },
+      {
         "date": "2026-12-01",
         "company": "LinkedIn",
         "num_laid_off": 70,
@@ -256,29 +306,19 @@
         "country": "United States",
         "stage": "Acquired",
         "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
-      },
-      {
-        "date": "2026-12-02",
-        "company": "Spinny",
-        "num_laid_off": 50,
-        "percentage_laid_off": 0.22,
-        "industry": "Transportation",
-        "country": "India",
-        "stage": "Series E",
-        "source": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/"
-      },
-      {
-        "date": "2026-12-01",
-        "company": "Proposify",
-        "num_laid_off": 19,
-        "percentage_laid_off": null,
-        "industry": "Sales",
-        "country": "Canada",
-        "stage": "Unknown",
-        "source": "https://www.linkedin.com/posts/kyleracki_today-is-a-sad-day-at-proposify-we-said-share-7533284856445886464-uLR3/"
       }
     ],
     "recent_events": [
+      {
+        "date": "2026-12-12",
+        "company": "PushPress",
+        "num_laid_off": 36,
+        "percentage_laid_off": 0.3,
+        "industry": "Fitness",
+        "country": "United States",
+        "stage": "Series B",
+        "source": "https://www.pushpress.com/blog/an-important-update-about-our-team"
+      },
       {
         "date": "2026-12-09",
         "company": "Spotify",
@@ -290,14 +330,34 @@
         "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
       },
       {
-        "date": "2026-12-07",
-        "company": "Miro",
+        "date": "2026-12-09",
+        "company": "Moon Active",
+        "num_laid_off": 200,
+        "percentage_laid_off": 0.1,
+        "industry": "Consumer",
+        "country": "Israel",
+        "stage": "Unknown",
+        "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
+      },
+      {
+        "date": "2026-12-08",
+        "company": "IBM",
+        "num_laid_off": 230,
+        "percentage_laid_off": null,
+        "industry": "Hardware",
+        "country": "Costa Rica",
+        "stage": "Post-IPO",
+        "source": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/"
+      },
+      {
+        "date": "2026-12-08",
+        "company": "VMware",
         "num_laid_off": null,
         "percentage_laid_off": null,
-        "industry": "Other",
+        "industry": "Infrastructure",
         "country": "United States",
         "stage": "Acquired",
-        "source": "https://miro.com/blog/important-update-miro-team/"
+        "source": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/"
       },
       {
         "date": "2026-12-07",
@@ -308,6 +368,16 @@
         "country": "United States",
         "stage": "Series E",
         "source": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters"
+      },
+      {
+        "date": "2026-12-07",
+        "company": "Miro",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://miro.com/blog/important-update-miro-team/"
       },
       {
         "date": "2026-12-06",
@@ -321,6 +391,16 @@
       },
       {
         "date": "2026-12-04",
+        "company": "Vertex",
+        "num_laid_off": 140,
+        "percentage_laid_off": 0.08,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm"
+      },
+      {
+        "date": "2026-12-04",
         "company": "Scale AI",
         "num_laid_off": null,
         "percentage_laid_off": null,
@@ -328,16 +408,6 @@
         "country": "United States",
         "stage": "Series E",
         "source": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
-      },
-      {
-        "date": "2026-12-03",
-        "company": "ASML",
-        "num_laid_off": 441,
-        "percentage_laid_off": null,
-        "industry": "Hardware",
-        "country": "Netherlands",
-        "stage": "Post-IPO",
-        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced"
       },
       {
         "date": "2026-12-03",
@@ -350,34 +420,24 @@
         "source": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/"
       },
       {
-        "date": "2026-12-02",
-        "company": "Business Insider",
-        "num_laid_off": null,
-        "percentage_laid_off": 0.25,
-        "industry": "Media",
-        "country": "United States",
-        "stage": "Acquired",
-        "source": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/"
-      },
-      {
-        "date": "2026-12-02",
-        "company": "Knightscope",
-        "num_laid_off": null,
-        "percentage_laid_off": 0.35,
+        "date": "2026-12-03",
+        "company": "ASML",
+        "num_laid_off": 441,
+        "percentage_laid_off": null,
         "industry": "Hardware",
-        "country": "United States",
+        "country": "Netherlands",
         "stage": "Post-IPO",
-        "source": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm"
+        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced"
       },
       {
         "date": "2026-12-02",
-        "company": "FiscalNote",
-        "num_laid_off": null,
-        "percentage_laid_off": 0.17,
-        "industry": "Media",
-        "country": "United States",
-        "stage": "Series D",
-        "source": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm"
+        "company": "Playtika",
+        "num_laid_off": 375,
+        "percentage_laid_off": 0.15,
+        "industry": "Consumer",
+        "country": "Israel",
+        "stage": "Post-IPO",
+        "source": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
       },
       {
         "date": "2026-12-02",
@@ -401,13 +461,33 @@
       },
       {
         "date": "2026-12-02",
-        "company": "Playtika",
-        "num_laid_off": 375,
-        "percentage_laid_off": 0.15,
-        "industry": "Consumer",
-        "country": "Israel",
+        "company": "Business Insider",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.25,
+        "industry": "Media",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "FiscalNote",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.17,
+        "industry": "Media",
+        "country": "United States",
+        "stage": "Series D",
+        "source": "https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm"
+      },
+      {
+        "date": "2026-12-02",
+        "company": "Knightscope",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.35,
+        "industry": "Hardware",
+        "country": "United States",
         "stage": "Post-IPO",
-        "source": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
+        "source": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm"
       },
       {
         "date": "2026-12-01",
@@ -428,26 +508,6 @@
         "country": "United States",
         "stage": "Acquired",
         "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
-      },
-      {
-        "date": "2026-12-01",
-        "company": "Proposify",
-        "num_laid_off": 19,
-        "percentage_laid_off": null,
-        "industry": "Sales",
-        "country": "Canada",
-        "stage": "Unknown",
-        "source": "https://www.linkedin.com/posts/kyleracki_today-is-a-sad-day-at-proposify-we-said-share-7533284856445886464-uLR3/"
-      },
-      {
-        "date": "2026-12-01",
-        "company": "Amazon",
-        "num_laid_off": null,
-        "percentage_laid_off": null,
-        "industry": "Retail",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
       }
     ],
     "high_intensity_events": [
@@ -472,6 +532,16 @@
         "source": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm"
       },
       {
+        "date": "2026-12-12",
+        "company": "PushPress",
+        "num_laid_off": 36,
+        "percentage_laid_off": 0.3,
+        "industry": "Fitness",
+        "country": "United States",
+        "stage": "Series B",
+        "source": "https://www.pushpress.com/blog/an-important-update-about-our-team"
+      },
+      {
         "date": "2026-12-02",
         "company": "Flock Safety",
         "num_laid_off": 350,
@@ -494,10 +564,10 @@
     ]
   },
   "insights": [
-    "2026-12 includes 17 public layoff events and 2,237 reported layoffs.",
+    "2026-12 includes 22 public layoff events and 2,843 reported layoffs.",
     "The largest company contributor is ASML with 441 reported layoffs.",
-    "The leading named industry is Consumer with 725 reported layoffs.",
-    "4 events report a layoff percentage of 25% or higher."
+    "The leading named industry is Consumer with 925 reported layoffs.",
+    "5 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

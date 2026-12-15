@@ -6,17 +6,17 @@
     "start": "2026-12-04",
     "end": "2026-12-04"
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-12",
   "canonical_url": "/reports/daily/2026-12-04.html",
   "kpis": {
-    "total_laid_off": 0,
-    "event_count": 1,
-    "headcount_event_count": 0,
-    "company_count": 1,
+    "total_laid_off": 140,
+    "event_count": 2,
+    "headcount_event_count": 1,
+    "company_count": 2,
     "country_count": 1,
-    "industry_count": 1,
-    "average_layoffs_per_headcount_event": null,
-    "median_layoffs_per_headcount_event": null,
+    "industry_count": 2,
+    "average_layoffs_per_headcount_event": 140.0,
+    "median_layoffs_per_headcount_event": 140.0,
     "high_intensity_event_count": 0
   },
   "comparisons": {
@@ -24,32 +24,52 @@
       "period": "2026-12-03",
       "total_laid_off": 441,
       "event_count": 2,
-      "total_laid_off_delta": -441,
-      "total_laid_off_pct_change": -1.0,
-      "event_count_delta": -1,
-      "event_count_pct_change": -0.5,
+      "total_laid_off_delta": -301,
+      "total_laid_off_pct_change": -0.6825,
+      "event_count_delta": 0,
+      "event_count_pct_change": 0.0,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-12-04",
       "total_laid_off": 180,
       "event_count": 2,
-      "total_laid_off_delta": -180,
-      "total_laid_off_pct_change": -1.0,
-      "event_count_delta": -1,
-      "event_count_pct_change": -0.5,
+      "total_laid_off_delta": -40,
+      "total_laid_off_pct_change": -0.2222,
+      "event_count_delta": 0,
+      "event_count_pct_change": 0.0,
       "note": null
     }
   },
   "charts": {
-    "company_top": [],
-    "industry_top": [],
-    "country_top": [],
-    "stage_top": [],
+    "company_top": [
+      {
+        "company": "Vertex",
+        "total_laid_off": 140
+      }
+    ],
+    "industry_top": [
+      {
+        "industry": "Finance",
+        "total_laid_off": 140
+      }
+    ],
+    "country_top": [
+      {
+        "country": "United States",
+        "total_laid_off": 140
+      }
+    ],
+    "stage_top": [
+      {
+        "stage": "Post-IPO",
+        "total_laid_off": 140
+      }
+    ],
     "layoff_pct_distribution": [
       {
         "bucket": "<10%",
-        "event_count": 0
+        "event_count": 1
       },
       {
         "bucket": "10-24%",
@@ -70,8 +90,29 @@
     ]
   },
   "tables": {
-    "largest_events": [],
+    "largest_events": [
+      {
+        "date": "2026-12-04",
+        "company": "Vertex",
+        "num_laid_off": 140,
+        "percentage_laid_off": 0.08,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm"
+      }
+    ],
     "recent_events": [
+      {
+        "date": "2026-12-04",
+        "company": "Vertex",
+        "num_laid_off": 140,
+        "percentage_laid_off": 0.08,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm"
+      },
       {
         "date": "2026-12-04",
         "company": "Scale AI",
@@ -86,7 +127,9 @@
     "high_intensity_events": []
   },
   "insights": [
-    "2026-12-04 includes 1 public layoff events and 0 reported layoffs."
+    "2026-12-04 includes 2 public layoff events and 140 reported layoffs.",
+    "The largest company contributor is Vertex with 140 reported layoffs.",
+    "The leading named industry is Finance with 140 reported layoffs."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

@@ -4,40 +4,40 @@
   "status": "rolling",
   "date_range": {
     "start": "2026-12-07",
-    "end": "2026-12-09"
+    "end": "2026-12-12"
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-12",
   "canonical_url": "/reports/weekly/2026-W50.html",
   "kpis": {
-    "total_laid_off": 750,
-    "event_count": 3,
-    "headcount_event_count": 2,
-    "company_count": 3,
-    "country_count": 2,
-    "industry_count": 3,
-    "average_layoffs_per_headcount_event": 375.0,
-    "median_layoffs_per_headcount_event": 375.0,
-    "high_intensity_event_count": 0
+    "total_laid_off": 1216,
+    "event_count": 7,
+    "headcount_event_count": 5,
+    "company_count": 7,
+    "country_count": 4,
+    "industry_count": 6,
+    "average_layoffs_per_headcount_event": 243.2,
+    "median_layoffs_per_headcount_event": 230.0,
+    "high_intensity_event_count": 1
   },
   "comparisons": {
     "previous_period": {
       "period": "2026-W49",
-      "total_laid_off": 1562,
-      "event_count": 17,
-      "total_laid_off_delta": -812,
-      "total_laid_off_pct_change": -0.5198,
-      "event_count_delta": -14,
-      "event_count_pct_change": -0.8235,
+      "total_laid_off": 1702,
+      "event_count": 18,
+      "total_laid_off_delta": -486,
+      "total_laid_off_pct_change": -0.2855,
+      "event_count_delta": -11,
+      "event_count_pct_change": -0.6111,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-W50",
       "total_laid_off": 448,
       "event_count": 11,
-      "total_laid_off_delta": 302,
-      "total_laid_off_pct_change": 0.6741,
-      "event_count_delta": -8,
-      "event_count_pct_change": -0.7273,
+      "total_laid_off_delta": 768,
+      "total_laid_off_pct_change": 1.7143,
+      "event_count_delta": -4,
+      "event_count_pct_change": -0.3636,
       "note": null
     }
   },
@@ -50,16 +50,36 @@
       {
         "company": "Magic Leap",
         "total_laid_off": 350
+      },
+      {
+        "company": "IBM",
+        "total_laid_off": 230
+      },
+      {
+        "company": "Moon Active",
+        "total_laid_off": 200
+      },
+      {
+        "company": "PushPress",
+        "total_laid_off": 36
       }
     ],
     "industry_top": [
+      {
+        "industry": "Consumer",
+        "total_laid_off": 550
+      },
       {
         "industry": "Media",
         "total_laid_off": 400
       },
       {
-        "industry": "Consumer",
-        "total_laid_off": 350
+        "industry": "Hardware",
+        "total_laid_off": 230
+      },
+      {
+        "industry": "Fitness",
+        "total_laid_off": 36
       }
     ],
     "country_top": [
@@ -69,17 +89,33 @@
       },
       {
         "country": "United States",
-        "total_laid_off": 350
+        "total_laid_off": 386
+      },
+      {
+        "country": "Costa Rica",
+        "total_laid_off": 230
+      },
+      {
+        "country": "Israel",
+        "total_laid_off": 200
       }
     ],
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 400
+        "total_laid_off": 630
       },
       {
         "stage": "Series E",
         "total_laid_off": 350
+      },
+      {
+        "stage": "Unknown",
+        "total_laid_off": 200
+      },
+      {
+        "stage": "Series B",
+        "total_laid_off": 36
       }
     ],
     "layoff_pct_distribution": [
@@ -89,11 +125,11 @@
       },
       {
         "bucket": "10-24%",
-        "event_count": 0
+        "event_count": 1
       },
       {
         "bucket": "25-49%",
-        "event_count": 0
+        "event_count": 1
       },
       {
         "bucket": "50-99%",
@@ -126,9 +162,49 @@
         "country": "United States",
         "stage": "Series E",
         "source": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters"
+      },
+      {
+        "date": "2026-12-08",
+        "company": "IBM",
+        "num_laid_off": 230,
+        "percentage_laid_off": null,
+        "industry": "Hardware",
+        "country": "Costa Rica",
+        "stage": "Post-IPO",
+        "source": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/"
+      },
+      {
+        "date": "2026-12-09",
+        "company": "Moon Active",
+        "num_laid_off": 200,
+        "percentage_laid_off": 0.1,
+        "industry": "Consumer",
+        "country": "Israel",
+        "stage": "Unknown",
+        "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
+      },
+      {
+        "date": "2026-12-12",
+        "company": "PushPress",
+        "num_laid_off": 36,
+        "percentage_laid_off": 0.3,
+        "industry": "Fitness",
+        "country": "United States",
+        "stage": "Series B",
+        "source": "https://www.pushpress.com/blog/an-important-update-about-our-team"
       }
     ],
     "recent_events": [
+      {
+        "date": "2026-12-12",
+        "company": "PushPress",
+        "num_laid_off": 36,
+        "percentage_laid_off": 0.3,
+        "industry": "Fitness",
+        "country": "United States",
+        "stage": "Series B",
+        "source": "https://www.pushpress.com/blog/an-important-update-about-our-team"
+      },
       {
         "date": "2026-12-09",
         "company": "Spotify",
@@ -138,6 +214,36 @@
         "country": "Sweden",
         "stage": "Post-IPO",
         "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
+      },
+      {
+        "date": "2026-12-09",
+        "company": "Moon Active",
+        "num_laid_off": 200,
+        "percentage_laid_off": 0.1,
+        "industry": "Consumer",
+        "country": "Israel",
+        "stage": "Unknown",
+        "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
+      },
+      {
+        "date": "2026-12-08",
+        "company": "IBM",
+        "num_laid_off": 230,
+        "percentage_laid_off": null,
+        "industry": "Hardware",
+        "country": "Costa Rica",
+        "stage": "Post-IPO",
+        "source": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/"
+      },
+      {
+        "date": "2026-12-08",
+        "company": "VMware",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Infrastructure",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/"
       },
       {
         "date": "2026-12-07",
@@ -160,12 +266,24 @@
         "source": "https://miro.com/blog/important-update-miro-team/"
       }
     ],
-    "high_intensity_events": []
+    "high_intensity_events": [
+      {
+        "date": "2026-12-12",
+        "company": "PushPress",
+        "num_laid_off": 36,
+        "percentage_laid_off": 0.3,
+        "industry": "Fitness",
+        "country": "United States",
+        "stage": "Series B",
+        "source": "https://www.pushpress.com/blog/an-important-update-about-our-team"
+      }
+    ]
   },
   "insights": [
-    "2026-W50 includes 3 public layoff events and 750 reported layoffs.",
+    "2026-W50 includes 7 public layoff events and 1,216 reported layoffs.",
     "The largest company contributor is Spotify with 400 reported layoffs.",
-    "The leading named industry is Media with 400 reported layoffs."
+    "The leading named industry is Consumer with 550 reported layoffs.",
+    "1 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

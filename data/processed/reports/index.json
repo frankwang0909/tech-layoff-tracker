@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-12",
   "date_range": {
     "start": "2025-01-02",
-    "end": "2026-12-09"
+    "end": "2026-12-12"
   },
   "report_groups": [
     {
       "report_type": "daily",
-      "count": 406,
+      "count": 409,
       "reports": [
         {
           "report_type": "daily",
@@ -4439,8 +4439,8 @@
           },
           "path": "reports/daily/2026-08-31.json",
           "canonical_url": "/reports/daily/2026-08-31.html",
-          "total_laid_off": 535,
-          "event_count": 4
+          "total_laid_off": 556,
+          "event_count": 5
         },
         {
           "report_type": "daily",
@@ -5159,6 +5159,19 @@
         },
         {
           "report_type": "daily",
+          "period": "2026-11-26",
+          "status": "final",
+          "date_range": {
+            "start": "2026-11-26",
+            "end": "2026-11-26"
+          },
+          "path": "reports/daily/2026-11-26.json",
+          "canonical_url": "/reports/daily/2026-11-26.html",
+          "total_laid_off": 350,
+          "event_count": 1
+        },
+        {
+          "report_type": "daily",
           "period": "2026-11-27",
           "status": "final",
           "date_range": {
@@ -5245,8 +5258,8 @@
           },
           "path": "reports/daily/2026-12-04.json",
           "canonical_url": "/reports/daily/2026-12-04.html",
-          "total_laid_off": 0,
-          "event_count": 1
+          "total_laid_off": 140,
+          "event_count": 2
         },
         {
           "report_type": "daily",
@@ -5276,6 +5289,19 @@
         },
         {
           "report_type": "daily",
+          "period": "2026-12-08",
+          "status": "final",
+          "date_range": {
+            "start": "2026-12-08",
+            "end": "2026-12-08"
+          },
+          "path": "reports/daily/2026-12-08.json",
+          "canonical_url": "/reports/daily/2026-12-08.html",
+          "total_laid_off": 230,
+          "event_count": 2
+        },
+        {
+          "report_type": "daily",
           "period": "2026-12-09",
           "status": "final",
           "date_range": {
@@ -5284,7 +5310,20 @@
           },
           "path": "reports/daily/2026-12-09.json",
           "canonical_url": "/reports/daily/2026-12-09.html",
-          "total_laid_off": 400,
+          "total_laid_off": 600,
+          "event_count": 2
+        },
+        {
+          "report_type": "daily",
+          "period": "2026-12-12",
+          "status": "final",
+          "date_range": {
+            "start": "2026-12-12",
+            "end": "2026-12-12"
+          },
+          "path": "reports/daily/2026-12-12.json",
+          "canonical_url": "/reports/daily/2026-12-12.html",
+          "total_laid_off": 36,
           "event_count": 1
         }
       ]
@@ -6408,8 +6447,8 @@
           },
           "path": "reports/weekly/2026-W36.json",
           "canonical_url": "/reports/weekly/2026-W36.html",
-          "total_laid_off": 5387,
-          "event_count": 18
+          "total_laid_off": 5408,
+          "event_count": 19
         },
         {
           "report_type": "weekly",
@@ -6564,8 +6603,8 @@
           },
           "path": "reports/weekly/2026-W48.json",
           "canonical_url": "/reports/weekly/2026-W48.html",
-          "total_laid_off": 10609,
-          "event_count": 7
+          "total_laid_off": 10959,
+          "event_count": 8
         },
         {
           "report_type": "weekly",
@@ -6577,8 +6616,8 @@
           },
           "path": "reports/weekly/2026-W49.json",
           "canonical_url": "/reports/weekly/2026-W49.html",
-          "total_laid_off": 1562,
-          "event_count": 17
+          "total_laid_off": 1702,
+          "event_count": 18
         },
         {
           "report_type": "weekly",
@@ -6586,12 +6625,12 @@
           "status": "rolling",
           "date_range": {
             "start": "2026-12-07",
-            "end": "2026-12-09"
+            "end": "2026-12-12"
           },
           "path": "reports/weekly/2026-W50.json",
           "canonical_url": "/reports/weekly/2026-W50.html",
-          "total_laid_off": 750,
-          "event_count": 3
+          "total_laid_off": 1216,
+          "event_count": 7
         }
       ]
     },
@@ -6856,8 +6895,8 @@
           },
           "path": "reports/monthly/2026-08.json",
           "canonical_url": "/reports/monthly/2026-08.html",
-          "total_laid_off": 3555,
-          "event_count": 44
+          "total_laid_off": 3576,
+          "event_count": 45
         },
         {
           "report_type": "monthly",
@@ -6895,8 +6934,8 @@
           },
           "path": "reports/monthly/2026-11.json",
           "canonical_url": "/reports/monthly/2026-11.html",
-          "total_laid_off": 23569,
-          "event_count": 60
+          "total_laid_off": 23919,
+          "event_count": 61
         },
         {
           "report_type": "monthly",
@@ -6904,12 +6943,12 @@
           "status": "rolling",
           "date_range": {
             "start": "2026-12-01",
-            "end": "2026-12-09"
+            "end": "2026-12-12"
           },
           "path": "reports/monthly/2026-12.json",
           "canonical_url": "/reports/monthly/2026-12.html",
-          "total_laid_off": 2237,
-          "event_count": 17
+          "total_laid_off": 2843,
+          "event_count": 22
         }
       ]
     },
@@ -7005,8 +7044,8 @@
           },
           "path": "reports/quarterly/2026-Q3.json",
           "canonical_url": "/reports/quarterly/2026-Q3.html",
-          "total_laid_off": 21502,
-          "event_count": 124
+          "total_laid_off": 21523,
+          "event_count": 125
         },
         {
           "report_type": "quarterly",
@@ -7014,12 +7053,12 @@
           "status": "rolling",
           "date_range": {
             "start": "2026-10-01",
-            "end": "2026-12-09"
+            "end": "2026-12-12"
           },
           "path": "reports/quarterly/2026-Q4.json",
           "canonical_url": "/reports/quarterly/2026-Q4.html",
-          "total_laid_off": 31956,
-          "event_count": 110
+          "total_laid_off": 32912,
+          "event_count": 116
         }
       ]
     },
@@ -7046,12 +7085,12 @@
           "status": "rolling",
           "date_range": {
             "start": "2026-01-05",
-            "end": "2026-12-09"
+            "end": "2026-12-12"
           },
           "path": "reports/yearly/2026.json",
           "canonical_url": "/reports/yearly/2026.html",
-          "total_laid_off": 163748,
-          "event_count": 469
+          "total_laid_off": 164725,
+          "event_count": 476
         }
       ]
     }

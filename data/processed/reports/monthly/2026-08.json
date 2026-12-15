@@ -6,17 +6,17 @@
     "start": "2026-08-01",
     "end": "2026-08-31"
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-12",
   "canonical_url": "/reports/monthly/2026-08.html",
   "kpis": {
-    "total_laid_off": 3555,
-    "event_count": 44,
-    "headcount_event_count": 23,
-    "company_count": 44,
-    "country_count": 10,
+    "total_laid_off": 3576,
+    "event_count": 45,
+    "headcount_event_count": 24,
+    "company_count": 45,
+    "country_count": 11,
     "industry_count": 22,
-    "average_layoffs_per_headcount_event": 154.57,
-    "median_layoffs_per_headcount_event": 120.0,
+    "average_layoffs_per_headcount_event": 149.0,
+    "median_layoffs_per_headcount_event": 118.5,
     "high_intensity_event_count": 13
   },
   "comparisons": {
@@ -24,20 +24,20 @@
       "period": "2026-07",
       "total_laid_off": 11000,
       "event_count": 46,
-      "total_laid_off_delta": -7445,
-      "total_laid_off_pct_change": -0.6768,
-      "event_count_delta": -2,
-      "event_count_pct_change": -0.0435,
+      "total_laid_off_delta": -7424,
+      "total_laid_off_pct_change": -0.6749,
+      "event_count_delta": -1,
+      "event_count_pct_change": -0.0217,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-08",
       "total_laid_off": 6452,
       "event_count": 26,
-      "total_laid_off_delta": -2897,
-      "total_laid_off_pct_change": -0.449,
-      "event_count_delta": 18,
-      "event_count_pct_change": 0.6923,
+      "total_laid_off_delta": -2876,
+      "total_laid_off_pct_change": -0.4458,
+      "event_count_delta": 19,
+      "event_count_pct_change": 0.7308,
       "note": null
     }
   },
@@ -110,12 +110,12 @@
         "total_laid_off": 321
       },
       {
-        "industry": "Food",
-        "total_laid_off": 250
+        "industry": "Other",
+        "total_laid_off": 258
       },
       {
-        "industry": "Other",
-        "total_laid_off": 237
+        "industry": "Food",
+        "total_laid_off": 250
       },
       {
         "industry": "Hardware",
@@ -150,6 +150,10 @@
       {
         "country": "Israel",
         "total_laid_off": 50
+      },
+      {
+        "country": "Singapore",
+        "total_laid_off": 21
       }
     ],
     "stage_top": [
@@ -163,7 +167,7 @@
       },
       {
         "stage": "Series A",
-        "total_laid_off": 396
+        "total_laid_off": 417
       },
       {
         "stage": "Series F",
@@ -248,16 +252,6 @@
         "source": "Internal memo"
       },
       {
-        "date": "2026-08-06",
-        "company": "TikTok",
-        "num_laid_off": 250,
-        "percentage_laid_off": null,
-        "industry": "Consumer",
-        "country": "United States",
-        "stage": "Acquired",
-        "source": "https://www.nytimes.com/2026/08/05/technology/tiktok-layoffs-nashville.html"
-      },
-      {
         "date": "2026-08-31",
         "company": "Zomato",
         "num_laid_off": 250,
@@ -266,6 +260,16 @@
         "country": "India",
         "stage": "Series J",
         "source": "https://timesofindia.indiatimes.com/technology/tech-news/zomato-layoffs-250-jobs-cut-as-company-shuts-customer-support-centre-in-hyderabad/articleshow/133644813.cms"
+      },
+      {
+        "date": "2026-08-06",
+        "company": "TikTok",
+        "num_laid_off": 250,
+        "percentage_laid_off": null,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://www.nytimes.com/2026/08/05/technology/tiktok-layoffs-nashville.html"
       },
       {
         "date": "2026-08-05",
@@ -321,6 +325,26 @@
       },
       {
         "date": "2026-08-31",
+        "company": "Bitsmedia",
+        "num_laid_off": 21,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Singapore",
+        "stage": "Series A",
+        "source": "https://www.techinasia.com/gobibacked-bitsmedia-lays-21-employees"
+      },
+      {
+        "date": "2026-08-31",
+        "company": "Satvacart",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Food",
+        "country": "India",
+        "stage": "Seed",
+        "source": "https://inc42.com/buzz/online-grocery-startup-satvacart-shuts-down-after-12-year-run/"
+      },
+      {
+        "date": "2026-08-31",
         "company": "PayPal",
         "num_laid_off": 164,
         "percentage_laid_off": null,
@@ -338,16 +362,6 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.geekwire.com/2026/amazon-lays-off-121-workers-across-corporate-and-fulfillment-jobs-in-washington-state/"
-      },
-      {
-        "date": "2026-08-31",
-        "company": "Satvacart",
-        "num_laid_off": null,
-        "percentage_laid_off": 1.0,
-        "industry": "Food",
-        "country": "India",
-        "stage": "Seed",
-        "source": "https://inc42.com/buzz/online-grocery-startup-satvacart-shuts-down-after-12-year-run/"
       },
       {
         "date": "2026-08-28",
@@ -431,16 +445,6 @@
       },
       {
         "date": "2026-08-19",
-        "company": "Motive",
-        "num_laid_off": 251,
-        "percentage_laid_off": 0.05,
-        "industry": "Transportation",
-        "country": "United States",
-        "stage": "Series F",
-        "source": "Internal memo"
-      },
-      {
-        "date": "2026-08-19",
         "company": "Qualtrics",
         "num_laid_off": 117,
         "percentage_laid_off": null,
@@ -480,6 +484,16 @@
         "source": "https://www.latitudemedia.com/news/scoop-blocpower-is-shutting-down/"
       },
       {
+        "date": "2026-08-19",
+        "company": "Motive",
+        "num_laid_off": 251,
+        "percentage_laid_off": 0.05,
+        "industry": "Transportation",
+        "country": "United States",
+        "stage": "Series F",
+        "source": "Internal memo"
+      },
+      {
         "date": "2026-08-17",
         "company": "Pentera",
         "num_laid_off": 60,
@@ -498,16 +512,6 @@
         "country": "United States",
         "stage": "Seed",
         "source": "https://techcrunch.com/2026/08/17/ai-automation-startup-relay-shuts-down-staff-joins-googles-chrome-team/"
-      },
-      {
-        "date": "2026-08-13",
-        "company": "Anaconda",
-        "num_laid_off": null,
-        "percentage_laid_off": 0.14,
-        "industry": "Data",
-        "country": "United States",
-        "stage": "Series C",
-        "source": "https://www.anaconda.com/blog/open-letter-to-our-community-customers-and-partners"
       }
     ],
     "high_intensity_events": [
@@ -614,7 +618,7 @@
     ]
   },
   "insights": [
-    "2026-08 includes 44 public layoff events and 3,555 reported layoffs.",
+    "2026-08 includes 45 public layoff events and 3,576 reported layoffs.",
     "The largest company contributor is Zillow with 500 reported layoffs.",
     "The leading named industry is Real Estate with 500 reported layoffs.",
     "13 events report a layoff percentage of 25% or higher."

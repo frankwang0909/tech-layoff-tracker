@@ -6,38 +6,38 @@
     "start": "2026-11-30",
     "end": "2026-12-06"
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-12",
   "canonical_url": "/reports/weekly/2026-W49.html",
   "kpis": {
-    "total_laid_off": 1562,
-    "event_count": 17,
-    "headcount_event_count": 9,
-    "company_count": 17,
+    "total_laid_off": 1702,
+    "event_count": 18,
+    "headcount_event_count": 10,
+    "company_count": 18,
     "country_count": 6,
-    "industry_count": 13,
-    "average_layoffs_per_headcount_event": 173.56,
-    "median_layoffs_per_headcount_event": 70.0,
+    "industry_count": 14,
+    "average_layoffs_per_headcount_event": 170.2,
+    "median_layoffs_per_headcount_event": 105.0,
     "high_intensity_event_count": 5
   },
   "comparisons": {
     "previous_period": {
       "period": "2026-W48",
-      "total_laid_off": 10609,
-      "event_count": 7,
-      "total_laid_off_delta": -9047,
-      "total_laid_off_pct_change": -0.8528,
+      "total_laid_off": 10959,
+      "event_count": 8,
+      "total_laid_off_delta": -9257,
+      "total_laid_off_pct_change": -0.8447,
       "event_count_delta": 10,
-      "event_count_pct_change": 1.4286,
+      "event_count_pct_change": 1.25,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-W49",
       "total_laid_off": 220,
       "event_count": 6,
-      "total_laid_off_delta": 1342,
-      "total_laid_off_pct_change": 6.1,
-      "event_count_delta": 11,
-      "event_count_pct_change": 1.8333,
+      "total_laid_off_delta": 1482,
+      "total_laid_off_pct_change": 6.7364,
+      "event_count_delta": 12,
+      "event_count_pct_change": 2.0,
       "note": null
     }
   },
@@ -58,6 +58,10 @@
       {
         "company": "Cisco",
         "total_laid_off": 182
+      },
+      {
+        "company": "Vertex",
+        "total_laid_off": 140
       },
       {
         "company": "LinkedIn",
@@ -98,6 +102,10 @@
         "total_laid_off": 182
       },
       {
+        "industry": "Finance",
+        "total_laid_off": 140
+      },
+      {
         "industry": "Recruiting",
         "total_laid_off": 70
       },
@@ -117,7 +125,7 @@
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 632
+        "total_laid_off": 772
       },
       {
         "country": "Netherlands",
@@ -143,7 +151,7 @@
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 998
+        "total_laid_off": 1138
       },
       {
         "stage": "Series I",
@@ -165,7 +173,7 @@
     "layoff_pct_distribution": [
       {
         "bucket": "<10%",
-        "event_count": 0
+        "event_count": 1
       },
       {
         "bucket": "10-24%",
@@ -226,6 +234,16 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
+      },
+      {
+        "date": "2026-12-04",
+        "company": "Vertex",
+        "num_laid_off": 140,
+        "percentage_laid_off": 0.08,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm"
       },
       {
         "date": "2026-12-01",
@@ -298,6 +316,16 @@
         "country": "United States",
         "stage": "Series E",
         "source": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
+      },
+      {
+        "date": "2026-12-04",
+        "company": "Vertex",
+        "num_laid_off": 140,
+        "percentage_laid_off": 0.08,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm"
       },
       {
         "date": "2026-12-03",
@@ -504,7 +532,7 @@
     ]
   },
   "insights": [
-    "2026-W49 includes 17 public layoff events and 1,562 reported layoffs.",
+    "2026-W49 includes 18 public layoff events and 1,702 reported layoffs.",
     "The largest company contributor is ASML with 441 reported layoffs.",
     "The leading named industry is Hardware with 441 reported layoffs.",
     "5 events report a layoff percentage of 25% or higher."

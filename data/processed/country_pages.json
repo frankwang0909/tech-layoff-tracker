@@ -7,16 +7,16 @@
     "canonical_url": "/countries/united-states.html",
     "date_range": {
       "start": "2025-01-02",
-      "end": "2026-12-07"
+      "end": "2026-12-12"
     },
     "kpis": {
-      "total_laid_off": 222570,
-      "event_count": 481,
-      "headcount_event_count": 303,
-      "company_count": 347,
+      "total_laid_off": 222746,
+      "event_count": 484,
+      "headcount_event_count": 305,
+      "company_count": 350,
       "country_count": 1,
       "industry_count": 30,
-      "high_intensity_event_count": 72
+      "high_intensity_event_count": 73
     },
     "charts": {
       "monthly_trend": [
@@ -114,7 +114,7 @@
         },
         {
           "month": "2026-12",
-          "total_laid_off": 952
+          "total_laid_off": 1128
         }
       ],
       "company_top": [
@@ -163,6 +163,26 @@
     "tables": {
       "recent_events": [
         {
+          "date": "2026-12-12",
+          "company": "PushPress",
+          "num_laid_off": 36,
+          "percentage_laid_off": 0.3,
+          "industry": "Fitness",
+          "country": "United States",
+          "stage": "Series B",
+          "source": "https://www.pushpress.com/blog/an-important-update-about-our-team"
+        },
+        {
+          "date": "2026-12-08",
+          "company": "VMware",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Infrastructure",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/"
+        },
+        {
           "date": "2026-12-07",
           "company": "Magic Leap",
           "num_laid_off": 350,
@@ -191,6 +211,16 @@
           "country": "United States",
           "stage": "Series A",
           "source": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        },
+        {
+          "date": "2026-12-04",
+          "company": "Vertex",
+          "num_laid_off": 140,
+          "percentage_laid_off": 0.08,
+          "industry": "Finance",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm"
         },
         {
           "date": "2026-12-04",
@@ -281,40 +311,10 @@
           "country": "United States",
           "stage": "Post-IPO",
           "source": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
-        },
-        {
-          "date": "2026-11-30",
-          "company": "Automattic",
-          "num_laid_off": 30,
-          "percentage_laid_off": null,
-          "industry": "Other",
-          "country": "United States",
-          "stage": "Series E",
-          "source": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/"
-        },
-        {
-          "date": "2026-11-30",
-          "company": "Teads",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.17,
-          "industry": "Marketing",
-          "country": "United States",
-          "stage": "Acquired",
-          "source": "https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm"
-        },
-        {
-          "date": "2026-11-25",
-          "company": "ECAM",
-          "num_laid_off": 89,
-          "percentage_laid_off": null,
-          "industry": "Security",
-          "country": "United States",
-          "stage": "Unknown",
-          "source": "https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/"
         }
       ]
     },
-    "summary": "United States has 222,570 reported tech layoffs across 481 public events from 2025-01-02 to 2026-12-07."
+    "summary": "United States has 222,746 reported tech layoffs across 484 public events from 2025-01-02 to 2026-12-12."
   },
   {
     "type": "country",
@@ -890,12 +890,12 @@
     "canonical_url": "/countries/israel.html",
     "date_range": {
       "start": "2025-01-06",
-      "end": "2026-12-02"
+      "end": "2026-12-09"
     },
     "kpis": {
-      "total_laid_off": 10328,
-      "event_count": 82,
-      "headcount_event_count": 57,
+      "total_laid_off": 10528,
+      "event_count": 83,
+      "headcount_event_count": 58,
       "company_count": 69,
       "country_count": 1,
       "industry_count": 24,
@@ -985,7 +985,7 @@
         },
         {
           "month": "2026-12",
-          "total_laid_off": 375
+          "total_laid_off": 575
         }
       ],
       "company_top": [
@@ -1022,8 +1022,8 @@
           "total_laid_off": 500
         },
         {
-          "company": "XM Cyber",
-          "total_laid_off": 250
+          "company": "Moon Active",
+          "total_laid_off": 310
         },
         {
           "company": "Fiverr",
@@ -1033,6 +1033,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-09",
+          "company": "Moon Active",
+          "num_laid_off": 200,
+          "percentage_laid_off": 0.1,
+          "industry": "Consumer",
+          "country": "Israel",
+          "stage": "Unknown",
+          "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
+        },
         {
           "date": "2026-12-02",
           "company": "Playtika",
@@ -1172,20 +1182,10 @@
           "country": "Israel",
           "stage": "Seed",
           "source": "https://www.calcalistech.com/ctechnews/article/bj0s5ikdmx"
-        },
-        {
-          "date": "2026-08-24",
-          "company": "SanDisk",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Hardware",
-          "country": "Israel",
-          "stage": "Post-IPO",
-          "source": "https://www.calcalistech.com/ctechnews/article/bjhjpyfdfl"
         }
       ]
     },
-    "summary": "Israel has 10,328 reported tech layoffs across 82 public events from 2025-01-06 to 2026-12-02."
+    "summary": "Israel has 10,528 reported tech layoffs across 83 public events from 2025-01-06 to 2026-12-09."
   },
   {
     "type": "country",
@@ -3011,6 +3011,105 @@
   },
   {
     "type": "country",
+    "name": "Singapore",
+    "slug": "singapore",
+    "title": "Tech Layoffs by Country: Singapore",
+    "canonical_url": "/countries/singapore.html",
+    "date_range": {
+      "start": "2026-03-18",
+      "end": "2026-08-31"
+    },
+    "kpis": {
+      "total_laid_off": 21,
+      "event_count": 6,
+      "headcount_event_count": 1,
+      "company_count": 6,
+      "country_count": 1,
+      "industry_count": 5,
+      "high_intensity_event_count": 2
+    },
+    "charts": {
+      "monthly_trend": [
+        {
+          "month": "2026-08",
+          "total_laid_off": 21
+        }
+      ],
+      "company_top": [
+        {
+          "company": "Bitsmedia",
+          "total_laid_off": 21
+        }
+      ]
+    },
+    "tables": {
+      "recent_events": [
+        {
+          "date": "2026-08-31",
+          "company": "Bitsmedia",
+          "num_laid_off": 21,
+          "percentage_laid_off": null,
+          "industry": "Other",
+          "country": "Singapore",
+          "stage": "Series A",
+          "source": "https://www.techinasia.com/gobibacked-bitsmedia-lays-21-employees"
+        },
+        {
+          "date": "2026-07-31",
+          "company": "Reforged Labs",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
+          "industry": "Marketing",
+          "country": "Singapore",
+          "stage": "Seed",
+          "source": "https://www.techinasia.com/ai-ad-startup-reforged-labs-winds-years"
+        },
+        {
+          "date": "2026-06-23",
+          "company": "Lazada Group",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.05,
+          "industry": "Retail",
+          "country": "Singapore",
+          "stage": "Acquired",
+          "source": "https://www.techinasia.com/lazada-cuts-5-workforce-sea-market-review"
+        },
+        {
+          "date": "2026-06-10",
+          "company": "Shopee",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.08,
+          "industry": "Food",
+          "country": "Singapore",
+          "stage": "Unknown",
+          "source": "https://www.straitstimes.com/business/seas-shopee-cuts-hundreds-of-developer-jobs-during-pivot-to-ai"
+        },
+        {
+          "date": "2026-03-19",
+          "company": "Crypto.com",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.12,
+          "industry": "Crypto",
+          "country": "Singapore",
+          "stage": "Unknown",
+          "source": "https://www.cnbc.com/2026/03/19/crypto-com-layoffs-12percent-ai-job-loss.html"
+        },
+        {
+          "date": "2026-03-18",
+          "company": "Algorand Foundation",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.25,
+          "industry": "Crypto",
+          "country": "Singapore",
+          "stage": "Unknown",
+          "source": "https://x.com/AlgoFoundation/status/2034298850878652616"
+        }
+      ]
+    },
+    "summary": "Singapore has 21 reported tech layoffs across 6 public events from 2026-03-18 to 2026-08-31."
+  },
+  {
+    "type": "country",
     "name": "Japan",
     "slug": "japan",
     "title": "Tech Layoffs by Country: Japan",
@@ -3067,84 +3166,5 @@
       ]
     },
     "summary": "Japan has 0 reported tech layoffs across 3 public events from 2025-02-22 to 2026-08-06."
-  },
-  {
-    "type": "country",
-    "name": "Singapore",
-    "slug": "singapore",
-    "title": "Tech Layoffs by Country: Singapore",
-    "canonical_url": "/countries/singapore.html",
-    "date_range": {
-      "start": "2026-03-18",
-      "end": "2026-07-31"
-    },
-    "kpis": {
-      "total_laid_off": 0,
-      "event_count": 5,
-      "headcount_event_count": 0,
-      "company_count": 5,
-      "country_count": 1,
-      "industry_count": 4,
-      "high_intensity_event_count": 2
-    },
-    "charts": {
-      "monthly_trend": [],
-      "company_top": []
-    },
-    "tables": {
-      "recent_events": [
-        {
-          "date": "2026-07-31",
-          "company": "Reforged Labs",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Marketing",
-          "country": "Singapore",
-          "stage": "Seed",
-          "source": "https://www.techinasia.com/ai-ad-startup-reforged-labs-winds-years"
-        },
-        {
-          "date": "2026-06-23",
-          "company": "Lazada Group",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.05,
-          "industry": "Retail",
-          "country": "Singapore",
-          "stage": "Acquired",
-          "source": "https://www.techinasia.com/lazada-cuts-5-workforce-sea-market-review"
-        },
-        {
-          "date": "2026-06-10",
-          "company": "Shopee",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.08,
-          "industry": "Food",
-          "country": "Singapore",
-          "stage": "Unknown",
-          "source": "https://www.straitstimes.com/business/seas-shopee-cuts-hundreds-of-developer-jobs-during-pivot-to-ai"
-        },
-        {
-          "date": "2026-03-19",
-          "company": "Crypto.com",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.12,
-          "industry": "Crypto",
-          "country": "Singapore",
-          "stage": "Unknown",
-          "source": "https://www.cnbc.com/2026/03/19/crypto-com-layoffs-12percent-ai-job-loss.html"
-        },
-        {
-          "date": "2026-03-18",
-          "company": "Algorand Foundation",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.25,
-          "industry": "Crypto",
-          "country": "Singapore",
-          "stage": "Unknown",
-          "source": "https://x.com/AlgoFoundation/status/2034298850878652616"
-        }
-      ]
-    },
-    "summary": "Singapore has 0 reported tech layoffs across 5 public events from 2026-03-18 to 2026-07-31."
   }
 ]

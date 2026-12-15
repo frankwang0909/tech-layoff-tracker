@@ -6,17 +6,17 @@
     "start": "2026-08-31",
     "end": "2026-08-31"
   },
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-12",
   "canonical_url": "/reports/daily/2026-08-31.html",
   "kpis": {
-    "total_laid_off": 535,
-    "event_count": 4,
-    "headcount_event_count": 3,
-    "company_count": 4,
-    "country_count": 3,
-    "industry_count": 3,
-    "average_layoffs_per_headcount_event": 178.33,
-    "median_layoffs_per_headcount_event": 164.0,
+    "total_laid_off": 556,
+    "event_count": 5,
+    "headcount_event_count": 4,
+    "company_count": 5,
+    "country_count": 4,
+    "industry_count": 4,
+    "average_layoffs_per_headcount_event": 139.0,
+    "median_layoffs_per_headcount_event": 142.5,
     "high_intensity_event_count": 1
   },
   "comparisons": {
@@ -34,10 +34,10 @@
       "period": "2025-08-31",
       "total_laid_off": 4000,
       "event_count": 1,
-      "total_laid_off_delta": -3465,
-      "total_laid_off_pct_change": -0.8662,
-      "event_count_delta": 3,
-      "event_count_pct_change": 3.0,
+      "total_laid_off_delta": -3444,
+      "total_laid_off_pct_change": -0.861,
+      "event_count_delta": 4,
+      "event_count_pct_change": 4.0,
       "note": null
     }
   },
@@ -54,6 +54,10 @@
       {
         "company": "Amazon",
         "total_laid_off": 121
+      },
+      {
+        "company": "Bitsmedia",
+        "total_laid_off": 21
       }
     ],
     "industry_top": [
@@ -68,6 +72,10 @@
       {
         "industry": "Retail",
         "total_laid_off": 121
+      },
+      {
+        "industry": "Other",
+        "total_laid_off": 21
       }
     ],
     "country_top": [
@@ -82,6 +90,10 @@
       {
         "country": "United States",
         "total_laid_off": 121
+      },
+      {
+        "country": "Singapore",
+        "total_laid_off": 21
       }
     ],
     "stage_top": [
@@ -92,6 +104,10 @@
       {
         "stage": "Series J",
         "total_laid_off": 250
+      },
+      {
+        "stage": "Series A",
+        "total_laid_off": 21
       }
     ],
     "layoff_pct_distribution": [
@@ -148,6 +164,16 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.geekwire.com/2026/amazon-lays-off-121-workers-across-corporate-and-fulfillment-jobs-in-washington-state/"
+      },
+      {
+        "date": "2026-08-31",
+        "company": "Bitsmedia",
+        "num_laid_off": 21,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Singapore",
+        "stage": "Series A",
+        "source": "https://www.techinasia.com/gobibacked-bitsmedia-lays-21-employees"
       }
     ],
     "recent_events": [
@@ -183,6 +209,16 @@
       },
       {
         "date": "2026-08-31",
+        "company": "Bitsmedia",
+        "num_laid_off": 21,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Singapore",
+        "stage": "Series A",
+        "source": "https://www.techinasia.com/gobibacked-bitsmedia-lays-21-employees"
+      },
+      {
+        "date": "2026-08-31",
         "company": "Satvacart",
         "num_laid_off": null,
         "percentage_laid_off": 1.0,
@@ -206,7 +242,7 @@
     ]
   },
   "insights": [
-    "2026-08-31 includes 4 public layoff events and 535 reported layoffs.",
+    "2026-08-31 includes 5 public layoff events and 556 reported layoffs.",
     "The largest company contributor is Zomato with 250 reported layoffs.",
     "The leading named industry is Food with 250 reported layoffs.",
     "1 events report a layoff percentage of 25% or higher."

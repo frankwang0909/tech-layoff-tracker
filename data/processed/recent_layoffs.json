@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-15",
+    "company": "Vanta",
+    "num_laid_off": null,
+    "percentage_laid_off": 0.16,
+    "industry": "Security",
+    "country": "United States",
+    "stage": "Series B",
+    "source": "https://www.vanta.com/changes-to-vantas-team"
+  },
+  {
     "date": "2026-12-12",
     "company": "PushPress",
     "num_laid_off": 36,
@@ -11,16 +21,6 @@
   },
   {
     "date": "2026-12-09",
-    "company": "Moon Active",
-    "num_laid_off": 200,
-    "percentage_laid_off": 0.1,
-    "industry": "Consumer",
-    "country": "Israel",
-    "stage": "Unknown",
-    "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
-  },
-  {
-    "date": "2026-12-09",
     "company": "Spotify",
     "num_laid_off": 400,
     "percentage_laid_off": 0.05,
@@ -28,6 +28,16 @@
     "country": "Sweden",
     "stage": "Post-IPO",
     "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
+  },
+  {
+    "date": "2026-12-09",
+    "company": "Moon Active",
+    "num_laid_off": 200,
+    "percentage_laid_off": 0.1,
+    "industry": "Consumer",
+    "country": "Israel",
+    "stage": "Unknown",
+    "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
   },
   {
     "date": "2026-12-08",
@@ -108,15 +118,5 @@
     "country": "Netherlands",
     "stage": "Post-IPO",
     "source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced"
-  },
-  {
-    "date": "2026-12-03",
-    "company": "TechCrunch",
-    "num_laid_off": null,
-    "percentage_laid_off": null,
-    "industry": "Media",
-    "country": "United States",
-    "stage": "Acquired",
-    "source": "https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/"
   }
 ]

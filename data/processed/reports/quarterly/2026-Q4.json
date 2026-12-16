@@ -4,15 +4,15 @@
   "status": "rolling",
   "date_range": {
     "start": "2026-10-01",
-    "end": "2026-12-12"
+    "end": "2026-12-15"
   },
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-15",
   "canonical_url": "/reports/quarterly/2026-Q4.html",
   "kpis": {
     "total_laid_off": 32912,
-    "event_count": 116,
+    "event_count": 117,
     "headcount_event_count": 68,
-    "company_count": 108,
+    "company_count": 109,
     "country_count": 15,
     "industry_count": 26,
     "average_layoffs_per_headcount_event": 484.0,
@@ -26,8 +26,8 @@
       "event_count": 125,
       "total_laid_off_delta": 11389,
       "total_laid_off_pct_change": 0.5292,
-      "event_count_delta": -9,
-      "event_count_pct_change": -0.072,
+      "event_count_delta": -8,
+      "event_count_pct_change": -0.064,
       "note": null
     },
     "same_period_last_year": {
@@ -36,8 +36,8 @@
       "event_count": 71,
       "total_laid_off_delta": 3188,
       "total_laid_off_pct_change": 0.1073,
-      "event_count_delta": 45,
-      "event_count_pct_change": 0.6338,
+      "event_count_delta": 46,
+      "event_count_pct_change": 0.6479,
       "note": null
     }
   },
@@ -338,6 +338,16 @@
     ],
     "recent_events": [
       {
+        "date": "2026-12-15",
+        "company": "Vanta",
+        "num_laid_off": null,
+        "percentage_laid_off": 0.16,
+        "industry": "Security",
+        "country": "United States",
+        "stage": "Series B",
+        "source": "https://www.vanta.com/changes-to-vantas-team"
+      },
+      {
         "date": "2026-12-12",
         "company": "PushPress",
         "num_laid_off": 36,
@@ -349,16 +359,6 @@
       },
       {
         "date": "2026-12-09",
-        "company": "Moon Active",
-        "num_laid_off": 200,
-        "percentage_laid_off": 0.1,
-        "industry": "Consumer",
-        "country": "Israel",
-        "stage": "Unknown",
-        "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
-      },
-      {
-        "date": "2026-12-09",
         "company": "Spotify",
         "num_laid_off": 400,
         "percentage_laid_off": 0.05,
@@ -366,6 +366,16 @@
         "country": "Sweden",
         "stage": "Post-IPO",
         "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
+      },
+      {
+        "date": "2026-12-09",
+        "company": "Moon Active",
+        "num_laid_off": 200,
+        "percentage_laid_off": 0.1,
+        "industry": "Consumer",
+        "country": "Israel",
+        "stage": "Unknown",
+        "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
       },
       {
         "date": "2026-12-08",
@@ -526,16 +536,6 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
-      },
-      {
-        "date": "2026-12-01",
-        "company": "LinkedIn",
-        "num_laid_off": 70,
-        "percentage_laid_off": null,
-        "industry": "Recruiting",
-        "country": "United States",
-        "stage": "Acquired",
-        "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
       }
     ],
     "high_intensity_events": [
@@ -642,7 +642,7 @@
     ]
   },
   "insights": [
-    "2026-Q4 includes 116 public layoff events and 32,912 reported layoffs.",
+    "2026-Q4 includes 117 public layoff events and 32,912 reported layoffs.",
     "The largest company contributor is SAP with 10,000 reported layoffs.",
     "The leading named industry is Support with 3,970 reported layoffs.",
     "18 events report a layoff percentage of 25% or higher."

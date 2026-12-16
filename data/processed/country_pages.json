@@ -7,13 +7,13 @@
     "canonical_url": "/countries/united-states.html",
     "date_range": {
       "start": "2025-01-02",
-      "end": "2026-12-12"
+      "end": "2026-12-15"
     },
     "kpis": {
       "total_laid_off": 222746,
-      "event_count": 484,
+      "event_count": 485,
       "headcount_event_count": 305,
-      "company_count": 350,
+      "company_count": 351,
       "country_count": 1,
       "industry_count": 30,
       "high_intensity_event_count": 73
@@ -163,6 +163,16 @@
     "tables": {
       "recent_events": [
         {
+          "date": "2026-12-15",
+          "company": "Vanta",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.16,
+          "industry": "Security",
+          "country": "United States",
+          "stage": "Series B",
+          "source": "https://www.vanta.com/changes-to-vantas-team"
+        },
+        {
           "date": "2026-12-12",
           "company": "PushPress",
           "num_laid_off": 36,
@@ -184,16 +194,6 @@
         },
         {
           "date": "2026-12-07",
-          "company": "Magic Leap",
-          "num_laid_off": 350,
-          "percentage_laid_off": null,
-          "industry": "Consumer",
-          "country": "United States",
-          "stage": "Series E",
-          "source": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters"
-        },
-        {
-          "date": "2026-12-07",
           "company": "Miro",
           "num_laid_off": null,
           "percentage_laid_off": null,
@@ -201,6 +201,16 @@
           "country": "United States",
           "stage": "Acquired",
           "source": "https://miro.com/blog/important-update-miro-team/"
+        },
+        {
+          "date": "2026-12-07",
+          "company": "Magic Leap",
+          "num_laid_off": 350,
+          "percentage_laid_off": null,
+          "industry": "Consumer",
+          "country": "United States",
+          "stage": "Series E",
+          "source": "https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters"
         },
         {
           "date": "2026-12-06",
@@ -301,20 +311,10 @@
           "country": "United States",
           "stage": "Acquired",
           "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
-        },
-        {
-          "date": "2026-12-01",
-          "company": "Amazon",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Retail",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
         }
       ]
     },
-    "summary": "United States has 222,746 reported tech layoffs across 484 public events from 2025-01-02 to 2026-12-12."
+    "summary": "United States has 222,746 reported tech layoffs across 485 public events from 2025-01-02 to 2026-12-15."
   },
   {
     "type": "country",

@@ -2026,13 +2026,13 @@
     "canonical_url": "/industries/security.html",
     "date_range": {
       "start": "2025-01-07",
-      "end": "2026-12-02"
+      "end": "2026-12-15"
     },
     "kpis": {
       "total_laid_off": 6097,
-      "event_count": 45,
+      "event_count": 46,
       "headcount_event_count": 36,
-      "company_count": 37,
+      "company_count": 38,
       "country_count": 6,
       "industry_count": 1,
       "high_intensity_event_count": 9
@@ -2161,6 +2161,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-15",
+          "company": "Vanta",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.16,
+          "industry": "Security",
+          "country": "United States",
+          "stage": "Series B",
+          "source": "https://www.vanta.com/changes-to-vantas-team"
+        },
         {
           "date": "2026-12-02",
           "company": "Flock Safety",
@@ -2300,20 +2310,10 @@
           "country": "Israel",
           "stage": "Acquired",
           "source": "https://www.calcalistech.com/ctechnews/article/rj3q6xzmfg"
-        },
-        {
-          "date": "2026-06-24",
-          "company": "Snyk",
-          "num_laid_off": 203,
-          "percentage_laid_off": 0.2,
-          "industry": "Security",
-          "country": "United States",
-          "stage": "Series F",
-          "source": "https://www.calcalistech.com/ctechnews/article/c48f8h988"
         }
       ]
     },
-    "summary": "Security has 6,097 reported tech layoffs across 45 public events from 2025-01-07 to 2026-12-02."
+    "summary": "Security has 6,097 reported tech layoffs across 46 public events from 2025-01-07 to 2026-12-15."
   },
   {
     "type": "industry",

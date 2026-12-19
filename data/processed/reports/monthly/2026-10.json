@@ -6,13 +6,13 @@
     "start": "2026-10-01",
     "end": "2026-10-30"
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-18",
   "canonical_url": "/reports/monthly/2026-10.html",
   "kpis": {
     "total_laid_off": 6150,
-    "event_count": 33,
+    "event_count": 34,
     "headcount_event_count": 20,
-    "company_count": 32,
+    "company_count": 33,
     "country_count": 7,
     "industry_count": 20,
     "average_layoffs_per_headcount_event": 307.5,
@@ -26,8 +26,8 @@
       "event_count": 34,
       "total_laid_off_delta": -797,
       "total_laid_off_pct_change": -0.1147,
-      "event_count_delta": -1,
-      "event_count_pct_change": -0.0294,
+      "event_count_delta": 0,
+      "event_count_pct_change": 0.0,
       "note": null
     },
     "same_period_last_year": {
@@ -36,8 +36,8 @@
       "event_count": 25,
       "total_laid_off_delta": -13090,
       "total_laid_off_pct_change": -0.6804,
-      "event_count_delta": 8,
-      "event_count_pct_change": 0.32,
+      "event_count_delta": 9,
+      "event_count_pct_change": 0.36,
       "note": null
     }
   },
@@ -384,6 +384,16 @@
         "source": "https://www.calcalistech.com/ctechnews/article/q229s4f20"
       },
       {
+        "date": "2026-10-26",
+        "company": "Instacart",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Food",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.bloomberg.com/news/articles/2026-10-26/instacart-to-wind-down-smart-cart-business-amid-sale-talks"
+      },
+      {
         "date": "2026-10-22",
         "company": "Loop",
         "num_laid_off": 63,
@@ -502,16 +512,6 @@
         "country": "Netherlands",
         "stage": "Post-IPO",
         "source": "https://www.tomtom.com/newsroom/press-releases/earnings-other/29691/third-quarter-2026-results/"
-      },
-      {
-        "date": "2026-10-14",
-        "company": "Netflix",
-        "num_laid_off": 1000,
-        "percentage_laid_off": 0.06,
-        "industry": "Media",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.cnbc.com/2026/10/14/netflix-layoffs.html"
       }
     ],
     "high_intensity_events": [
@@ -558,7 +558,7 @@
     ]
   },
   "insights": [
-    "2026-10 includes 33 public layoff events and 6,150 reported layoffs.",
+    "2026-10 includes 34 public layoff events and 6,150 reported layoffs.",
     "The largest company contributor is eBay with 1,100 reported layoffs.",
     "The leading named industry is Retail with 1,663 reported layoffs.",
     "4 events report a layoff percentage of 25% or higher."

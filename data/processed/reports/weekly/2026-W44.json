@@ -6,15 +6,15 @@
     "start": "2026-10-26",
     "end": "2026-10-30"
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-18",
   "canonical_url": "/reports/weekly/2026-W44.html",
   "kpis": {
     "total_laid_off": 1467,
-    "event_count": 7,
+    "event_count": 8,
     "headcount_event_count": 5,
-    "company_count": 7,
+    "company_count": 8,
     "country_count": 4,
-    "industry_count": 7,
+    "industry_count": 8,
     "average_layoffs_per_headcount_event": 293.4,
     "median_layoffs_per_headcount_event": 250.0,
     "high_intensity_event_count": 1
@@ -26,8 +26,8 @@
       "event_count": 10,
       "total_laid_off_delta": -441,
       "total_laid_off_pct_change": -0.2311,
-      "event_count_delta": -3,
-      "event_count_pct_change": -0.3,
+      "event_count_delta": -2,
+      "event_count_pct_change": -0.2,
       "note": null
     },
     "same_period_last_year": {
@@ -36,8 +36,8 @@
       "event_count": 6,
       "total_laid_off_delta": -13231,
       "total_laid_off_pct_change": -0.9002,
-      "event_count_delta": 1,
-      "event_count_pct_change": 0.1667,
+      "event_count_delta": 2,
+      "event_count_pct_change": 0.3333,
       "note": null
     }
   },
@@ -260,6 +260,16 @@
         "country": "Israel",
         "stage": "Post-IPO",
         "source": "https://www.calcalistech.com/ctechnews/article/q229s4f20"
+      },
+      {
+        "date": "2026-10-26",
+        "company": "Instacart",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Food",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.bloomberg.com/news/articles/2026-10-26/instacart-to-wind-down-smart-cart-business-amid-sale-talks"
       }
     ],
     "high_intensity_events": [
@@ -276,7 +286,7 @@
     ]
   },
   "insights": [
-    "2026-W44 includes 7 public layoff events and 1,467 reported layoffs.",
+    "2026-W44 includes 8 public layoff events and 1,467 reported layoffs.",
     "The largest company contributor is Innodata with 550 reported layoffs.",
     "The leading named industry is Data with 550 reported layoffs.",
     "1 events report a layoff percentage of 25% or higher."

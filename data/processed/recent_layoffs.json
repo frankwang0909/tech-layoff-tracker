@@ -1,13 +1,53 @@
 [
   {
+    "date": "2026-12-18",
+    "company": "Beyond Meat",
+    "num_laid_off": 38,
+    "percentage_laid_off": 0.07,
+    "industry": "Food",
+    "country": "United States",
+    "stage": "Post-IPO",
+    "source": "https://agfundernews.com/beyond-meat-founder-ethan-brown-exits-ceo-role-company-cuts-7-of-workforce"
+  },
+  {
+    "date": "2026-12-16",
+    "company": "Sitch",
+    "num_laid_off": null,
+    "percentage_laid_off": 1.0,
+    "industry": "Consumer",
+    "country": "United States",
+    "stage": "Seed",
+    "source": "https://www.businessinsider.com/ai-matchmaking-dating-app-sitch-shutting-down-a16z-2026-12"
+  },
+  {
+    "date": "2026-12-16",
+    "company": "PowerSchool",
+    "num_laid_off": null,
+    "percentage_laid_off": null,
+    "industry": "Education",
+    "country": "United States",
+    "stage": "Acquired",
+    "source": "https://marketbrief.edweek.org/strategy-operations/powerschools-latest-restructuring-brings-more-layoffs-under-bain-capital/2026/12"
+  },
+  {
     "date": "2026-12-15",
     "company": "Vanta",
     "num_laid_off": null,
     "percentage_laid_off": 0.16,
     "industry": "Security",
     "country": "United States",
-    "stage": "Series B",
+    "stage": "Series D",
     "source": "https://www.vanta.com/changes-to-vantas-team"
+  },
+  {
+    "date": "2026-12-14",
+    "company": "Radial",
+    "num_laid_off": 80,
+    "percentage_laid_off": null,
+    "industry": "Healthcare",
+    "country": "United States",
+    "stage": "Series A",
+    "source": "https://bhbusiness.com/2026/12/15/radial-lays-off-dozens-4-months-after-mindful-health-solutions-acquisition/"
   },
   {
     "date": "2026-12-12",
@@ -21,16 +61,6 @@
   },
   {
     "date": "2026-12-09",
-    "company": "Spotify",
-    "num_laid_off": 400,
-    "percentage_laid_off": 0.05,
-    "industry": "Media",
-    "country": "Sweden",
-    "stage": "Post-IPO",
-    "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
-  },
-  {
-    "date": "2026-12-09",
     "company": "Moon Active",
     "num_laid_off": 200,
     "percentage_laid_off": 0.1,
@@ -38,6 +68,16 @@
     "country": "Israel",
     "stage": "Unknown",
     "source": "https://www.calcalistech.com/ctechnews/article/3k4g03qhm"
+  },
+  {
+    "date": "2026-12-09",
+    "company": "Spotify",
+    "num_laid_off": 400,
+    "percentage_laid_off": 0.05,
+    "industry": "Media",
+    "country": "Sweden",
+    "stage": "Post-IPO",
+    "source": "https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/"
   },
   {
     "date": "2026-12-08",
@@ -48,16 +88,6 @@
     "country": "Costa Rica",
     "stage": "Post-IPO",
     "source": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/"
-  },
-  {
-    "date": "2026-12-08",
-    "company": "VMware",
-    "num_laid_off": null,
-    "percentage_laid_off": null,
-    "industry": "Infrastructure",
-    "country": "United States",
-    "stage": "Acquired",
-    "source": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/"
   },
   {
     "date": "2026-12-07",
@@ -88,35 +118,5 @@
     "country": "United States",
     "stage": "Series A",
     "source": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-  },
-  {
-    "date": "2026-12-04",
-    "company": "Vertex",
-    "num_laid_off": 140,
-    "percentage_laid_off": 0.08,
-    "industry": "Finance",
-    "country": "United States",
-    "stage": "Post-IPO",
-    "source": "https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm"
-  },
-  {
-    "date": "2026-12-04",
-    "company": "Scale AI",
-    "num_laid_off": null,
-    "percentage_laid_off": null,
-    "industry": "Data",
-    "country": "United States",
-    "stage": "Series E",
-    "source": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12"
-  },
-  {
-    "date": "2026-12-03",
-    "company": "ASML",
-    "num_laid_off": 441,
-    "percentage_laid_off": null,
-    "industry": "Hardware",
-    "country": "Netherlands",
-    "stage": "Post-IPO",
-    "source": "https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced"
   }
 ]

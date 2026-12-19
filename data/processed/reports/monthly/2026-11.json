@@ -6,38 +6,38 @@
     "start": "2026-11-02",
     "end": "2026-11-30"
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-18",
   "canonical_url": "/reports/monthly/2026-11.html",
   "kpis": {
-    "total_laid_off": 23919,
-    "event_count": 61,
-    "headcount_event_count": 35,
-    "company_count": 60,
+    "total_laid_off": 24194,
+    "event_count": 62,
+    "headcount_event_count": 36,
+    "company_count": 61,
     "country_count": 9,
     "industry_count": 22,
-    "average_layoffs_per_headcount_event": 683.4,
-    "median_layoffs_per_headcount_event": 103.0,
+    "average_layoffs_per_headcount_event": 672.06,
+    "median_layoffs_per_headcount_event": 105.5,
     "high_intensity_event_count": 9
   },
   "comparisons": {
     "previous_period": {
       "period": "2026-10",
       "total_laid_off": 6150,
-      "event_count": 33,
-      "total_laid_off_delta": 17769,
-      "total_laid_off_pct_change": 2.8893,
+      "event_count": 34,
+      "total_laid_off_delta": 18044,
+      "total_laid_off_pct_change": 2.934,
       "event_count_delta": 28,
-      "event_count_pct_change": 0.8485,
+      "event_count_pct_change": 0.8235,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-11",
       "total_laid_off": 8932,
       "event_count": 25,
-      "total_laid_off_delta": 14987,
-      "total_laid_off_pct_change": 1.6779,
-      "event_count_delta": 36,
-      "event_count_pct_change": 1.44,
+      "total_laid_off_delta": 15262,
+      "total_laid_off_pct_change": 1.7087,
+      "event_count_delta": 37,
+      "event_count_pct_change": 1.48,
       "note": null
     }
   },
@@ -48,11 +48,11 @@
         "total_laid_off": 10000
       },
       {
-        "company": "Fiserv",
+        "company": "Amdocs",
         "total_laid_off": 3000
       },
       {
-        "company": "Amdocs",
+        "company": "Fiserv",
         "total_laid_off": 3000
       },
       {
@@ -110,6 +110,10 @@
         "total_laid_off": 440
       },
       {
+        "industry": "Travel",
+        "total_laid_off": 425
+      },
+      {
         "industry": "Energy",
         "total_laid_off": 320
       },
@@ -120,10 +124,6 @@
       {
         "industry": "Product",
         "total_laid_off": 300
-      },
-      {
-        "industry": "Healthcare",
-        "total_laid_off": 211
       }
     ],
     "country_top": [
@@ -133,7 +133,7 @@
       },
       {
         "country": "United States",
-        "total_laid_off": 7957
+        "total_laid_off": 8232
       },
       {
         "country": "India",
@@ -167,7 +167,7 @@
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 20146
+        "total_laid_off": 20421
       },
       {
         "stage": "Unknown",
@@ -205,7 +205,7 @@
       },
       {
         "bucket": "10-24%",
-        "event_count": 13
+        "event_count": 14
       },
       {
         "bucket": "25-49%",
@@ -234,16 +234,6 @@
         "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
       },
       {
-        "date": "2026-11-03",
-        "company": "Fiserv",
-        "num_laid_off": 3000,
-        "percentage_laid_off": null,
-        "industry": "Finance",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.reuters.com/business/world-at-work/fiserv-cuts-3000-employees-contractor-jobs-under-new-ceo-2026-11-03/"
-      },
-      {
         "date": "2026-11-12",
         "company": "Amdocs",
         "num_laid_off": 3000,
@@ -252,6 +242,16 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.calcalistech.com/ctechnews/article/dp8busmx8"
+      },
+      {
+        "date": "2026-11-03",
+        "company": "Fiserv",
+        "num_laid_off": 3000,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.reuters.com/business/world-at-work/fiserv-cuts-3000-employees-contractor-jobs-under-new-ceo-2026-11-03/"
       },
       {
         "date": "2026-11-11",
@@ -367,16 +367,6 @@
       },
       {
         "date": "2026-11-27",
-        "company": "SAP",
-        "num_laid_off": 10000,
-        "percentage_laid_off": null,
-        "industry": "Other",
-        "country": "Germany",
-        "stage": "Post-IPO",
-        "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
-      },
-      {
-        "date": "2026-11-27",
         "company": "Swiggy",
         "num_laid_off": 340,
         "percentage_laid_off": null,
@@ -384,6 +374,16 @@
         "country": "India",
         "stage": "Unknown",
         "source": "https://www.moneycontrol.com/news/business/startup/swiggy-s-quick-commerce-arm-instamart-to-let-go-of-340-employees-amid-ai-push-14090143.html"
+      },
+      {
+        "date": "2026-11-27",
+        "company": "SAP",
+        "num_laid_off": 10000,
+        "percentage_laid_off": null,
+        "industry": "Other",
+        "country": "Germany",
+        "stage": "Post-IPO",
+        "source": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
       },
       {
         "date": "2026-11-26",
@@ -487,16 +487,6 @@
       },
       {
         "date": "2026-11-18",
-        "company": "Tipalti",
-        "num_laid_off": null,
-        "percentage_laid_off": null,
-        "industry": "Finance",
-        "country": "United States",
-        "stage": "Series F",
-        "source": "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7"
-      },
-      {
-        "date": "2026-11-18",
         "company": "Yelp",
         "num_laid_off": null,
         "percentage_laid_off": 0.05,
@@ -504,6 +494,16 @@
         "country": "United States",
         "stage": "Post-IPO",
         "source": "https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm"
+      },
+      {
+        "date": "2026-11-18",
+        "company": "Tipalti",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Series F",
+        "source": "https://www.calcalistech.com/ctechnews/article/3ou5lg6e7"
       },
       {
         "date": "2026-11-17",
@@ -620,7 +620,7 @@
     ]
   },
   "insights": [
-    "2026-11 includes 61 public layoff events and 23,919 reported layoffs.",
+    "2026-11 includes 62 public layoff events and 24,194 reported layoffs.",
     "The largest company contributor is SAP with 10,000 reported layoffs.",
     "The leading named industry is Support with 3,770 reported layoffs.",
     "9 events report a layoff percentage of 25% or higher."

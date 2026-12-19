@@ -6,15 +6,15 @@
     "start": "2026-12-08",
     "end": "2026-12-08"
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-18",
   "canonical_url": "/reports/daily/2026-12-08.html",
   "kpis": {
     "total_laid_off": 230,
-    "event_count": 2,
+    "event_count": 1,
     "headcount_event_count": 1,
-    "company_count": 2,
-    "country_count": 2,
-    "industry_count": 2,
+    "company_count": 1,
+    "country_count": 1,
+    "industry_count": 1,
     "average_layoffs_per_headcount_event": 230.0,
     "median_layoffs_per_headcount_event": 230.0,
     "high_intensity_event_count": 0
@@ -26,8 +26,8 @@
       "event_count": 2,
       "total_laid_off_delta": -120,
       "total_laid_off_pct_change": -0.3429,
-      "event_count_delta": 0,
-      "event_count_pct_change": 0.0,
+      "event_count_delta": -1,
+      "event_count_pct_change": -0.5,
       "note": null
     },
     "same_period_last_year": {
@@ -36,8 +36,8 @@
       "event_count": 2,
       "total_laid_off_delta": -30,
       "total_laid_off_pct_change": -0.1154,
-      "event_count_delta": 0,
-      "event_count_pct_change": 0.0,
+      "event_count_delta": -1,
+      "event_count_pct_change": -0.5,
       "note": null
     }
   },
@@ -112,22 +112,12 @@
         "country": "Costa Rica",
         "stage": "Post-IPO",
         "source": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/"
-      },
-      {
-        "date": "2026-12-08",
-        "company": "VMware",
-        "num_laid_off": null,
-        "percentage_laid_off": null,
-        "industry": "Infrastructure",
-        "country": "United States",
-        "stage": "Acquired",
-        "source": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/"
       }
     ],
     "high_intensity_events": []
   },
   "insights": [
-    "2026-12-08 includes 2 public layoff events and 230 reported layoffs.",
+    "2026-12-08 includes 1 public layoff events and 230 reported layoffs.",
     "The largest company contributor is IBM with 230 reported layoffs.",
     "The leading named industry is Hardware with 230 reported layoffs."
   ],

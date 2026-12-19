@@ -6,15 +6,15 @@
     "start": "2026-10-26",
     "end": "2026-10-26"
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-18",
   "canonical_url": "/reports/daily/2026-10-26.html",
   "kpis": {
     "total_laid_off": 200,
-    "event_count": 1,
+    "event_count": 2,
     "headcount_event_count": 1,
-    "company_count": 1,
-    "country_count": 1,
-    "industry_count": 1,
+    "company_count": 2,
+    "country_count": 2,
+    "industry_count": 2,
     "average_layoffs_per_headcount_event": 200.0,
     "median_layoffs_per_headcount_event": 200.0,
     "high_intensity_event_count": 0
@@ -112,12 +112,22 @@
         "country": "Israel",
         "stage": "Post-IPO",
         "source": "https://www.calcalistech.com/ctechnews/article/q229s4f20"
+      },
+      {
+        "date": "2026-10-26",
+        "company": "Instacart",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Food",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.bloomberg.com/news/articles/2026-10-26/instacart-to-wind-down-smart-cart-business-amid-sale-talks"
       }
     ],
     "high_intensity_events": []
   },
   "insights": [
-    "2026-10-26 includes 1 public layoff events and 200 reported layoffs.",
+    "2026-10-26 includes 2 public layoff events and 200 reported layoffs.",
     "The largest company contributor is SolarEdge with 200 reported layoffs.",
     "The leading named industry is Energy with 200 reported layoffs."
   ],

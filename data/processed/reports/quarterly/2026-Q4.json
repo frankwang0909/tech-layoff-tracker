@@ -4,40 +4,40 @@
   "status": "rolling",
   "date_range": {
     "start": "2026-10-01",
-    "end": "2026-12-15"
+    "end": "2026-12-18"
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-18",
   "canonical_url": "/reports/quarterly/2026-Q4.html",
   "kpis": {
-    "total_laid_off": 32912,
-    "event_count": 117,
-    "headcount_event_count": 68,
-    "company_count": 109,
+    "total_laid_off": 33305,
+    "event_count": 122,
+    "headcount_event_count": 71,
+    "company_count": 114,
     "country_count": 15,
     "industry_count": 26,
-    "average_layoffs_per_headcount_event": 484.0,
-    "median_layoffs_per_headcount_event": 195.0,
-    "high_intensity_event_count": 18
+    "average_layoffs_per_headcount_event": 469.08,
+    "median_layoffs_per_headcount_event": 190.0,
+    "high_intensity_event_count": 19
   },
   "comparisons": {
     "previous_period": {
       "period": "2026-Q3",
       "total_laid_off": 21523,
       "event_count": 125,
-      "total_laid_off_delta": 11389,
-      "total_laid_off_pct_change": 0.5292,
-      "event_count_delta": -8,
-      "event_count_pct_change": -0.064,
+      "total_laid_off_delta": 11782,
+      "total_laid_off_pct_change": 0.5474,
+      "event_count_delta": -3,
+      "event_count_pct_change": -0.024,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-Q4",
       "total_laid_off": 29724,
       "event_count": 71,
-      "total_laid_off_delta": 3188,
-      "total_laid_off_pct_change": 0.1073,
-      "event_count_delta": 46,
-      "event_count_pct_change": 0.6479,
+      "total_laid_off_delta": 3581,
+      "total_laid_off_pct_change": 0.1205,
+      "event_count_delta": 51,
+      "event_count_pct_change": 0.7183,
       "note": null
     }
   },
@@ -129,7 +129,7 @@
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 13483
+        "total_laid_off": 13876
       },
       {
         "country": "Germany",
@@ -171,7 +171,7 @@
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 26404
+        "total_laid_off": 26717
       },
       {
         "stage": "Unknown",
@@ -206,18 +206,18 @@
         "total_laid_off": 108
       },
       {
-        "stage": "Subsidiary",
+        "stage": "Series A",
         "total_laid_off": 80
       }
     ],
     "layoff_pct_distribution": [
       {
         "bucket": "<10%",
-        "event_count": 9
+        "event_count": 10
       },
       {
         "bucket": "10-24%",
-        "event_count": 18
+        "event_count": 19
       },
       {
         "bucket": "25-49%",
@@ -338,14 +338,54 @@
     ],
     "recent_events": [
       {
+        "date": "2026-12-18",
+        "company": "Beyond Meat",
+        "num_laid_off": 38,
+        "percentage_laid_off": 0.07,
+        "industry": "Food",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://agfundernews.com/beyond-meat-founder-ethan-brown-exits-ceo-role-company-cuts-7-of-workforce"
+      },
+      {
+        "date": "2026-12-16",
+        "company": "Sitch",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Seed",
+        "source": "https://www.businessinsider.com/ai-matchmaking-dating-app-sitch-shutting-down-a16z-2026-12"
+      },
+      {
+        "date": "2026-12-16",
+        "company": "PowerSchool",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Education",
+        "country": "United States",
+        "stage": "Acquired",
+        "source": "https://marketbrief.edweek.org/strategy-operations/powerschools-latest-restructuring-brings-more-layoffs-under-bain-capital/2026/12"
+      },
+      {
         "date": "2026-12-15",
         "company": "Vanta",
         "num_laid_off": null,
         "percentage_laid_off": 0.16,
         "industry": "Security",
         "country": "United States",
-        "stage": "Series B",
+        "stage": "Series D",
         "source": "https://www.vanta.com/changes-to-vantas-team"
+      },
+      {
+        "date": "2026-12-14",
+        "company": "Radial",
+        "num_laid_off": 80,
+        "percentage_laid_off": null,
+        "industry": "Healthcare",
+        "country": "United States",
+        "stage": "Series A",
+        "source": "https://bhbusiness.com/2026/12/15/radial-lays-off-dozens-4-months-after-mindful-health-solutions-acquisition/"
       },
       {
         "date": "2026-12-12",
@@ -386,16 +426,6 @@
         "country": "Costa Rica",
         "stage": "Post-IPO",
         "source": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/"
-      },
-      {
-        "date": "2026-12-08",
-        "company": "VMware",
-        "num_laid_off": null,
-        "percentage_laid_off": null,
-        "industry": "Infrastructure",
-        "country": "United States",
-        "stage": "Acquired",
-        "source": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/"
       },
       {
         "date": "2026-12-07",
@@ -499,26 +529,6 @@
       },
       {
         "date": "2026-12-02",
-        "company": "Spinny",
-        "num_laid_off": 50,
-        "percentage_laid_off": 0.22,
-        "industry": "Transportation",
-        "country": "India",
-        "stage": "Series E",
-        "source": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/"
-      },
-      {
-        "date": "2026-12-02",
-        "company": "Flock Safety",
-        "num_laid_off": 350,
-        "percentage_laid_off": 0.28,
-        "industry": "Security",
-        "country": "United States",
-        "stage": "Series I",
-        "source": "https://www.axios.com/2026/12/02/flock-safety-layoffs"
-      },
-      {
-        "date": "2026-12-02",
         "company": "Playtika",
         "num_laid_off": 375,
         "percentage_laid_off": 0.15,
@@ -526,19 +536,19 @@
         "country": "Israel",
         "stage": "Post-IPO",
         "source": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
-      },
-      {
-        "date": "2026-12-01",
-        "company": "Cisco",
-        "num_laid_off": 182,
-        "percentage_laid_off": null,
-        "industry": "Infrastructure",
-        "country": "United States",
-        "stage": "Post-IPO",
-        "source": "https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php"
       }
     ],
     "high_intensity_events": [
+      {
+        "date": "2026-12-16",
+        "company": "Sitch",
+        "num_laid_off": null,
+        "percentage_laid_off": 1.0,
+        "industry": "Consumer",
+        "country": "United States",
+        "stage": "Seed",
+        "source": "https://www.businessinsider.com/ai-matchmaking-dating-app-sitch-shutting-down-a16z-2026-12"
+      },
       {
         "date": "2026-12-06",
         "company": "Anything",
@@ -628,24 +638,14 @@
         "country": "Israel",
         "stage": "Series C",
         "source": "https://www.calcalistech.com/ctechnews/article/skvs9uupme"
-      },
-      {
-        "date": "2026-10-13",
-        "company": "XM Cyber",
-        "num_laid_off": 250,
-        "percentage_laid_off": 0.62,
-        "industry": "Security",
-        "country": "Israel",
-        "stage": "Acquired",
-        "source": "https://www.calcalistech.com/ctechnews/article/0x146nqil"
       }
     ]
   },
   "insights": [
-    "2026-Q4 includes 117 public layoff events and 32,912 reported layoffs.",
+    "2026-Q4 includes 122 public layoff events and 33,305 reported layoffs.",
     "The largest company contributor is SAP with 10,000 reported layoffs.",
     "The leading named industry is Support with 3,970 reported layoffs.",
-    "18 events report a layoff percentage of 25% or higher."
+    "19 events report a layoff percentage of 25% or higher."
   ],
   "methodology_notes": [
     "Rows with invalid dates are excluded from period reports.",

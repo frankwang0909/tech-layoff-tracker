@@ -585,16 +585,16 @@
     "canonical_url": "/industries/consumer.html",
     "date_range": {
       "start": "2025-01-27",
-      "end": "2026-12-09"
+      "end": "2026-12-16"
     },
     "kpis": {
       "total_laid_off": 30434,
-      "event_count": 99,
+      "event_count": 100,
       "headcount_event_count": 67,
-      "company_count": 62,
+      "company_count": 63,
       "country_count": 10,
       "industry_count": 1,
-      "high_intensity_event_count": 14
+      "high_intensity_event_count": 15
     },
     "charts": {
       "monthly_trend": [
@@ -737,6 +737,16 @@
     "tables": {
       "recent_events": [
         {
+          "date": "2026-12-16",
+          "company": "Sitch",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
+          "industry": "Consumer",
+          "country": "United States",
+          "stage": "Seed",
+          "source": "https://www.businessinsider.com/ai-matchmaking-dating-app-sitch-shutting-down-a16z-2026-12"
+        },
+        {
           "date": "2026-12-09",
           "company": "Moon Active",
           "num_laid_off": 200,
@@ -875,20 +885,10 @@
           "country": "United States",
           "stage": "Acquired",
           "source": "https://www.nytimes.com/2026/08/05/technology/tiktok-layoffs-nashville.html"
-        },
-        {
-          "date": "2026-08-05",
-          "company": "Google",
-          "num_laid_off": 52,
-          "percentage_laid_off": null,
-          "industry": "Consumer",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.geekwire.com/2026/google-to-cut-52-employees-in-washington-state/"
         }
       ]
     },
-    "summary": "Consumer has 30,434 reported tech layoffs across 99 public events from 2025-01-27 to 2026-12-09."
+    "summary": "Consumer has 30,434 reported tech layoffs across 100 public events from 2025-01-27 to 2026-12-16."
   },
   {
     "type": "industry",
@@ -2168,7 +2168,7 @@
           "percentage_laid_off": 0.16,
           "industry": "Security",
           "country": "United States",
-          "stage": "Series B",
+          "stage": "Series D",
           "source": "https://www.vanta.com/changes-to-vantas-team"
         },
         {
@@ -2853,13 +2853,13 @@
     "canonical_url": "/industries/food.html",
     "date_range": {
       "start": "2025-02-19",
-      "end": "2026-11-27"
+      "end": "2026-12-18"
     },
     "kpis": {
-      "total_laid_off": 4616,
-      "event_count": 31,
-      "headcount_event_count": 19,
-      "company_count": 30,
+      "total_laid_off": 4654,
+      "event_count": 33,
+      "headcount_event_count": 20,
+      "company_count": 32,
       "country_count": 13,
       "industry_count": 1,
       "high_intensity_event_count": 10
@@ -2921,6 +2921,10 @@
         {
           "month": "2026-11",
           "total_laid_off": 440
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 38
         }
       ],
       "company_top": [
@@ -2969,6 +2973,16 @@
     "tables": {
       "recent_events": [
         {
+          "date": "2026-12-18",
+          "company": "Beyond Meat",
+          "num_laid_off": 38,
+          "percentage_laid_off": 0.07,
+          "industry": "Food",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://agfundernews.com/beyond-meat-founder-ethan-brown-exits-ceo-role-company-cuts-7-of-workforce"
+        },
+        {
           "date": "2026-11-27",
           "company": "Swiggy",
           "num_laid_off": 340,
@@ -2997,6 +3011,16 @@
           "country": "United States",
           "stage": "Series B",
           "source": "https://www.calcalistech.com/ctechnews/article/lfhxq98e6"
+        },
+        {
+          "date": "2026-10-26",
+          "company": "Instacart",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Food",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.bloomberg.com/news/articles/2026-10-26/instacart-to-wind-down-smart-cart-business-amid-sale-talks"
         },
         {
           "date": "2026-10-21",
@@ -3097,30 +3121,10 @@
           "country": "UAE",
           "stage": "Seed",
           "source": "https://jawlah.co/en/61711"
-        },
-        {
-          "date": "2026-06-10",
-          "company": "Shopee",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.08,
-          "industry": "Food",
-          "country": "Singapore",
-          "stage": "Unknown",
-          "source": "https://www.straitstimes.com/business/seas-shopee-cuts-hundreds-of-developer-jobs-during-pivot-to-ai"
-        },
-        {
-          "date": "2026-06-02",
-          "company": "Aleph Farms",
-          "num_laid_off": 10,
-          "percentage_laid_off": null,
-          "industry": "Food",
-          "country": "Israel",
-          "stage": "Unknown",
-          "source": "https://www.calcalistech.com/ctechnews/article/ppgzisqav"
         }
       ]
     },
-    "summary": "Food has 4,616 reported tech layoffs across 31 public events from 2025-02-19 to 2026-11-27."
+    "summary": "Food has 4,654 reported tech layoffs across 33 public events from 2025-02-19 to 2026-12-18."
   },
   {
     "type": "industry",
@@ -3130,13 +3134,13 @@
     "canonical_url": "/industries/infrastructure.html",
     "date_range": {
       "start": "2025-04-09",
-      "end": "2026-12-08"
+      "end": "2026-12-01"
     },
     "kpis": {
       "total_laid_off": 4593,
-      "event_count": 8,
+      "event_count": 7,
       "headcount_event_count": 4,
-      "company_count": 5,
+      "company_count": 4,
       "country_count": 3,
       "industry_count": 1,
       "high_intensity_event_count": 1
@@ -3173,16 +3177,6 @@
     },
     "tables": {
       "recent_events": [
-        {
-          "date": "2026-12-08",
-          "company": "VMware",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Infrastructure",
-          "country": "United States",
-          "stage": "Acquired",
-          "source": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/"
-        },
         {
           "date": "2026-12-01",
           "company": "Cisco",
@@ -3255,7 +3249,7 @@
         }
       ]
     },
-    "summary": "Infrastructure has 4,593 reported tech layoffs across 8 public events from 2025-04-09 to 2026-12-08."
+    "summary": "Infrastructure has 4,593 reported tech layoffs across 7 public events from 2025-04-09 to 2026-12-01."
   },
   {
     "type": "industry",
@@ -4516,13 +4510,13 @@
     "canonical_url": "/industries/healthcare.html",
     "date_range": {
       "start": "2025-02-24",
-      "end": "2026-11-16"
+      "end": "2026-12-14"
     },
     "kpis": {
-      "total_laid_off": 2330,
-      "event_count": 24,
-      "headcount_event_count": 13,
-      "company_count": 22,
+      "total_laid_off": 2410,
+      "event_count": 25,
+      "headcount_event_count": 14,
+      "company_count": 23,
       "country_count": 5,
       "industry_count": 1,
       "high_intensity_event_count": 6
@@ -4564,6 +4558,10 @@
         {
           "month": "2026-11",
           "total_laid_off": 211
+        },
+        {
+          "month": "2026-12",
+          "total_laid_off": 80
         }
       ],
       "company_top": [
@@ -4600,17 +4598,27 @@
           "total_laid_off": 97
         },
         {
-          "company": "Hims & Hers",
-          "total_laid_off": 68
+          "company": "Radial",
+          "total_laid_off": 80
         },
         {
-          "company": "Medtronic",
-          "total_laid_off": 60
+          "company": "Hims & Hers",
+          "total_laid_off": 68
         }
       ]
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-14",
+          "company": "Radial",
+          "num_laid_off": 80,
+          "percentage_laid_off": null,
+          "industry": "Healthcare",
+          "country": "United States",
+          "stage": "Series A",
+          "source": "https://bhbusiness.com/2026/12/15/radial-lays-off-dozens-4-months-after-mindful-health-solutions-acquisition/"
+        },
         {
           "date": "2026-11-16",
           "company": "GoHealth",
@@ -4750,20 +4758,10 @@
           "country": "Canada",
           "stage": "Series D",
           "source": "https://thelogic.co/briefing/benchsci-lays-off-another-30-of-staff-as-it-embraces-ai-agents/"
-        },
-        {
-          "date": "2026-05-14",
-          "company": "Innovaccer",
-          "num_laid_off": 340,
-          "percentage_laid_off": null,
-          "industry": "Healthcare",
-          "country": "United States",
-          "stage": "Series E",
-          "source": "https://inc42.com/buzz/exclusive-healthtech-unicorn-innovaccer-lays-off-340-employees-in-another-restructuring-round/"
         }
       ]
     },
-    "summary": "Healthcare has 2,330 reported tech layoffs across 24 public events from 2025-02-24 to 2026-11-16."
+    "summary": "Healthcare has 2,410 reported tech layoffs across 25 public events from 2025-02-24 to 2026-12-14."
   },
   {
     "type": "industry",
@@ -5649,6 +5647,251 @@
   },
   {
     "type": "industry",
+    "name": "Travel",
+    "slug": "travel",
+    "title": "Tech Layoffs by Industry: Travel",
+    "canonical_url": "/industries/travel.html",
+    "date_range": {
+      "start": "2025-02-04",
+      "end": "2026-11-23"
+    },
+    "kpis": {
+      "total_laid_off": 1528,
+      "event_count": 16,
+      "headcount_event_count": 9,
+      "company_count": 10,
+      "country_count": 6,
+      "industry_count": 1,
+      "high_intensity_event_count": 3
+    },
+    "charts": {
+      "monthly_trend": [
+        {
+          "month": "2025-02",
+          "total_laid_off": 75
+        },
+        {
+          "month": "2026-01",
+          "total_laid_off": 250
+        },
+        {
+          "month": "2026-02",
+          "total_laid_off": 100
+        },
+        {
+          "month": "2026-05",
+          "total_laid_off": 20
+        },
+        {
+          "month": "2026-06",
+          "total_laid_off": 400
+        },
+        {
+          "month": "2026-07",
+          "total_laid_off": 200
+        },
+        {
+          "month": "2026-09",
+          "total_laid_off": 58
+        },
+        {
+          "month": "2026-11",
+          "total_laid_off": 425
+        }
+      ],
+      "company_top": [
+        {
+          "company": "Lastminute",
+          "total_laid_off": 400
+        },
+        {
+          "company": "Tripadvisor",
+          "total_laid_off": 275
+        },
+        {
+          "company": "Kiwi.com",
+          "total_laid_off": 250
+        },
+        {
+          "company": "Mews",
+          "total_laid_off": 200
+        },
+        {
+          "company": "Expedia",
+          "total_laid_off": 158
+        },
+        {
+          "company": "Skyscanner",
+          "total_laid_off": 150
+        },
+        {
+          "company": "TripAdvisor",
+          "total_laid_off": 75
+        },
+        {
+          "company": "Guesty",
+          "total_laid_off": 20
+        }
+      ]
+    },
+    "tables": {
+      "recent_events": [
+        {
+          "date": "2026-11-23",
+          "company": "Skyscanner",
+          "num_laid_off": 150,
+          "percentage_laid_off": 0.1,
+          "industry": "Travel",
+          "country": "United Kingdom",
+          "stage": "Acquired",
+          "source": "https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration"
+        },
+        {
+          "date": "2026-11-09",
+          "company": "Tripadvisor",
+          "num_laid_off": 275,
+          "percentage_laid_off": 0.17,
+          "industry": "Travel",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.bostonglobe.com/2026/11/09/business/tripadvisor-ceo-departure-matt-goldberg/"
+        },
+        {
+          "date": "2026-10-07",
+          "company": "Hopper",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Travel",
+          "country": "Canada",
+          "stage": "Unknown",
+          "source": "https://newsletters.skift.com/p/hopper-layoffs-and-the-booking-factor"
+        },
+        {
+          "date": "2026-09-22",
+          "company": "Expedia",
+          "num_laid_off": 58,
+          "percentage_laid_off": null,
+          "industry": "Travel",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.geekwire.com/2026/expedia-group-laying-off-58-employees-in-washington-state-in-latest-cuts-at-travel-giant/"
+        },
+        {
+          "date": "2026-07-07",
+          "company": "Mews",
+          "num_laid_off": 200,
+          "percentage_laid_off": 0.15,
+          "industry": "Travel",
+          "country": "Netherlands",
+          "stage": "Series D",
+          "source": "https://skift.com/2026/07/07/mews-layoffs-restructuring-ai/"
+        },
+        {
+          "date": "2026-06-17",
+          "company": "Lastminute",
+          "num_laid_off": 400,
+          "percentage_laid_off": 0.25,
+          "industry": "Travel",
+          "country": "Netherlands",
+          "stage": "Post-IPO",
+          "source": "https://res.cloudinary.com/lastminute-contenthub/image/upload/v1781669340/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf"
+        },
+        {
+          "date": "2026-05-13",
+          "company": "Guesty",
+          "num_laid_off": 20,
+          "percentage_laid_off": 0.02,
+          "industry": "Travel",
+          "country": "Israel",
+          "stage": "Series F",
+          "source": "https://www.geektime.co.il/guesty-lays-off-20-employees-in-israel/"
+        },
+        {
+          "date": "2026-02-01",
+          "company": "Expedia",
+          "num_laid_off": 100,
+          "percentage_laid_off": null,
+          "industry": "Travel",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://finance.yahoo.com/news/expedia-cut-100-jobs-austin-161917994.html?guccounter=1"
+        },
+        {
+          "date": "2026-01-29",
+          "company": "Kiwi.com",
+          "num_laid_off": 250,
+          "percentage_laid_off": 0.36,
+          "industry": "Travel",
+          "country": "Czech Republic",
+          "stage": "Unknown",
+          "source": "https://forbes.cz/kiwi-pokracuje-v-propousteni-odchazi-tretina-zamestnancu/"
+        },
+        {
+          "date": "2026-01-26",
+          "company": "Expedia",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Travel",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.bizjournals.com/seattle/news/2026/01/26/expedia-layoffs-tech-team-interbay-travel.html"
+        },
+        {
+          "date": "2025-11-10",
+          "company": "Sonder",
+          "num_laid_off": null,
+          "percentage_laid_off": 1.0,
+          "industry": "Travel",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://skift.com/2025/11/10/sonder-shuts-down-after-marriott-termination-marking-the-end-of-a-hospitality-experiment/"
+        },
+        {
+          "date": "2025-11-05",
+          "company": "TripAdvisor",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.2,
+          "industry": "Travel",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://skift.com/2025/11/05/layoffs-hit-20-of-tripadvisor-viator-and-administrative-staff-scoop/"
+        },
+        {
+          "date": "2025-04-28",
+          "company": "Expedia",
+          "num_laid_off": null,
+          "percentage_laid_off": 0.03,
+          "industry": "Travel",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://skift.com/2025/04/28/expedia-restructures-product-and-tech-teams-will-lay-off-3-of-workforce/"
+        },
+        {
+          "date": "2025-04-14",
+          "company": "Sonder",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Travel",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://skift.com/2025/04/14/sonder-announces-50-million-in-layoffs-and-spending-cuts-ahead-of-marriott-integration/"
+        },
+        {
+          "date": "2025-02-26",
+          "company": "Expedia",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Travel",
+          "country": "United States",
+          "stage": "Post-IPO",
+          "source": "https://www.geekwire.com/2025/expedia-confirms-layoffs-at-seattle-travel-giant/"
+        }
+      ]
+    },
+    "summary": "Travel has 1,528 reported tech layoffs across 16 public events from 2025-02-04 to 2026-11-23."
+  },
+  {
+    "type": "industry",
     "name": "Recruiting",
     "slug": "recruiting",
     "title": "Tech Layoffs by Industry: Recruiting",
@@ -5804,258 +6047,17 @@
   },
   {
     "type": "industry",
-    "name": "Travel",
-    "slug": "travel",
-    "title": "Tech Layoffs by Industry: Travel",
-    "canonical_url": "/industries/travel.html",
-    "date_range": {
-      "start": "2025-02-04",
-      "end": "2026-11-23"
-    },
-    "kpis": {
-      "total_laid_off": 1253,
-      "event_count": 15,
-      "headcount_event_count": 8,
-      "company_count": 9,
-      "country_count": 6,
-      "industry_count": 1,
-      "high_intensity_event_count": 3
-    },
-    "charts": {
-      "monthly_trend": [
-        {
-          "month": "2025-02",
-          "total_laid_off": 75
-        },
-        {
-          "month": "2026-01",
-          "total_laid_off": 250
-        },
-        {
-          "month": "2026-02",
-          "total_laid_off": 100
-        },
-        {
-          "month": "2026-05",
-          "total_laid_off": 20
-        },
-        {
-          "month": "2026-06",
-          "total_laid_off": 400
-        },
-        {
-          "month": "2026-07",
-          "total_laid_off": 200
-        },
-        {
-          "month": "2026-09",
-          "total_laid_off": 58
-        },
-        {
-          "month": "2026-11",
-          "total_laid_off": 150
-        }
-      ],
-      "company_top": [
-        {
-          "company": "Lastminute",
-          "total_laid_off": 400
-        },
-        {
-          "company": "Kiwi.com",
-          "total_laid_off": 250
-        },
-        {
-          "company": "Mews",
-          "total_laid_off": 200
-        },
-        {
-          "company": "Expedia",
-          "total_laid_off": 158
-        },
-        {
-          "company": "Skyscanner",
-          "total_laid_off": 150
-        },
-        {
-          "company": "TripAdvisor",
-          "total_laid_off": 75
-        },
-        {
-          "company": "Guesty",
-          "total_laid_off": 20
-        }
-      ]
-    },
-    "tables": {
-      "recent_events": [
-        {
-          "date": "2026-11-23",
-          "company": "Skyscanner",
-          "num_laid_off": 150,
-          "percentage_laid_off": 0.1,
-          "industry": "Travel",
-          "country": "United Kingdom",
-          "stage": "Acquired",
-          "source": "https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration"
-        },
-        {
-          "date": "2026-10-07",
-          "company": "Hopper",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Travel",
-          "country": "Canada",
-          "stage": "Unknown",
-          "source": "https://newsletters.skift.com/p/hopper-layoffs-and-the-booking-factor"
-        },
-        {
-          "date": "2026-09-22",
-          "company": "Expedia",
-          "num_laid_off": 58,
-          "percentage_laid_off": null,
-          "industry": "Travel",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.geekwire.com/2026/expedia-group-laying-off-58-employees-in-washington-state-in-latest-cuts-at-travel-giant/"
-        },
-        {
-          "date": "2026-07-07",
-          "company": "Mews",
-          "num_laid_off": 200,
-          "percentage_laid_off": 0.15,
-          "industry": "Travel",
-          "country": "Netherlands",
-          "stage": "Series D",
-          "source": "https://skift.com/2026/07/07/mews-layoffs-restructuring-ai/"
-        },
-        {
-          "date": "2026-06-17",
-          "company": "Lastminute",
-          "num_laid_off": 400,
-          "percentage_laid_off": 0.25,
-          "industry": "Travel",
-          "country": "Netherlands",
-          "stage": "Post-IPO",
-          "source": "https://res.cloudinary.com/lastminute-contenthub/image/upload/v1781669340/DAM/Artwork/lastminute.com/press_release/2026/20260617%20lastminute.com%20Announces%20AI%20Powered%20Transformation%20to%20Drive%20Its%20Next%20Phase%20of%20Growth_EN.pdf"
-        },
-        {
-          "date": "2026-05-13",
-          "company": "Guesty",
-          "num_laid_off": 20,
-          "percentage_laid_off": 0.02,
-          "industry": "Travel",
-          "country": "Israel",
-          "stage": "Series F",
-          "source": "https://www.geektime.co.il/guesty-lays-off-20-employees-in-israel/"
-        },
-        {
-          "date": "2026-02-01",
-          "company": "Expedia",
-          "num_laid_off": 100,
-          "percentage_laid_off": null,
-          "industry": "Travel",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://finance.yahoo.com/news/expedia-cut-100-jobs-austin-161917994.html?guccounter=1"
-        },
-        {
-          "date": "2026-01-29",
-          "company": "Kiwi.com",
-          "num_laid_off": 250,
-          "percentage_laid_off": 0.36,
-          "industry": "Travel",
-          "country": "Czech Republic",
-          "stage": "Unknown",
-          "source": "https://forbes.cz/kiwi-pokracuje-v-propousteni-odchazi-tretina-zamestnancu/"
-        },
-        {
-          "date": "2026-01-26",
-          "company": "Expedia",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Travel",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.bizjournals.com/seattle/news/2026/01/26/expedia-layoffs-tech-team-interbay-travel.html"
-        },
-        {
-          "date": "2025-11-10",
-          "company": "Sonder",
-          "num_laid_off": null,
-          "percentage_laid_off": 1.0,
-          "industry": "Travel",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://skift.com/2025/11/10/sonder-shuts-down-after-marriott-termination-marking-the-end-of-a-hospitality-experiment/"
-        },
-        {
-          "date": "2025-11-05",
-          "company": "TripAdvisor",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.2,
-          "industry": "Travel",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://skift.com/2025/11/05/layoffs-hit-20-of-tripadvisor-viator-and-administrative-staff-scoop/"
-        },
-        {
-          "date": "2025-04-28",
-          "company": "Expedia",
-          "num_laid_off": null,
-          "percentage_laid_off": 0.03,
-          "industry": "Travel",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://skift.com/2025/04/28/expedia-restructures-product-and-tech-teams-will-lay-off-3-of-workforce/"
-        },
-        {
-          "date": "2025-04-14",
-          "company": "Sonder",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Travel",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://skift.com/2025/04/14/sonder-announces-50-million-in-layoffs-and-spending-cuts-ahead-of-marriott-integration/"
-        },
-        {
-          "date": "2025-02-26",
-          "company": "Expedia",
-          "num_laid_off": null,
-          "percentage_laid_off": null,
-          "industry": "Travel",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://www.geekwire.com/2025/expedia-confirms-layoffs-at-seattle-travel-giant/"
-        },
-        {
-          "date": "2025-02-04",
-          "company": "TripAdvisor",
-          "num_laid_off": 75,
-          "percentage_laid_off": null,
-          "industry": "Travel",
-          "country": "United States",
-          "stage": "Post-IPO",
-          "source": "https://skift.com/2025/02/04/tripadvisor-fires-more-than-150-employees-and-contractors-scoop/"
-        }
-      ]
-    },
-    "summary": "Travel has 1,253 reported tech layoffs across 15 public events from 2025-02-04 to 2026-11-23."
-  },
-  {
-    "type": "industry",
     "name": "Education",
     "slug": "education",
     "title": "Tech Layoffs by Industry: Education",
     "canonical_url": "/industries/education.html",
     "date_range": {
       "start": "2025-03-31",
-      "end": "2026-11-09"
+      "end": "2026-12-16"
     },
     "kpis": {
       "total_laid_off": 1116,
-      "event_count": 13,
+      "event_count": 14,
       "headcount_event_count": 7,
       "company_count": 11,
       "country_count": 4,
@@ -6118,6 +6120,16 @@
     },
     "tables": {
       "recent_events": [
+        {
+          "date": "2026-12-16",
+          "company": "PowerSchool",
+          "num_laid_off": null,
+          "percentage_laid_off": null,
+          "industry": "Education",
+          "country": "United States",
+          "stage": "Acquired",
+          "source": "https://marketbrief.edweek.org/strategy-operations/powerschools-latest-restructuring-brings-more-layoffs-under-bain-capital/2026/12"
+        },
         {
           "date": "2026-11-09",
           "company": "Coursera",
@@ -6250,7 +6262,7 @@
         }
       ]
     },
-    "summary": "Education has 1,116 reported tech layoffs across 13 public events from 2025-03-31 to 2026-11-09."
+    "summary": "Education has 1,116 reported tech layoffs across 14 public events from 2025-03-31 to 2026-12-16."
   },
   {
     "type": "industry",

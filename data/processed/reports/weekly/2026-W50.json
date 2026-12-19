@@ -6,15 +6,15 @@
     "start": "2026-12-07",
     "end": "2026-12-12"
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-18",
   "canonical_url": "/reports/weekly/2026-W50.html",
   "kpis": {
     "total_laid_off": 1216,
-    "event_count": 7,
+    "event_count": 6,
     "headcount_event_count": 5,
-    "company_count": 7,
+    "company_count": 6,
     "country_count": 4,
-    "industry_count": 6,
+    "industry_count": 5,
     "average_layoffs_per_headcount_event": 243.2,
     "median_layoffs_per_headcount_event": 230.0,
     "high_intensity_event_count": 1
@@ -26,8 +26,8 @@
       "event_count": 18,
       "total_laid_off_delta": -486,
       "total_laid_off_pct_change": -0.2855,
-      "event_count_delta": -11,
-      "event_count_pct_change": -0.6111,
+      "event_count_delta": -12,
+      "event_count_pct_change": -0.6667,
       "note": null
     },
     "same_period_last_year": {
@@ -36,8 +36,8 @@
       "event_count": 11,
       "total_laid_off_delta": 768,
       "total_laid_off_pct_change": 1.7143,
-      "event_count_delta": -4,
-      "event_count_pct_change": -0.3636,
+      "event_count_delta": -5,
+      "event_count_pct_change": -0.4545,
       "note": null
     }
   },
@@ -236,16 +236,6 @@
         "source": "https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/"
       },
       {
-        "date": "2026-12-08",
-        "company": "VMware",
-        "num_laid_off": null,
-        "percentage_laid_off": null,
-        "industry": "Infrastructure",
-        "country": "United States",
-        "stage": "Acquired",
-        "source": "https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/"
-      },
-      {
         "date": "2026-12-07",
         "company": "Magic Leap",
         "num_laid_off": 350,
@@ -280,7 +270,7 @@
     ]
   },
   "insights": [
-    "2026-W50 includes 7 public layoff events and 1,216 reported layoffs.",
+    "2026-W50 includes 6 public layoff events and 1,216 reported layoffs.",
     "The largest company contributor is Spotify with 400 reported layoffs.",
     "The leading named industry is Consumer with 550 reported layoffs.",
     "1 events report a layoff percentage of 25% or higher."

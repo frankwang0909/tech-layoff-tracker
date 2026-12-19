@@ -6,17 +6,17 @@
     "start": "2026-11-09",
     "end": "2026-11-15"
   },
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-18",
   "canonical_url": "/reports/weekly/2026-W46.html",
   "kpis": {
-    "total_laid_off": 5213,
-    "event_count": 16,
-    "headcount_event_count": 9,
-    "company_count": 16,
+    "total_laid_off": 5488,
+    "event_count": 17,
+    "headcount_event_count": 10,
+    "company_count": 17,
     "country_count": 3,
-    "industry_count": 12,
-    "average_layoffs_per_headcount_event": 579.22,
-    "median_layoffs_per_headcount_event": 80.0,
+    "industry_count": 13,
+    "average_layoffs_per_headcount_event": 548.8,
+    "median_layoffs_per_headcount_event": 90.0,
     "high_intensity_event_count": 2
   },
   "comparisons": {
@@ -24,20 +24,20 @@
       "period": "2026-W45",
       "total_laid_off": 5727,
       "event_count": 18,
-      "total_laid_off_delta": -514,
-      "total_laid_off_pct_change": -0.0898,
-      "event_count_delta": -2,
-      "event_count_pct_change": -0.1111,
+      "total_laid_off_delta": -239,
+      "total_laid_off_pct_change": -0.0417,
+      "event_count_delta": -1,
+      "event_count_pct_change": -0.0556,
       "note": null
     },
     "same_period_last_year": {
       "period": "2025-W46",
       "total_laid_off": 2637,
       "event_count": 9,
-      "total_laid_off_delta": 2576,
-      "total_laid_off_pct_change": 0.9769,
-      "event_count_delta": 7,
-      "event_count_pct_change": 0.7778,
+      "total_laid_off_delta": 2851,
+      "total_laid_off_pct_change": 1.0812,
+      "event_count_delta": 8,
+      "event_count_pct_change": 0.8889,
       "note": null
     }
   },
@@ -52,6 +52,10 @@
         "total_laid_off": 1500
       },
       {
+        "company": "Tripadvisor",
+        "total_laid_off": 275
+      },
+      {
         "company": "Gainsight",
         "total_laid_off": 270
       },
@@ -60,11 +64,11 @@
         "total_laid_off": 100
       },
       {
-        "company": "Innoviz",
+        "company": "Uber Freight",
         "total_laid_off": 80
       },
       {
-        "company": "Uber Freight",
+        "company": "Innoviz",
         "total_laid_off": 80
       },
       {
@@ -90,6 +94,10 @@
         "total_laid_off": 1557
       },
       {
+        "industry": "Travel",
+        "total_laid_off": 275
+      },
+      {
         "industry": "Transportation",
         "total_laid_off": 140
       },
@@ -109,7 +117,7 @@
     "country_top": [
       {
         "country": "United States",
-        "total_laid_off": 3633
+        "total_laid_off": 3908
       },
       {
         "country": "India",
@@ -123,7 +131,7 @@
     "stage_top": [
       {
         "stage": "Post-IPO",
-        "total_laid_off": 4697
+        "total_laid_off": 4972
       },
       {
         "stage": "Acquired",
@@ -149,7 +157,7 @@
       },
       {
         "bucket": "10-24%",
-        "event_count": 3
+        "event_count": 4
       },
       {
         "bucket": "25-49%",
@@ -188,6 +196,16 @@
         "source": "https://timesofindia.indiatimes.com/business/india-business/qualcomm-layoffs-1500-employees-in-india-amid-restructuring/amp_articleshow/135741996.cms"
       },
       {
+        "date": "2026-11-09",
+        "company": "Tripadvisor",
+        "num_laid_off": 275,
+        "percentage_laid_off": 0.17,
+        "industry": "Travel",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.bostonglobe.com/2026/11/09/business/tripadvisor-ceo-departure-matt-goldberg/"
+      },
+      {
         "date": "2026-11-12",
         "company": "Gainsight",
         "num_laid_off": 270,
@@ -208,16 +226,6 @@
         "source": "https://www.calcalistech.com/ctechnews/article/lfhxq98e6"
       },
       {
-        "date": "2026-11-10",
-        "company": "Uber Freight",
-        "num_laid_off": 80,
-        "percentage_laid_off": null,
-        "industry": "Logistics",
-        "country": "United States",
-        "stage": "Subsidiary",
-        "source": "https://www.freightwaves.com/news/uber-freight-cuts-80-jobs-while-hiring-nearly-300-in-growth-push"
-      },
-      {
         "date": "2026-11-11",
         "company": "Innoviz",
         "num_laid_off": 80,
@@ -226,6 +234,16 @@
         "country": "Israel",
         "stage": "Post-IPO",
         "source": "https://www.calcalistech.com/ctechnews/article/j23ch7kvd"
+      },
+      {
+        "date": "2026-11-10",
+        "company": "Uber Freight",
+        "num_laid_off": 80,
+        "percentage_laid_off": null,
+        "industry": "Logistics",
+        "country": "United States",
+        "stage": "Subsidiary",
+        "source": "https://www.freightwaves.com/news/uber-freight-cuts-80-jobs-while-hiring-nearly-300-in-growth-push"
       },
       {
         "date": "2026-11-09",
@@ -341,6 +359,16 @@
       },
       {
         "date": "2026-11-11",
+        "company": "Polymarket",
+        "num_laid_off": null,
+        "percentage_laid_off": null,
+        "industry": "Finance",
+        "country": "United States",
+        "stage": "Series E",
+        "source": "https://www.reuters.com/business/polymarket-cuts-jobs-contracts-prediction-market-competition-heats-up-2026-11-11/"
+      },
+      {
+        "date": "2026-11-11",
         "company": "Qualcomm",
         "num_laid_off": 1500,
         "percentage_laid_off": null,
@@ -358,16 +386,6 @@
         "country": "Israel",
         "stage": "Post-IPO",
         "source": "https://www.calcalistech.com/ctechnews/article/j23ch7kvd"
-      },
-      {
-        "date": "2026-11-11",
-        "company": "Polymarket",
-        "num_laid_off": null,
-        "percentage_laid_off": null,
-        "industry": "Finance",
-        "country": "United States",
-        "stage": "Series E",
-        "source": "https://www.reuters.com/business/polymarket-cuts-jobs-contracts-prediction-market-competition-heats-up-2026-11-11/"
       },
       {
         "date": "2026-11-10",
@@ -388,6 +406,16 @@
         "country": "United States",
         "stage": "Seed",
         "source": "https://blog.val.town/winding-down"
+      },
+      {
+        "date": "2026-11-09",
+        "company": "Tripadvisor",
+        "num_laid_off": 275,
+        "percentage_laid_off": 0.17,
+        "industry": "Travel",
+        "country": "United States",
+        "stage": "Post-IPO",
+        "source": "https://www.bostonglobe.com/2026/11/09/business/tripadvisor-ceo-departure-matt-goldberg/"
       },
       {
         "date": "2026-11-09",
@@ -444,7 +472,7 @@
     ]
   },
   "insights": [
-    "2026-W46 includes 16 public layoff events and 5,213 reported layoffs.",
+    "2026-W46 includes 17 public layoff events and 5,488 reported layoffs.",
     "The largest company contributor is Amdocs with 3,000 reported layoffs.",
     "The leading named industry is Support with 3,270 reported layoffs.",
     "2 events report a layoff percentage of 25% or higher."
